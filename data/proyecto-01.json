@@ -1,0 +1,1678 @@
+{
+  "versionEsquema": 1,
+  "proyecto": {
+    "asignatura": "TI3062 - Gestión de Seguridad de la Información",
+    "evaluacion": "Evaluación 4 - Proyecto Integrador de Seguridad en Infraestructura Cloud y Redes",
+    "docente": "Daniel Ruz Moreno",
+    "sede": "INACAP La Serena",
+    "numeroLista": "01",
+    "estudiante": null,
+    "fechaEntrega": null,
+    "empresa": {
+      "nombre": "Titan Security",
+      "ubicacion": "La Serena, Chile",
+      "trabajadores": 25,
+      "rubro": "Servicios informáticos y ciberseguridad",
+      "ficticia": true,
+      "departamentos": [
+        "Administración",
+        "Desarrollo",
+        "Auditoría"
+      ]
+    },
+    "gestor": {
+      "nombre": "CloudSentinel",
+      "url": "https://ti3062-01.pages.dev",
+      "repositorio": "https://github.com/Vichouu/ti3062-01",
+      "archivoDatos": "/data/proyecto-01.json",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "bibliotecaPdf": null,
+      "estadoPublicacion": "integracion_configurada_sin_aplicacion"
+    },
+    "aplicacionCaso": {
+      "nombre": "InfraGuard",
+      "tecnologias": [
+        "Python",
+        "Flask",
+        "Gunicorn",
+        "Nginx",
+        "MariaDB"
+      ],
+      "baseDatos": "ti3062_01",
+      "tablasPrevistas": [
+        "categorias",
+        "activos",
+        "vulnerabilidades",
+        "mantenimientos"
+      ],
+      "nota": "El modelo relacional definitivo incluirá lo necesario para autenticar usuarios según RF-10."
+    }
+  },
+  "planificacion": {
+    "roles": [
+      "administracion",
+      "desarrollo",
+      "auditoria"
+    ],
+    "hitos": [],
+    "tareas": []
+  },
+  "problematica": {
+    "contexto": "Titan Security presta servicios de soporte informático, mantenimiento de infraestructura tecnológica y seguridad de la información. Debido al crecimiento de la empresa, necesita centralizar la información de sus computadores, servidores y dispositivos de red, vulnerabilidades y mantenimientos.",
+    "descripcion": "La información se administra mediante planillas Excel independientes, sin plataforma centralizada ni mecanismos uniformes de seguridad, respaldo y auditoría. Esto dificulta el seguimiento, genera riesgos de pérdida o modificación no autorizada y afecta la continuidad operativa.",
+    "objetivo": "Diseñar, implementar y validar una infraestructura segura en AWS Academy para Titan Security que centralice activos, vulnerabilidades y mantenimientos con controles alineados a NIST SP 800-53 Rev. 5, segmentación, autenticación, auditoría, respaldo y recuperación.",
+    "actores": [
+      {
+        "id": "ACT-01",
+        "nombre": "Administración",
+        "responsabilidad": "Gestionar infraestructura, servicios, accesos y disponibilidad.",
+        "impacto": "Dificultad para controlar accesos y recuperar información."
+      },
+      {
+        "id": "ACT-02",
+        "nombre": "Desarrollo",
+        "responsabilidad": "Desarrollar y mantener la aplicación.",
+        "impacto": "Registros dispersos e inconsistentes."
+      },
+      {
+        "id": "ACT-03",
+        "nombre": "Auditoría",
+        "responsabilidad": "Revisar eventos y verificar controles.",
+        "impacto": "Falta de trazabilidad de accesos y modificaciones."
+      },
+      {
+        "id": "ACT-04",
+        "nombre": "Personal de soporte técnico",
+        "responsabilidad": "Registrar activos, vulnerabilidades y mantenimientos; usuario de aplicación, no cuarto grupo Ubuntu.",
+        "impacto": "Dificultad para consultar información actualizada."
+      }
+    ],
+    "procesos": [
+      {
+        "id": "PR-01",
+        "nombre": "Inventario tecnológico",
+        "problema": "Registros dispersos y desactualizados."
+      },
+      {
+        "id": "PR-02",
+        "nombre": "Gestión de vulnerabilidades",
+        "problema": "Dificultad de seguimiento."
+      },
+      {
+        "id": "PR-03",
+        "nombre": "Mantenimiento tecnológico",
+        "problema": "Falta de historial centralizado."
+      },
+      {
+        "id": "PR-04",
+        "nombre": "Gestión de accesos",
+        "problema": "Ausencia de controles uniformes."
+      },
+      {
+        "id": "PR-05",
+        "nombre": "Auditoría de seguridad",
+        "problema": "Falta de trazabilidad."
+      },
+      {
+        "id": "PR-06",
+        "nombre": "Respaldo y recuperación",
+        "problema": "Riesgo de pérdida de información."
+      }
+    ],
+    "necesidades": [
+      {
+        "id": "NEC-01",
+        "descripcion": "Centralizar la información mediante aplicación y BD relacional."
+      },
+      {
+        "id": "NEC-02",
+        "descripcion": "Proteger contra accesos y modificaciones no autorizadas."
+      },
+      {
+        "id": "NEC-03",
+        "descripcion": "Aislar servicios críticos."
+      },
+      {
+        "id": "NEC-04",
+        "descripcion": "Garantizar capacidad de recuperación mediante respaldos cifrados y verificables."
+      },
+      {
+        "id": "NEC-05",
+        "descripcion": "Mantener trazabilidad de eventos y acciones administrativas."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "id": "CP-01",
+        "nombre": "Información descentralizada",
+        "descripcion": "Registros distribuidos en planillas Excel.",
+        "impacto": "Duplicidad, inconsistencias y dificultad de consulta.",
+        "solucionDiseno": "InfraGuard, Flask y MariaDB con tablas relacionadas."
+      },
+      {
+        "id": "CP-02",
+        "nombre": "Falta de aislamiento de la información",
+        "descripcion": "No existe separación adecuada entre usuarios y almacenamiento crítico.",
+        "impacto": "Exposición y acceso indebido.",
+        "solucionDiseno": "VPC propia, subred pública y privada, Security Groups y UFW."
+      },
+      {
+        "id": "CP-03",
+        "nombre": "Controles de acceso insuficientes",
+        "descripcion": "No existen mecanismos uniformes de permisos y acceso.",
+        "impacto": "Modificaciones no autorizadas y privilegios indebidos.",
+        "solucionDiseno": "Usuarios individuales, grupos, sudoers, SSH ED25519, MFA TOTP y permisos de BD."
+      },
+      {
+        "id": "CP-04",
+        "nombre": "Riesgo de pérdida de información",
+        "descripcion": "No existe procedimiento centralizado y verificable de respaldo.",
+        "impacto": "Pérdida de registros e interrupción operativa.",
+        "solucionDiseno": "Cron, LUKS, snapshots y restauración."
+      },
+      {
+        "id": "CP-05",
+        "nombre": "Falta de auditoría y trazabilidad",
+        "descripcion": "Registros insuficientes de accesos y cambios.",
+        "impacto": "Dificultad de investigación y verificación.",
+        "solucionDiseno": "auditd, registros SSH y auditoría de archivos críticos."
+      }
+    ],
+    "dependencias": [
+      {
+        "id": "DEP-01",
+        "nombre": "AWS Academy",
+        "impactoArquitectura": "Proporciona los recursos para la implementación."
+      },
+      {
+        "id": "DEP-02",
+        "nombre": "VPC, subredes y rutas",
+        "impactoArquitectura": "Determinan conectividad y aislamiento."
+      },
+      {
+        "id": "DEP-03",
+        "nombre": "Internet Gateway",
+        "impactoArquitectura": "Permite acceso público a InfraGuard."
+      },
+      {
+        "id": "DEP-04",
+        "nombre": "EC2 web-01",
+        "impactoArquitectura": "Aloja la aplicación; una falla interrumpe el acceso."
+      },
+      {
+        "id": "DEP-05",
+        "nombre": "EC2 bd-01",
+        "impactoArquitectura": "Aloja los datos; una falla impide registrar o consultar."
+      },
+      {
+        "id": "DEP-06",
+        "nombre": "MariaDB",
+        "impactoArquitectura": "Almacena y relaciona los registros."
+      },
+      {
+        "id": "DEP-07",
+        "nombre": "Flask, Gunicorn y Nginx",
+        "impactoArquitectura": "Ejecutan y publican la aplicación Python."
+      },
+      {
+        "id": "DEP-08",
+        "nombre": "Security Groups y UFW",
+        "impactoArquitectura": "Controlan flujos autorizados."
+      },
+      {
+        "id": "DEP-09",
+        "nombre": "SSH, llaves y MFA",
+        "impactoArquitectura": "Permiten administración segura."
+      },
+      {
+        "id": "DEP-10",
+        "nombre": "LUKS y EBS",
+        "impactoArquitectura": "Almacenamiento cifrado de respaldos y recuperación."
+      },
+      {
+        "id": "DEP-11",
+        "nombre": "Cron",
+        "impactoArquitectura": "Automatiza los respaldos diarios."
+      },
+      {
+        "id": "DEP-12",
+        "nombre": "auditd",
+        "impactoArquitectura": "Registra eventos de seguridad."
+      },
+      {
+        "id": "DEP-13",
+        "nombre": "GitHub",
+        "impactoArquitectura": "Almacena código, JSON exportado e historial."
+      },
+      {
+        "id": "DEP-14",
+        "nombre": "Cloudflare Pages",
+        "impactoArquitectura": "Publica CloudSentinel."
+      },
+      {
+        "id": "DEP-15",
+        "nombre": "Almacenamiento del navegador",
+        "impactoArquitectura": "Conserva registros localmente."
+      },
+      {
+        "id": "DEP-16",
+        "nombre": "Biblioteca PDF",
+        "impactoArquitectura": "Genera el documento técnico."
+      }
+    ],
+    "limitaciones": [
+      {
+        "id": "LIM-01",
+        "descripcion": "IAM restringido",
+        "tratamiento": "Usuarios, grupos, permisos y MFA en Ubuntu; compensación parcial.",
+        "origen": "pauta"
+      },
+      {
+        "id": "LIM-02",
+        "descripcion": "CloudTrail restringido",
+        "tratamiento": "Auditoría local con auditd; no equivale a CloudTrail.",
+        "origen": "pauta"
+      },
+      {
+        "id": "LIM-03",
+        "descripcion": "Cifrado EBS restringido",
+        "tratamiento": "LUKS para respaldos; no implica cifrado integral del disco raíz.",
+        "origen": "pauta"
+      },
+      {
+        "id": "LIM-04",
+        "descripcion": "BD sin salida final a Internet",
+        "tratamiento": "Conectividad temporal para instalar paquetes y retirada posterior.",
+        "origen": "pauta"
+      },
+      {
+        "id": "LIM-05",
+        "descripcion": "Máximo tres usuarios funcionales",
+        "tratamiento": "Separación de administración, desarrollo y auditoría.",
+        "origen": "pauta"
+      },
+      {
+        "id": "LIM-06",
+        "descripcion": "Dos instancias obligatorias",
+        "tratamiento": "Separación aplicación y base de datos.",
+        "origen": "pauta"
+      },
+      {
+        "id": "LIM-07",
+        "descripcion": "Direccionamiento asociado a NN",
+        "tratamiento": "NN 01 en tercer octeto por corrección verbal; CIDR pendiente.",
+        "origen": "pauta_y_correccion_verbal"
+      },
+      {
+        "id": "LIM-08",
+        "descripcion": "Una sola instancia web",
+        "tratamiento": "Punto único de falla del servicio web.",
+        "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-09",
+        "descripcion": "Una sola instancia BD",
+        "tratamiento": "Punto único de falla de datos.",
+        "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-10",
+        "descripcion": "Dependencia de AWS Academy",
+        "tratamiento": "Gestionar recursos y disponibilidad para la defensa.",
+        "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-11",
+        "descripcion": "Persistencia local",
+        "tratamiento": "Restaurar desde JSON si se pierden los datos del navegador.",
+        "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-12",
+        "descripcion": "Repositorio y gestor públicos",
+        "tratamiento": "Usar datos ficticios y evidencias sin secretos.",
+        "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-13",
+        "descripcion": "Simulaciones de seguridad",
+        "tratamiento": "No reemplazan pruebas reales.",
+        "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-14",
+        "descripcion": "Direccionamiento sin confirmar",
+        "tratamiento": "No crear VPC hasta confirmar subredes y máscaras.",
+        "origen": "diseno_proyecto"
+      }
+    ]
+  },
+  "requerimientos": [
+    {
+      "id": "RF-01",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Registrar activos tecnológicos.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-02",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Consultar activos almacenados en la base de datos.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-03",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Clasificar activos por categoría.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-04",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Registrar vulnerabilidades asociadas a un activo.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-05",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Consultar vulnerabilidades registradas.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-06",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Registrar mantenimientos asociados a un activo.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-07",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Consultar el historial de mantenimientos.",
+      "origen": "diseno_caso",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-08",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Actualizar el estado de los registros.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-09",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Generar indicadores desde los datos almacenados.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-10",
+      "tipo": "funcional",
+      "componente": "InfraGuard",
+      "descripcion": "Autenticar usuarios autorizados de InfraGuard.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-11",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Generar un panel de indicadores automáticos: avance, tareas por estado, controles implementados, pruebas aprobadas y fallidas, riesgos residuales.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-12",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Gestionar hitos y tareas con responsable, rol, fechas de inicio y término, dependencias y estado.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-13",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Registrar problemática, contexto, actores, procesos, necesidades y características.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-14",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Gestionar requerimientos funcionales y no funcionales identificados.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-15",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Registrar y comparar al menos dos proveedores cloud, incluido AWS, con servicios equivalentes, seguridad, disponibilidad, costos mensuales de calculadoras oficiales, beneficios, limitaciones, riesgos y justificación vinculada a RF/RNF.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-16",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Gestionar controles NIST SP 800-53 Rev. 5 aplicables con código, riesgo, punto de aplicación, capa y requerimiento asociado.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-17",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Registrar configuraciones por fecha, responsable, comando o archivo, justificación y evidencia.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-18",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Adjuntar evidencias con título, descripción y referencia a tarea o control.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-19",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Registrar pruebas con ID, objetivo, comando, resultado esperado y obtenido, captura y control NIST.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-20",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Clasificar hallazgos como falla, desviación, comportamiento esperado o riesgo, asociados a RF/RNF y NIST.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-21",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Registrar análisis CIA y controles que protegen cada dimensión.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-22",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Gestionar riesgos residuales, impacto y acciones de mejora vinculadas a NIST.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-23",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Registrar evaluación de Gobierno TI: identidad, acceso, monitoreo, continuidad y respaldo.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-24",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Generar automáticamente PDF con secciones 0 a 7 desde los datos actuales.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-25",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Guardar datos del proyecto en el navegador.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-26",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Exportar el proyecto completo en JSON, incluyendo evidencias.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-27",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Importar y restaurar el proyecto completo desde JSON.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-28",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Generar topología interactiva desde datos del proyecto.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-29",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Simular visualmente conexiones permitidas y bloqueadas, distinguiendo simulación de pruebas reales.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-30",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Visualizar cronograma Gantt dinámico.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-31",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Generar matriz de riesgos interactiva.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-32",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Visualizar trazabilidad entre requerimientos, controles NIST, pruebas y evidencias.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RF-33",
+      "tipo": "funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Verificar cobertura de los 24 indicadores de la rúbrica.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-01",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Utilizar VPC propia con direccionamiento correspondiente a NN; CIDR pendiente de confirmación.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02"
+      ],
+      "controlesNistPreliminares": [
+        "SC-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-02",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Separar web y BD mediante subredes pública y privada con tablas de rutas propias.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02"
+      ],
+      "controlesNistPreliminares": [
+        "SC-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-03",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Impedir acceso directo y salida a Internet de la BD en estado final; sin IP pública ni asignación automática.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02"
+      ],
+      "controlesNistPreliminares": [
+        "SC-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-04",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Restringir puertos mediante Security Groups según la pauta.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02"
+      ],
+      "controlesNistPreliminares": [
+        "SC-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-05",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Implementar UFW en ambas instancias, coherente con los Security Groups.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02"
+      ],
+      "controlesNistPreliminares": [
+        "SC-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-06",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Permitir MariaDB únicamente desde web-01 mediante referencia al SG web.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02"
+      ],
+      "controlesNistPreliminares": [
+        "AC-3",
+        "SC-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-07",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Implementar tres grupos funcionales y máximo tres usuarios funcionales por instancia, uno por grupo y con sufijo 01.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-2",
+        "AC-5"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-08",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Restringir permisos de directorios por área.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-3"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-09",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Aplicar mínimo privilegio con reglas específicas en /etc/sudoers.d/; sin ALL para no administradores.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-6"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-10",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Deshabilitar SSH como root y por contraseña.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-17",
+        "IA-2"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-11",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Usar llaves SSH ED25519 individuales.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "IA-5"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-12",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Configurar MaxAuthTries 3, ClientAliveInterval, ClientAliveCountMax y MaxSessions limitado; no asumir que keepalive equivale a inactividad de usuario.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-7",
+        "AC-12"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-13",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Exigir MFA TOTP para el grupo administrador en SSH.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "IA-2(1)"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-14",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Restringir SSH mediante AllowGroups.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-3",
+        "AC-17"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-15",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Usar usuario exclusivo de BD limitado a ti3062_01 y al host web-01, con privilegios específicos, sin ALL ni %.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-6"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-16",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Mantener credenciales y secretos fuera del código público.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "IA-5"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-17",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Restringir acceso a funciones y datos de InfraGuard según autorización.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "AC-3"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-18",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Proteger respaldos mediante LUKS en ambas instancias según el bloque de endurecimiento.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "SC-28"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-19",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Proteger comunicaciones web mediante HTTPS.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-02",
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "SC-8"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-20",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Validar entradas de formularios.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-01",
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "SI-10"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-21",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Prevenir consultas SQL inseguras mediante consultas parametrizadas.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-01",
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "SI-10"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-22",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Mantener integridad de datos mediante relaciones y restricciones en MariaDB.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-01",
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "SI-7"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-23",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Implementar auditd en ambas instancias.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-05"
+      ],
+      "controlesNistPreliminares": [
+        "AU-2",
+        "AU-12"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-24",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Registrar uso de sudo.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-05"
+      ],
+      "controlesNistPreliminares": [
+        "AU-2"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-25",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Auditar cambios en /etc/passwd, /etc/sudoers, /etc/sudoers.d y sshd_config.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-05"
+      ],
+      "controlesNistPreliminares": [
+        "AU-2",
+        "AU-12"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-26",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Registrar accesos SSH.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-05"
+      ],
+      "controlesNistPreliminares": [
+        "AU-12"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-27",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Proteger registros de auditoría contra modificaciones no autorizadas.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-05"
+      ],
+      "controlesNistPreliminares": [
+        "AU-9"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-28",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Seleccionar y justificar zona de disponibilidad.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "CP-2"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-29",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Ejecutar backup diario automatizado de BD mediante cron.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "CP-9"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-30",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Almacenar respaldos en volumen LUKS montado en /respaldos.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "CP-9",
+        "SC-28"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-31",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Verificar recuperación mediante restauración real.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "CP-4",
+        "CP-10"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-32",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Crear snapshots de los volúmenes de ambas instancias.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "CP-9"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-33",
+      "tipo": "no_funcional",
+      "componente": "proyecto",
+      "descripcion": "Mantener ambas aplicaciones e infraestructura AWS accesibles durante la defensa.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-04"
+      ],
+      "controlesNistPreliminares": [
+        "CP-2"
+      ],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-34",
+      "tipo": "no_funcional",
+      "componente": "InfraGuard / AWS",
+      "descripcion": "Rendimiento de InfraGuard: objetivo propuesto de respuesta promedio inferior a 2 segundos con 10 usuarios concurrentes simulados.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [
+        "CP-01"
+      ],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-35",
+      "tipo": "no_funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Conservar datos de CloudSentinel después de recargar el navegador.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-36",
+      "tipo": "no_funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Restaurar proyecto completo mediante JSON.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-37",
+      "tipo": "no_funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Reflejar cambios al regenerar PDF.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-38",
+      "tipo": "no_funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Organizar y documentar módulos para mantenibilidad.",
+      "origen": "propuesta_proyecto",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-39",
+      "tipo": "no_funcional",
+      "componente": "CloudSentinel",
+      "descripcion": "Mantener historial progresivo de commits GitHub.",
+      "origen": "pauta",
+      "caracteristicasIds": [],
+      "controlesNistPreliminares": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "RNF-40",
+      "tipo": "no_funcional",
+      "componente": "proyecto",
+      "descripcion": "No publicar secretos, llaves privadas, QR MFA ni códigos de emergencia en repositorio, JSON, PDF o evidencias.",
+      "origen": "pauta",
+      "caracteristicasIds": [
+        "CP-02",
+        "CP-03"
+      ],
+      "controlesNistPreliminares": [
+        "IA-5"
+      ],
+      "estado": "pendiente"
+    }
+  ],
+  "cloud": {
+    "alternativas": [],
+    "proveedorImplementacion": "AWS Academy",
+    "seleccionJustificada": null,
+    "estado": "pendiente"
+  },
+  "controlesNist": [],
+  "infraestructura": {
+    "estado": "planificada",
+    "region": null,
+    "zonaDisponibilidad": null,
+    "justificacionZona": null,
+    "direccionamiento": {
+      "estado": "pendiente_confirmacion_docente",
+      "octetoNumeroLista": 3,
+      "hipotesisNoConfirmada": {
+        "vpc": "10.0.0.0/16",
+        "publica": "10.0.1.0/24",
+        "privada": "10.0.2.0/24"
+      },
+      "cidrVpc": null,
+      "cidrPublica": null,
+      "cidrPrivada": null
+    },
+    "vpc": {
+      "nombre": "VPC-01",
+      "idAws": null
+    },
+    "internetGateway": {
+      "nombre": "IGW-01",
+      "idAws": null
+    },
+    "subredes": [
+      {
+        "tipo": "publica",
+        "rutaPrevista": "0.0.0.0/0 -> IGW-01",
+        "idAws": null
+      },
+      {
+        "tipo": "privada",
+        "rutaPrevista": "solo local",
+        "ipPublicaAutomaticaPrevista": false,
+        "idAws": null
+      }
+    ],
+    "instancias": [
+      {
+        "hostname": "web-01",
+        "funcion": "web",
+        "sistema": "Ubuntu Server",
+        "subred": "publica",
+        "ipPrivada": null,
+        "ipPublica": null,
+        "idAws": null
+      },
+      {
+        "hostname": "bd-01",
+        "funcion": "base_datos",
+        "sistema": "Ubuntu Server",
+        "subred": "privada",
+        "ipPrivada": null,
+        "ipPublica": null,
+        "idAws": null
+      }
+    ],
+    "securityGroups": [
+      {
+        "nombre": "sg-web-01",
+        "reglasEntradaPrevistas": [
+          {
+            "protocolo": "TCP",
+            "puerto": 80,
+            "origen": "0.0.0.0/0"
+          },
+          {
+            "protocolo": "TCP",
+            "puerto": 443,
+            "origen": "0.0.0.0/0"
+          },
+          {
+            "protocolo": "TCP",
+            "puerto": 22,
+            "origen": null,
+            "restriccion": "IP de administración /32"
+          }
+        ]
+      },
+      {
+        "nombre": "sg-bd-01",
+        "reglasEntradaPrevistas": [
+          {
+            "protocolo": "TCP",
+            "puerto": 3306,
+            "origen": "sg-web-01"
+          },
+          {
+            "protocolo": "TCP",
+            "puerto": 22,
+            "origen": "sg-web-01",
+            "restriccion": "solo instancia web como bastión"
+          }
+        ]
+      }
+    ],
+    "respaldos": {
+      "estado": "pendiente",
+      "frecuenciaPrevista": "diaria",
+      "rutaPrevista": "/respaldos"
+    }
+  },
+  "bitacora": [],
+  "evidencias": [],
+  "pruebas": [
+    {
+      "id": "P1",
+      "objetivo": "Acceso desde Internet a InfraGuard",
+      "comando": null,
+      "resultadoEsperado": "Aplicación operativa; inserta y lista datos.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RF-01",
+        "RF-02",
+        "RNF-19"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P2",
+      "objetivo": "Escaneo externo de BD mediante Nmap",
+      "comando": null,
+      "resultadoEsperado": "Sin acceso; sin IP pública.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-02",
+        "RNF-03",
+        "RNF-04"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P3",
+      "objetivo": "Conexión web a BD con usuario de aplicación",
+      "comando": null,
+      "resultadoEsperado": "Conexión exitosa solo desde web-01.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-06",
+        "RNF-15"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P4",
+      "objetivo": "Salida a Internet desde bd-01 (ping/curl)",
+      "comando": null,
+      "resultadoEsperado": "Falla.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-03"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P5",
+      "objetivo": "SSH con contraseña o como root",
+      "comando": null,
+      "resultadoEsperado": "Rechazado.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-10"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P6",
+      "objetivo": "SSH administrativo sin código TOTP",
+      "comando": null,
+      "resultadoEsperado": "Rechazado.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-13"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P7",
+      "objetivo": "Comando no autorizado en sudoers",
+      "comando": null,
+      "resultadoEsperado": "Denegado y registrado en auditd.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-09",
+        "RNF-24"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    },
+    {
+      "id": "P8",
+      "objetivo": "Lectura del volumen LUKS cerrado",
+      "comando": null,
+      "resultadoEsperado": "Datos ilegibles.",
+      "resultadoObtenido": null,
+      "estado": "pendiente",
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-30"
+      ],
+      "controlesNistIds": [],
+      "evidenciasIds": [],
+      "origen": "pauta"
+    }
+  ],
+  "hallazgos": [],
+  "cia": {
+    "confidencialidad": null,
+    "integridad": null,
+    "disponibilidad": null
+  },
+  "riesgosResiduales": [],
+  "gobiernoTI": {
+    "identidad": null,
+    "acceso": null,
+    "monitoreo": null,
+    "continuidad": null,
+    "respaldo": null
+  },
+  "mejoras": [],
+  "conclusiones": null,
+  "referencias": [],
+  "rubrica": [
+    {
+      "id": "4.1.1.G.1",
+      "nombre": "Contexto y actores",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.1.G.2",
+      "nombre": "Características del problema",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.1.G.3",
+      "nombre": "Requerimientos F/NF",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.1.G.4",
+      "nombre": "Dependencias y limitaciones",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.2.G.5",
+      "nombre": "Alternativas cloud",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.2.G.6",
+      "nombre": "Análisis de alternativas",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.2.G.7",
+      "nombre": "Tabla comparativa",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.2.G.8",
+      "nombre": "Selección y Gobierno TI",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.3.G.9",
+      "nombre": "Componentes con control de acceso",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.3.G.10",
+      "nombre": "Controles NIST",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.3.G.11",
+      "nombre": "Justificación de controles",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.3.G.12",
+      "nombre": "Integración por capas",
+      "puntajeMaximo": 5,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.4.G.13",
+      "nombre": "Servicio principal",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.4.G.14",
+      "nombre": "Seguridad mínima",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.4.G.15",
+      "nombre": "Disponibilidad",
+      "puntajeMaximo": 5,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.4.G.16",
+      "nombre": "Evidencias técnicas",
+      "puntajeMaximo": 5,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.5.G.17",
+      "nombre": "Pruebas de validación",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.5.G.18",
+      "nombre": "Verificación de controles",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.5.G.19",
+      "nombre": "Hallazgos técnicos",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.5.G.20",
+      "nombre": "Contraste requisitos/NIST",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.6.G.21",
+      "nombre": "Análisis CIA",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.6.G.22",
+      "nombre": "Riesgos residuales",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.6.G.23",
+      "nombre": "Coherencia Gobierno TI",
+      "puntajeMaximo": 4,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    },
+    {
+      "id": "4.1.6.G.24",
+      "nombre": "Mejoras",
+      "puntajeMaximo": 5,
+      "estado": "pendiente",
+      "evidenciasIds": []
+    }
+  ]
+}
