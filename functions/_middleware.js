@@ -27,7 +27,22 @@ async function verifyChallenge(token,hostname,env){
   const v=await result.json();return v.success===true&&v.hostname===hostname&&v.action==='login';
 }
 export async function onRequest(context){const {request,env}=context;const url=new URL(request.url);const p=url.pathname;
-  if(!env.CS_USERNAME||!/^([a-f0-9]{32}):([a-f0-9]{64})$/.test(env.CS_PASSWORD_HASH||'')||!env.CS_SESSION_SECRET||env.CS_SESSION_SECRET.length<32||!/^[A-Za-z0-9_-]{5,120}$/.test(env.CS_TURNSTILE_SITE_KEY||'')||!env.CS_TURNSTILE_SECRET)return response('CloudSentinel: autenticación pendiente de configuración por el administrador.',503);
+  // Diagnóstico temporal: solo nombres de variables y estado, nunca sus valores.
+  const invalid = [];
+  const check = (name, valid) => {
+    const value = env[name];
+    if (typeof value !== 'string' || !value) invalid.push(name + ': no disponible');
+    else if (!valid(value)) invalid.push(name + ': formato incorrecto');
+  };
+  check('CS_USERNAME', v => v.trim() === v && v.length > 0);
+  check('CS_PASSWORD_HASH', v => /^[a-f0-9]{32}:[a-f0-9]{64}$/.test(v));
+  check('CS_SESSION_SECRET', v => v.length >= 32 && v.trim() === v);
+  check('CS_TURNSTILE_SITE_KEY', v => /^[A-Za-z0-9_-]{5,120}$/.test(v));
+  check('CS_TURNSTILE_SECRET', v => v.trim() === v && v.length > 0);
+  if (invalid.length) {
+    console.warn('CloudSentinel configuración incompleta:', invalid.join('; '));
+    return response('CloudSentinel: diagnóstico de configuración (V3).\n' + invalid.join('\n'), 503);
+  }
   try{
     if(p==='/auth/login'||p==='/auth/logout'){
       if(request.method!=='POST')return response('Método no permitido',405);
