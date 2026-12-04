@@ -20,11 +20,11 @@ async function readLimited(request,max){
   return result+decoder.decode();
 }
 async function verifyChallenge(token,hostname,env){
-  if(!token||token.length>2048)return false;
+  if(!token||token.length>2048){console.warn('CloudSentinel Turnstile: token ausente o inválido');return false;}
   const body=new URLSearchParams({secret:env.CS_TURNSTILE_SECRET,response:token});
   const result=await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify',{method:'POST',body});
-  if(!result.ok)return false;
-  const v=await result.json();return v.success===true&&v.hostname===hostname&&v.action==='login';
+  if(!result.ok){console.warn('CloudSentinel Turnstile: HTTP',result.status);return false;}
+  const v=await result.json();const ok=v.success===true&&v.hostname===hostname&&v.action==='login';if(!ok)console.warn('CloudSentinel Turnstile: validación rechazada',JSON.stringify({codes:v['error-codes'],hostnameMatch:v.hostname===hostname,actionMatch:v.action==='login'}));return ok;
 }
 export async function onRequest(context){const {request,env}=context;const url=new URL(request.url);const p=url.pathname;
   // Diagnóstico temporal: solo nombres de variables y estado, nunca sus valores.
@@ -51,9 +51,10 @@ export async function onRequest(context){const {request,env}=context;const url=n
       if(!request.headers.get('Content-Type')?.startsWith('application/x-www-form-urlencoded'))return response('Formato no permitido',415);
       const body=await readLimited(request,8192);if(body===null)return response('Solicitud inválida',400);
       const form=new URLSearchParams(body),user=form.get('username')||'',pass=form.get('password')||'';
-      if(user.length>100||pass.length>256||!await verifyChallenge(form.get('cf-turnstile-response'),url.hostname,env))return redirect('/login?error=1');
+      if(user.length>100||pass.length>256)return redirect('/login?error=credentials');
+      if(!await verifyChallenge(form.get('cf-turnstile-response'),url.hostname,env))return redirect('/login?error=turnstile');
       const [salt,expected]=env.CS_PASSWORD_HASH.split(':');const actual=await passwordHash(pass,salt);
-      if(!equal(user,env.CS_USERNAME)||!equal(actual,expected))return redirect('/login?error=1');
+      if(!equal(user,env.CS_USERNAME)||!equal(actual,expected)){console.warn('CloudSentinel: credenciales rechazadas');return redirect('/login?error=credentials');}
       const payload=String(Math.floor(Date.now()/1000)+ttl)+'.'+hex(crypto.getRandomValues(new Uint8Array(16)));
       return redirect('/',cookie(payload+'.'+await sign(env.CS_SESSION_SECRET,payload),ttl));
     }
@@ -67,5 +68,5 @@ export async function onRequest(context){const {request,env}=context;const url=n
     if(['/css/login.css','/js/login.js','/assets/logo-titan-security.png'].includes(p))return await context.next();
     if(!await authenticated(request,env))return request.method==='GET'||request.method==='HEAD'?redirect('/login'):response('Sesión requerida',401);
     const res=await context.next();const headers=new Headers(res.headers);for(const [k,v] of Object.entries(secureHeaders))headers.set(k,v);return new Response(res.body,{status:res.status,statusText:res.statusText,headers});
-  }catch{return response('No fue posible verificar la sesión. Contacta al administrador.',503);}
+  }catch(e){console.error('CloudSentinel: error interno de autenticación',e?.name||'Error');return response('CloudSentinel: error interno de autenticación. Revisar registros de Functions.',503);}
 }
