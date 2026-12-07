@@ -36,7 +36,7 @@ export async function signedRequest(c,action,params={},now=new Date()){
   // fetch generates Host for the fixed HTTPS URL.
   delete reqHeaders.host;
   reqHeaders.authorization='AWS4-HMAC-SHA256 Credential='+c.key+'/'+scope+', SignedHeaders='+signed+', Signature='+signature;
-  return {url:'https://'+host+'/',init:{method:'POST',headers:reqHeaders,body,redirect:'error'}};
+  return {url:'https://'+host+'/',init:{method:'POST',headers:reqHeaders,body,redirect:'manual'}};
 }
 // Parser for EC2 Query XML: no DTD, external entities, or arbitrary object keys.
 const decode=s=>s.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi,(_,v)=>{
@@ -89,6 +89,8 @@ async function query(c,action,params,fetcher){
     // Do not reveal exception messages, headers or credential material.
     throw new ApiError(controller.signal.aborted?'AWS_TIMEOUT':e?.name==='TypeError'?'AWS_FETCH_TYPE_ERROR':'AWS_FETCH_ERROR');
   }finally{clearTimeout(timer);}
+  // Never follow redirects with signed AWS credentials. Compatible with all Pages runtime dates.
+  if([301,302,303,307,308].includes(response.status))throw new ApiError('AWS_REDIRECT_BLOQUEADO');
   let root;
   try{root=parseXml(body);}catch(e){throw new ApiError('AWS_HTTP_'+response.status+'_XML_INVALIDO');}
   if(!response.ok){
