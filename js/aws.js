@@ -25,7 +25,7 @@ function awsTable(key,rows){
 }
 function awsPage(){
   let out=heading('Inventario AWS en vivo','Consulta bajo demanda de la infraestructura real de Titan Security','<button class="button" id="aws-refresh" '+(awsBusy?'disabled':'')+'>'+(awsBusy?'Consultando AWS…':'Consultar AWS')+'</button>');
-  out+='<div class="notice">Solo lectura · AWS EC2 API · VPC del proyecto · La consulta no modifica AWS ni el informe, los registros manuales o las evidencias existentes.</div>';
+  out+='<div class="notice">Solo lectura · AWS EC2 API · VPC del proyecto · No modifica AWS ni sobrescribe registros existentes. Completa campos de infraestructura vacíos usando datos observados.</div>';
   if(awsBusy)return out+'<div class="panel" role="status">Consultando los recursos reales. Puede tardar unos segundos…</div>';
   if(awsFailure)return out+'<div class="panel" role="alert"><h2 class="bad">Consulta no disponible</h2><p>'+esc(awsFailure)+'</p><p class="muted">No se muestran datos simulados ni resultados anteriores como actuales.</p></div>';
   if(!awsObservation)return out+'<div class="panel"><h2>Conexión AWS</h2><p>Presiona Consultar AWS para verificar los recursos de la VPC. No se han consultado datos en esta sesión.</p></div>';
@@ -36,9 +36,57 @@ function awsPage(){
   out+=Object.entries(awsLabels).map(([key,label])=>{const s=sections[key];return panel(label,s?.status==='ok'?awsTable(key,s.items):'<p class="bad">'+esc(awsMessage(s?.code))+'</p>');}).join('');
   return out+'<p class="muted">Alcance: las IP elásticas y EBS se vinculan a las instancias actuales; snapshots propios de esos volúmenes; AMI de lanzamiento de dichas instancias. No incluye recursos de otras VPC ni AMI de respaldo no asociadas.</p>';
 }
+// Completa solo campos reales vacíos. Nunca cambia estados académicos o evidencias.
+let awsMergeNote='';
+function applyAwsObserved(a){
+  const infra=d?.infraestructura;
+  if(!infra)return '';
+  const get=k=>a.sections[k]?.status==='ok'?a.sections[k].items:[];
+  let filled=0,conflicts=0;
+  function set(o,k,v){
+    if(!o||v===null||v===undefined||v==='')return;
+    if(o[k]===null||o[k]===undefined||o[k]===''){o[k]=v;filled++;}
+    else if(o[k]!==v)conflicts++;
+  }
+  const vpc=get('vpc').find(x=>x.vpcId===a.vpcId);
+  if(!vpc)return 'No se incorporaron datos: la VPC no está verificada.';
+  if(infra.vpc?.idAws&&infra.vpc.idAws!==vpc.vpcId)return 'No se incorporaron datos porque el ID VPC registrado difiere del observado.';
+  set(infra,'region',a.region);set(infra.vpc,'idAws',vpc.vpcId);
+  set(infra.direccionamiento,'cidrVpc',vpc.cidrBlock);
+  const gateways=get('gateways');if(gateways.length===1)set(infra.internetGateway,'idAws',gateways[0].internetGatewayId);
+  const zones=new Set();
+  for(const record of infra.instancias||[]){
+    const matches=get('instances').filter(x=>x.name?.toLowerCase()===record.hostname?.toLowerCase());
+    if(matches.length!==1)continue;
+    const instance=matches[0];if(record.idAws&&record.idAws!==instance.instanceId){conflicts++;continue;}
+    set(record,'idAws',instance.instanceId);set(record,'ipPrivada',instance.privateIpAddress);set(record,'ipPublica',instance.ipAddress);
+    if(instance.zone)zones.add(instance.zone);
+    const subnet=get('subnets').find(x=>x.subnetId===instance.subnetId);
+    const target=infra.subredes?.find(x=>x.tipo===record.subred);
+    if(subnet&&target){set(target,'idAws',subnet.subnetId);set(infra.direccionamiento,record.subred==='publica'?'cidrPublica':'cidrPrivada',subnet.cidrBlock);}
+  }
+  if(zones.size===1)set(infra,'zonaDisponibilidad',[...zones][0]);
+  if(filled){persist();refreshSource('Infraestructura sincronizada desde AWS');}
+  return 'Campos de infraestructura completados: '+filled+'. Diferencias con datos registrados: '+conflicts+'. Se conservan los registros existentes.';
+}
+function awsSummaryPanel(){
+  let html='<div class="actions"><button class="button" id="aws-refresh" '+(awsBusy?'disabled':'')+'>'+(awsBusy?'Sincronizando AWS…':'Sincronizar AWS y actualizar resumen')+'</button><button class="row-edit" data-go="aws">Ver inventario completo</button></div>';
+  if(awsBusy)html+='<p role="status">Consultando AWS en tiempo real…</p>';
+  else if(awsFailure)html+='<p class="bad" role="alert">'+esc(awsFailure)+'</p>';
+  else if(awsObservation){
+    const a=awsObservation,s=a.sections.instances,instances=s?.status==='ok'?s.items:[];
+    html+='<p class="muted">Fuente: '+esc(a.source)+' · '+esc(a.region)+' · '+esc(awsTime(a.queriedAt))+' · '+(a.status==='ok'?'Consulta completa':'Consulta parcial')+'</p>';
+    if(s?.status==='ok')html+=table(['Instancia','Estado EC2','IP privada'],instances.map(x=>[x.name||x.instanceId,x.state,x.privateIpAddress]));
+    else html+='<p class="bad">Estado de instancias no disponible.</p>';
+    if(awsMergeNote)html+='<p class="muted">'+esc(awsMergeNote)+'</p>';
+  }else html+='<p class="muted">Presiona el botón para consultar el estado actual de las instancias.</p>';
+  html+='<p class="muted">El avance, pruebas, controles NIST y riesgos se calculan desde los registros del proyecto. AWS no certifica automáticamente su cumplimiento.</p>';
+  return panel('Infraestructura AWS · Estado actual',html);
+}
 document.addEventListener('click',async event=>{
   if(event.target.closest('#aws-refresh')&&!awsBusy){
-    awsBusy=true;awsObservation=null;awsFailure='';show('aws');
+    const page=active;
+    awsBusy=true;awsObservation=null;awsFailure='';awsMergeNote='';if(page==='home'||page==='aws')show(page);
     try{
       const res=await fetch('/api/aws',{headers:{'X-CS-AWS':'inventory'},credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(90000)});
       if(res.status===401||res.redirected)throw Error(awsMessage('SESSION'));
@@ -47,7 +95,8 @@ document.addEventListener('click',async event=>{
       if(!res.ok||!['ok','partial'].includes(data.status))throw Error(awsMessage(data.code));
       if(!data.sections||!data.region||!data.vpcId||!data.queriedAt)throw Error('Respuesta incompleta de la función de inventario.');
       awsObservation=data;
-    }catch(e){awsFailure=e.message||'Error de conexión.';}finally{awsBusy=false;if(active==='aws')show('aws');}
+      awsMergeNote=applyAwsObserved(data);
+    }catch(e){awsFailure=e.message||'Error de conexión.';}finally{awsBusy=false;if(active==='aws'||active==='home')show(active);}
   }
   if(event.target.closest('#aws-export')&&awsObservation){
     const url=URL.createObjectURL(new Blob([JSON.stringify(awsObservation,null,2)],{type:'application/json'}));
