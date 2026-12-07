@@ -6,8 +6,8 @@
     "docente": "Daniel Ruz Moreno",
     "sede": "INACAP La Serena",
     "numeroLista": "01",
-    "estudiante": null,
-    "fechaEntrega": null,
+    "estudiante": "Vicente Esteban Aguirre Campos",
+    "fechaEntrega": "2026-12-10",
     "empresa": {
       "nombre": "Titan Security",
       "ubicacion": "La Serena, Chile",
@@ -31,7 +31,7 @@
         "JavaScript"
       ],
       "bibliotecaPdf": null,
-      "estadoPublicacion": "integracion_configurada_sin_aplicacion"
+      "estadoPublicacion": "publicado_api_aws_verificada"
     },
     "aplicacionCaso": {
       "nombre": "InfraGuard",
@@ -50,7 +50,8 @@
         "mantenimientos"
       ],
       "nota": "El modelo relacional definitivo incluirá lo necesario para autenticar usuarios según RF-10."
-    }
+    },
+    "carrera": "Ingeniería en Informática"
   },
   "planificacion": {
     "roles": [
@@ -58,8 +59,1054 @@
       "desarrollo",
       "auditoria"
     ],
-    "hitos": [],
-    "tareas": []
+    "hitos": [
+      {
+        "id": "H-01",
+        "nombre": "Análisis y preparación",
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02"
+      },
+      {
+        "id": "H-02",
+        "nombre": "CloudSentinel: desarrollo",
+        "estado": "en_progreso",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": null
+      },
+      {
+        "id": "H-03",
+        "nombre": "Diseño Cloud y NIST",
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null
+      },
+      {
+        "id": "H-04",
+        "nombre": "Red e instancias AWS",
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07"
+      },
+      {
+        "id": "H-05",
+        "nombre": "InfraGuard y MariaDB",
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07"
+      },
+      {
+        "id": "H-06",
+        "nombre": "Endurecimiento de Ubuntu",
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06"
+      },
+      {
+        "id": "H-07",
+        "nombre": "Disponibilidad y respaldo",
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06"
+      },
+      {
+        "id": "H-08",
+        "nombre": "Validación técnica",
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null
+      },
+      {
+        "id": "H-09",
+        "nombre": "Evaluación y mejoras",
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null
+      },
+      {
+        "id": "H-10",
+        "nombre": "Entrega y defensa",
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null
+      }
+    ],
+    "tareas": [
+      {
+        "id": "T-01",
+        "hitoId": "H-01",
+        "nombre": "Revisar pauta y rúbrica",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-02",
+        "hitoId": "H-01",
+        "nombre": "Definir Titan Security y las dos aplicaciones",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-01"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-03",
+        "hitoId": "H-01",
+        "nombre": "Definir contexto, problemática y características",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-02"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-04",
+        "hitoId": "H-01",
+        "nombre": "Identificar actores, procesos y necesidades",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-03"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-05",
+        "hitoId": "H-01",
+        "nombre": "Definir los 73 RF y RNF",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-03",
+          "T-04"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-06",
+        "hitoId": "H-01",
+        "nombre": "Identificar dependencias y limitaciones",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-05"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-07",
+        "hitoId": "H-02",
+        "nombre": "Crear repositorio GitHub público",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-01"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-08",
+        "hitoId": "H-02",
+        "nombre": "Vincular Cloudflare Pages con GitHub",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-07"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-09",
+        "hitoId": "H-02",
+        "nombre": "Crear y publicar el modelo de datos JSON",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-05",
+          "T-06",
+          "T-07"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-10",
+        "hitoId": "H-02",
+        "nombre": "Definir identidad visual y logo",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-02"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-11",
+        "hitoId": "H-02",
+        "nombre": "Desarrollar interfaz inicial HTML, CSS y JavaScript",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-09",
+          "T-10"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-12",
+        "hitoId": "H-02",
+        "nombre": "Publicar interfaz inicial de CloudSentinel",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-08",
+          "T-11"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-02",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-13",
+        "hitoId": "H-02",
+        "nombre": "Implementar y verificar planificación editable y Gantt",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-12"
+        ],
+        "estado": "completada",
+        "fechaInicio": "2026-12-02",
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T21:52:08.671Z",
+            "estado": "en_progreso",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-14",
+        "hitoId": "H-02",
+        "nombre": "Completar formularios de problemática y requerimientos",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-12"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-15",
+        "hitoId": "H-02",
+        "nombre": "Implementar formularios de análisis Cloud y NIST",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-12"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-16",
+        "hitoId": "H-02",
+        "nombre": "Implementar edición de infraestructura, bitácora y evidencias",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-12"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-17",
+        "hitoId": "H-02",
+        "nombre": "Completar pruebas, hallazgos, CIA, riesgos y mejoras",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-12"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T22:16:32Z",
+        "origenFechas": "Cierre retrospectivo del 07/12/2026; inicio no documentado.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T22:16:32Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-18",
+        "hitoId": "H-02",
+        "nombre": "Generar PDF dinámico con secciones 0–7",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-13",
+          "T-14",
+          "T-15",
+          "T-16",
+          "T-17"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-19",
+        "hitoId": "H-02",
+        "nombre": "Verificar persistencia, importación y exportación completa",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-13",
+          "T-14",
+          "T-15",
+          "T-16",
+          "T-17"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-20",
+        "hitoId": "H-03",
+        "nombre": "Comparar AWS con otro proveedor usando fuentes oficiales",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-05",
+          "T-06"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-21",
+        "hitoId": "H-03",
+        "nombre": "Confirmar direccionamiento del segundo octeto con docente",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-01"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-22",
+        "hitoId": "H-03",
+        "nombre": "Seleccionar y justificar controles NIST, riesgos y capas",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-05",
+          "T-20"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-23",
+        "hitoId": "H-04",
+        "nombre": "Crear VPC, subredes, IGW y tablas de rutas propias",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-21"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-24",
+        "hitoId": "H-04",
+        "nombre": "Configurar Security Groups y justificar zona de disponibilidad",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-23"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-25",
+        "hitoId": "H-04",
+        "nombre": "Crear instancias Ubuntu web-01 y bd-01",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-24"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-26",
+        "hitoId": "H-05",
+        "nombre": "Crear modelo relacional y usuario MariaDB de mínimo privilegio",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-25"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-27",
+        "hitoId": "H-05",
+        "nombre": "Desarrollar InfraGuard: formularios, consultas y autorización",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-05"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-28",
+        "hitoId": "H-05",
+        "nombre": "Desplegar Flask, Gunicorn y Nginx; verificar integración",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-26",
+          "T-27"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-29",
+        "hitoId": "H-04",
+        "nombre": "Retirar salida temporal a Internet de la BD y verificar rutas",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-26"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-30",
+        "hitoId": "H-06",
+        "nombre": "Configurar grupos, usuarios, directorios y sudoers en ambas instancias",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-25"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-31",
+        "hitoId": "H-06",
+        "nombre": "Endurecer SSH, llaves ED25519 y MFA TOTP",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-30"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-32",
+        "hitoId": "H-06",
+        "nombre": "Aplicar firewall UFW coherente con los Security Groups",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-24",
+          "T-25"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-33",
+        "hitoId": "H-06",
+        "nombre": "Configurar auditd y registros de acceso SSH",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-30",
+          "T-31"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-34",
+        "hitoId": "H-07",
+        "nombre": "Configurar LUKS y montar /respaldos en ambas instancias",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-25"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-35",
+        "hitoId": "H-07",
+        "nombre": "Automatizar backup diario de BD mediante cron",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-26",
+          "T-34"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-36",
+        "hitoId": "H-07",
+        "nombre": "Probar restauración y crear snapshots de ambos servidores",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "dependenciasIds": [
+          "T-35"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-06",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-37",
+        "hitoId": "H-08",
+        "nombre": "Ejecutar P1–P4 y registrar evidencias reales",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-28",
+          "T-29",
+          "T-32"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": null,
+        "fechaTerminoPlanificada": null,
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "historial": []
+      },
+      {
+        "id": "T-38",
+        "hitoId": "H-08",
+        "nombre": "Ejecutar P5–P8 y registrar evidencias reales",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-31",
+          "T-33",
+          "T-36"
+        ],
+        "estado": "completada",
+        "fechaInicio": null,
+        "fechaTermino": "2026-12-07",
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T22:16:32Z",
+        "origenFechas": "Cierre retrospectivo del 07/12/2026; inicio no documentado.",
+        "historial": [
+          {
+            "fecha": "2026-12-07T22:16:32Z",
+            "estado": "completada",
+            "tipo": "registro_retrospectivo"
+          }
+        ]
+      },
+      {
+        "id": "T-39",
+        "hitoId": "H-08",
+        "nombre": "Verificar controles adicionales y rendimiento de InfraGuard",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-22",
+          "T-37",
+          "T-38"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-40",
+        "hitoId": "H-09",
+        "nombre": "Analizar hallazgos, CIA, riesgos residuales y Gobierno TI",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-39"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-41",
+        "hitoId": "H-09",
+        "nombre": "Definir mejoras, conclusiones y contrastar requisitos con NIST",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-40"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-09",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-42",
+        "hitoId": "H-10",
+        "nombre": "Revisar rúbrica y generar PDF final desde los datos",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-18",
+          "T-19",
+          "T-41"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-10",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-43",
+        "hitoId": "H-10",
+        "nombre": "Exportar JSON final a GitHub y completar README",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "dependenciasIds": [
+          "T-42"
+        ],
+        "estado": "en_progreso",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-10",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      },
+      {
+        "id": "T-44",
+        "hitoId": "H-10",
+        "nombre": "Verificar aplicaciones y AWS; preparar demostración en vivo",
+        "responsable": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "dependenciasIds": [
+          "T-43"
+        ],
+        "estado": "pendiente",
+        "fechaInicio": null,
+        "fechaTermino": null,
+        "fechaInicioPlanificada": "2026-12-08",
+        "fechaTerminoPlanificada": "2026-12-10",
+        "fechaCreacion": "2026-12-07T21:52:08.671Z",
+        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
+        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "historial": []
+      }
+    ],
+    "versionModulo": 1,
+    "fechaInicioProyecto": "2026-12-02",
+    "fechaMetaProyecto": "2026-12-10",
+    "participantes": [
+      {
+        "id": "PAR-01",
+        "nombre": "Vicente Esteban Aguirre Campos",
+        "rol": "administracion",
+        "responsabilidad": "Arquitectura, acceso, respaldo y operación"
+      },
+      {
+        "id": "PAR-02",
+        "nombre": "Vicente Esteban Aguirre Campos",
+        "rol": "desarrollo",
+        "responsabilidad": "InfraGuard, CloudSentinel, modelo y despliegue"
+      },
+      {
+        "id": "PAR-03",
+        "nombre": "Vicente Esteban Aguirre Campos",
+        "rol": "auditoria",
+        "responsabilidad": "Validación, evidencias, controles y riesgos"
+      }
+    ]
   },
   "problematica": {
     "contexto": "Titan Security presta servicios de soporte informático, mantenimiento de infraestructura tecnológica y seguridad de la información. Debido al crecimiento de la empresa, necesita centralizar la información de sus computadores, servidores y dispositivos de red, vulnerabilidades y mantenimientos.",
@@ -348,6 +1395,12 @@
         "descripcion": "Direccionamiento sin confirmar",
         "tratamiento": "No crear VPC hasta confirmar subredes y máscaras.",
         "origen": "diseno_proyecto"
+      },
+      {
+        "id": "LIM-99",
+        "descripcion": "AWS Academy: credenciales temporales, una AZ, acceso administrativo por IP dinámica.",
+        "tratamiento": "Renovar sesión, conservar mínimo privilegio y prever recuperación.",
+        "origen": "Implementación y validación real"
       }
     ]
   },
@@ -362,7 +1415,14 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-18"
+      ],
+      "evidenciasIds": [
+        "EV-INF-34"
+      ],
+      "verificacion": "Registro TEST-P1-001 visible en inventario."
     },
     {
       "id": "RF-02",
@@ -374,7 +1434,15 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-18"
+      ],
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-36"
+      ],
+      "verificacion": "Consulta inventario y SQL: 46 activos."
     },
     {
       "id": "RF-03",
@@ -386,7 +1454,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-18"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-04",
@@ -398,7 +1471,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-05",
@@ -410,7 +1488,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-06",
@@ -422,7 +1505,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-07",
@@ -434,7 +1522,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-08",
@@ -446,7 +1539,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-18"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-09",
@@ -458,7 +1556,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-18"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RF-10",
@@ -470,7 +1573,16 @@
         "CP-03"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-01",
+        "NIST-02",
+        "NIST-05",
+        "NIST-07",
+        "NIST-08"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Estudiante confirma acceso válido, MFA y recuperación por correo; comprobar captura no sensible si se requiere."
     },
     {
       "id": "RF-11",
@@ -480,7 +1592,15 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-28"
+      ],
+      "evidenciasIds": [
+        "EV-INF-40"
+      ],
+      "verificacion": "Panel calcula indicadores desde registro; inventario AWS consulta real."
     },
     {
       "id": "RF-12",
@@ -490,7 +1610,13 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-15",
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-13",
@@ -500,7 +1626,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-14",
@@ -510,7 +1641,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-15",
@@ -520,7 +1656,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Comparación AWS/Azure conservada; cotización Azure no acreditada como oficial."
     },
     {
       "id": "RF-16",
@@ -530,7 +1671,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-17",
@@ -540,7 +1686,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-18",
@@ -550,7 +1701,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-19",
@@ -560,7 +1716,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-20",
@@ -570,7 +1731,13 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-27",
+        "NIST-29"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-21",
@@ -580,7 +1747,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-22",
@@ -590,7 +1762,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-29"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-23",
@@ -600,7 +1777,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-24",
@@ -610,7 +1792,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RF-25",
@@ -620,7 +1807,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-26",
@@ -630,7 +1822,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-27",
@@ -640,7 +1837,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RF-28",
@@ -650,7 +1852,13 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-28"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-29",
@@ -660,7 +1868,13 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-28"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-30",
@@ -670,7 +1884,12 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-31",
@@ -680,7 +1899,12 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-29"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-32",
@@ -690,7 +1914,12 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RF-33",
@@ -700,7 +1929,12 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-01",
@@ -714,7 +1948,16 @@
       "controlesNistPreliminares": [
         "SC-7"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-40",
+        "EV-INF-41"
+      ],
+      "verificacion": "VPC y CIDR observados en API."
     },
     {
       "id": "RNF-02",
@@ -728,7 +1971,16 @@
       "controlesNistPreliminares": [
         "SC-7"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-29",
+        "EV-INF-41"
+      ],
+      "verificacion": "Subredes y rutas separadas; API y captura."
     },
     {
       "id": "RNF-03",
@@ -742,7 +1994,16 @@
       "controlesNistPreliminares": [
         "SC-7"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-25",
+        "EV-INF-35",
+        "EV-INF-41"
+      ],
+      "verificacion": "Sin IP pública BD; ping/curl fallidos y Nmap filtrado."
     },
     {
       "id": "RNF-04",
@@ -756,7 +2017,19 @@
       "controlesNistPreliminares": [
         "SC-7"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-17",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-04",
+        "EV-INF-35",
+        "EV-INF-40"
+      ],
+      "verificacion": "Reglas SG verificadas por API; UFW y escaneo."
     },
     {
       "id": "RNF-05",
@@ -770,7 +2043,17 @@
       "controlesNistPreliminares": [
         "SC-7"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-16",
+        "NIST-17",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-04"
+      ],
+      "verificacion": "UFW activo en ambos servidores."
     },
     {
       "id": "RNF-06",
@@ -785,7 +2068,17 @@
         "AC-3",
         "SC-7"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-17",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-03",
+        "EV-INF-36"
+      ],
+      "verificacion": "Conexión web a BD y SG de origen; sin exposición externa."
     },
     {
       "id": "RNF-07",
@@ -800,7 +2093,17 @@
         "AC-2",
         "AC-5"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-01",
+        "NIST-03",
+        "NIST-07"
+      ],
+      "evidenciasIds": [
+        "EV-INF-07",
+        "EV-INF-08"
+      ],
+      "verificacion": "Usuarios y grupos de las tres áreas."
     },
     {
       "id": "RNF-08",
@@ -814,7 +2117,15 @@
       "controlesNistPreliminares": [
         "AC-3"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-03"
+      ],
+      "evidenciasIds": [
+        "EV-INF-07",
+        "EV-INF-08"
+      ],
+      "verificacion": "Directorios con permisos diferenciados."
     },
     {
       "id": "RNF-09",
@@ -828,7 +2139,17 @@
       "controlesNistPreliminares": [
         "AC-6"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-03",
+        "NIST-04"
+      ],
+      "evidenciasIds": [
+        "EV-INF-10",
+        "EV-INF-38",
+        "EV-INF-39"
+      ],
+      "verificacion": "Sudoers diferenciado y rechazo dev01."
     },
     {
       "id": "RNF-10",
@@ -843,7 +2164,19 @@
         "AC-17",
         "IA-2"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07",
+        "NIST-16"
+      ],
+      "evidenciasIds": [
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-31",
+        "EV-INF-32"
+      ],
+      "verificacion": "Contraseña y root rechazados."
     },
     {
       "id": "RNF-11",
@@ -857,7 +2190,14 @@
       "controlesNistPreliminares": [
         "IA-5"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07",
+        "NIST-09"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Llaves SSH operativas; confirmar tipo ED25519 de las tres cuentas por servidor."
     },
     {
       "id": "RNF-12",
@@ -872,7 +2212,13 @@
         "AC-7",
         "AC-12"
       ],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-05",
+        "NIST-16"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RNF-13",
@@ -886,7 +2232,19 @@
       "controlesNistPreliminares": [
         "IA-2(1)"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-08"
+      ],
+      "evidenciasIds": [
+        "EV-INF-06A",
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-33",
+        "EV-INF-37"
+      ],
+      "verificacion": "Configuración efectiva y rechazo sin segundo factor demostrados."
     },
     {
       "id": "RNF-14",
@@ -901,7 +2259,17 @@
         "AC-3",
         "AC-17"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-01",
+        "NIST-06",
+        "NIST-16"
+      ],
+      "evidenciasIds": [
+        "EV-INF-11",
+        "EV-INF-12"
+      ],
+      "verificacion": "AllowGroups configurado."
     },
     {
       "id": "RNF-15",
@@ -915,7 +2283,15 @@
       "controlesNistPreliminares": [
         "AC-6"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-04"
+      ],
+      "evidenciasIds": [
+        "EV-INF-16",
+        "EV-INF-36"
+      ],
+      "verificacion": "Usuario exclusivo infraguard_app y origen 10.1.1.97."
     },
     {
       "id": "RNF-16",
@@ -929,7 +2305,12 @@
       "controlesNistPreliminares": [
         "IA-5"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-09"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-17",
@@ -943,7 +2324,14 @@
       "controlesNistPreliminares": [
         "AC-3"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-02",
+        "NIST-04",
+        "NIST-26"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-18",
@@ -957,7 +2345,17 @@
       "controlesNistPreliminares": [
         "SC-28"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22"
+      ],
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-42"
+      ],
+      "verificacion": "LUKS2 montado en ambos servidores; P8 ejecutada en bd-01: lectura del área cifrada con mapper cerrado y reapertura correcta."
     },
     {
       "id": "RNF-19",
@@ -972,7 +2370,12 @@
       "controlesNistPreliminares": [
         "SC-8"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-20"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "HTTPS operativo según sesión; verificar confianza del certificado y redirección HTTP."
     },
     {
       "id": "RNF-20",
@@ -987,7 +2390,15 @@
       "controlesNistPreliminares": [
         "SI-10"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "evidenciasIds": [
+        "EV-INF-43"
+      ],
+      "verificacion": "Se almacenó IPv4 fuera de rango. Corrección pendiente: validar en servidor y cliente IP, códigos, fechas, longitudes, CVE/CVSS y valores permitidos; repetir casos válidos e inválidos."
     },
     {
       "id": "RNF-21",
@@ -1002,7 +2413,12 @@
       "controlesNistPreliminares": [
         "SI-10"
       ],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
     },
     {
       "id": "RNF-22",
@@ -1017,7 +2433,12 @@
       "controlesNistPreliminares": [
         "SI-7"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Esquema relacional y 14 tablas observados; comprobar restricciones y claves foráneas mediante SQL."
     },
     {
       "id": "RNF-23",
@@ -1032,7 +2453,17 @@
         "AU-2",
         "AU-12"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-12",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14"
+      ],
+      "verificacion": "Reglas auditd en ambos hosts."
     },
     {
       "id": "RNF-24",
@@ -1046,7 +2477,17 @@
       "controlesNistPreliminares": [
         "AU-2"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-11",
+        "NIST-12",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-39"
+      ],
+      "verificacion": "Denegación sudo registrada."
     },
     {
       "id": "RNF-25",
@@ -1061,7 +2502,17 @@
         "AU-2",
         "AU-12"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-11",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14"
+      ],
+      "verificacion": "Reglas de auditoría para cambios de archivos críticos."
     },
     {
       "id": "RNF-26",
@@ -1075,7 +2526,15 @@
       "controlesNistPreliminares": [
         "AU-12"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-10",
+        "NIST-12",
+        "NIST-14"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-27",
@@ -1089,7 +2548,12 @@
       "controlesNistPreliminares": [
         "AU-9"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-13"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-28",
@@ -1103,7 +2567,14 @@
       "controlesNistPreliminares": [
         "CP-2"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-30"
+      ],
+      "evidenciasIds": [
+        "EV-INF-41"
+      ],
+      "verificacion": "us-east-1a; misma AZ justificada, no alta disponibilidad."
     },
     {
       "id": "RNF-29",
@@ -1117,7 +2588,14 @@
       "controlesNistPreliminares": [
         "CP-9"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-23"
+      ],
+      "evidenciasIds": [
+        "EV-INF-22"
+      ],
+      "verificacion": "Cron activo y respaldo ejecutado."
     },
     {
       "id": "RNF-30",
@@ -1132,7 +2610,20 @@
         "CP-9",
         "SC-28"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22",
+        "NIST-23"
+      ],
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-21",
+        "EV-INF-22",
+        "EV-INF-42"
+      ],
+      "verificacion": "Archivos generados dentro de /respaldos cifrado. P8 ejecutada en bd-01: lectura del área cifrada con mapper cerrado y reapertura correcta."
     },
     {
       "id": "RNF-31",
@@ -1147,7 +2638,14 @@
         "CP-4",
         "CP-10"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-24"
+      ],
+      "evidenciasIds": [
+        "EV-INF-23"
+      ],
+      "verificacion": "Restauración y contraste de producción/restauración."
     },
     {
       "id": "RNF-32",
@@ -1161,7 +2659,16 @@
       "controlesNistPreliminares": [
         "CP-9"
       ],
-      "estado": "pendiente"
+      "estado": "verificado",
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-23"
+      ],
+      "evidenciasIds": [
+        "EV-INF-24",
+        "EV-INF-40"
+      ],
+      "verificacion": "Snapshots registrados y API confirma cinco asociados."
     },
     {
       "id": "RNF-33",
@@ -1175,7 +2682,13 @@
       "controlesNistPreliminares": [
         "CP-2"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-27",
+        "NIST-28"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-34",
@@ -1187,7 +2700,12 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "pendiente",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "No se ha medido el rendimiento con diez usuarios concurrentes; no inventar resultado."
     },
     {
       "id": "RNF-35",
@@ -1197,7 +2715,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Persistencia implementada en localStorage/IndexedDB; comprobar recarga después de importar."
     },
     {
       "id": "RNF-36",
@@ -1207,7 +2730,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Importación implementada; restauración completa en navegador aún por verificar."
     },
     {
       "id": "RNF-37",
@@ -1217,7 +2745,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Generación PDF implementada; comprobar contenido tras regeneración."
     },
     {
       "id": "RNF-38",
@@ -1227,7 +2760,13 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "implementado",
+      "controlesNistIds": [
+        "NIST-15",
+        "NIST-30"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Módulo y estructura presentes en CloudSentinel; validación funcional específica pendiente."
     },
     {
       "id": "RNF-39",
@@ -1237,7 +2776,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-15"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
     },
     {
       "id": "RNF-40",
@@ -1252,52 +2796,904 @@
       "controlesNistPreliminares": [
         "IA-5"
       ],
-      "estado": "pendiente"
+      "estado": "en_progreso",
+      "controlesNistIds": [
+        "NIST-09"
+      ],
+      "evidenciasIds": [],
+      "verificacion": "Secretos fuera de código según diseño; verificar historial Git y rotar credenciales previamente compartidas."
     }
   ],
   "cloud": {
-    "alternativas": [],
-    "proveedorImplementacion": "AWS Academy",
-    "seleccionJustificada": null,
-    "estado": "pendiente"
-  },
-  "controlesNist": [],
-  "infraestructura": {
-    "estado": "planificada",
-    "region": null,
-    "zonaDisponibilidad": null,
-    "justificacionZona": null,
-    "direccionamiento": {
-      "estado": "pendiente_confirmacion_docente",
-      "octetoNumeroLista": 3,
-      "hipotesisNoConfirmada": {
-        "vpc": "10.0.0.0/16",
-        "publica": "10.0.1.0/24",
-        "privada": "10.0.2.0/24"
+    "alternativas": [
+      {
+        "moneda": "USD",
+        "fechaEstimacion": "2026-12-04",
+        "requerimientosIds": [
+          "RF-15",
+          "RNF-01",
+          "RNF-02",
+          "RNF-03",
+          "RNF-04",
+          "RNF-06",
+          "RNF-16",
+          "RNF-18",
+          "RNF-28",
+          "RNF-29",
+          "RNF-31",
+          "RNF-32",
+          "RNF-33",
+          "RNF-34"
+        ],
+        "id": "CL-01",
+        "proveedor": "Amazon AWS",
+        "region": "us-east-1 · Norte de Virginia",
+        "servicios": "2 EC2 t3.micro Linux (2 vCPU, 1 GiB RAM cada una); VPC, 2 subredes, IGW, Security Groups; EBS gp3 (32 + 10 GB por servidor), snapshots y 1 IPv4 pública.",
+        "seguridad": "VPC y SG con aislamiento de BD; IAM y CloudTrail como servicios comerciales. En Academy: mínimo privilegio, UFW, SSH/MFA, auditd y LUKS en Ubuntu.",
+        "disponibilidad": "Zonas de disponibilidad, snapshots EBS, respaldo diario y restauración de BD. Sin redundancia activa.",
+        "costoMensual": 30.25,
+        "fuente": "https://calculator.aws/",
+        "estadoCotizacion": "Calculadora oficial: importes confirmados por estudiante",
+        "supuestos": "730 h/mes, bajo demanda, 42 GB EBS por servidor, 3000 IOPS y 125 MBps, snapshots mensuales con 10 GB cambiados por instancia. Una IPv4 pública. Sin NAT permanente, impuestos, tráfico adicional ni créditos de CPU excedentes.",
+        "desglose": "EC2: USD 15,18; EBS: USD 6,72; snapshots: USD 4,70 (diferencia calculada del subtotal); IPv4: USD 3,65. Subtotal EC2/EBS/snapshots: USD 26,60.",
+        "beneficios": "Acceso mediante AWS Academy, compatibilidad con la pauta, aislamiento de red y respaldo por volúmenes.",
+        "limitaciones": "Academy restringe IAM, CloudTrail y cifrado EBS; 1 GiB RAM limita rendimiento. Sin redundancia activa.",
+        "riesgos": "Errores de rutas o SG, agotamiento de recursos, puntos únicos de falla y expiración de sesión del laboratorio."
       },
-      "cidrVpc": null,
-      "cidrPublica": null,
-      "cidrPrivada": null
+      {
+        "moneda": "USD",
+        "fechaEstimacion": "2026-12-04",
+        "requerimientosIds": [
+          "RF-15",
+          "RNF-01",
+          "RNF-02",
+          "RNF-03",
+          "RNF-04",
+          "RNF-06",
+          "RNF-16",
+          "RNF-18",
+          "RNF-28",
+          "RNF-29",
+          "RNF-31",
+          "RNF-32",
+          "RNF-33",
+          "RNF-34"
+        ],
+        "id": "CL-02",
+        "proveedor": "Microsoft Azure",
+        "region": "East US",
+        "servicios": "2 VM B2ats_v2 Linux (2 vCPU, 1 GiB RAM cada una); VNet, 2 subredes, NSG; Managed Disks Standard SSD (32 + 16 GiB por servidor), snapshots y 1 IPv4 pública.",
+        "seguridad": "VNet/NSG y rutas con BD privada; Entra ID/RBAC, Activity Log y controles equivalentes en Ubuntu.",
+        "disponibilidad": "Zonas de disponibilidad según soporte de SKU/región, snapshots de discos, respaldo/restauración de BD. Sin redundancia activa.",
+        "costoMensual": 29.27,
+        "fuente": "https://azure.microsoft.com/es-es/pricing/calculator/",
+        "estadoCotizacion": "Referencial: pendiente de validar en calculadora oficial",
+        "supuestos": "730 h/mes, pago por uso, SSD E4 de 32 GiB y E3 de 16 GiB por VM. Snapshots estimados por equivalencia con AWS, no tarifa verificada. Sin impuestos, operaciones de disco, tráfico adicional ni recursos temporales.",
+        "desglose": "VM: USD 13,72; discos principales: USD 4,80; discos adicionales: USD 2,40; snapshots estimados: USD 4,70; IPv4 estimada: USD 3,65. Importes referenciales pendientes de presupuesto oficial.",
+        "beneficios": "Servicios equivalentes, integración Microsoft y controles de identidad y red.",
+        "limitaciones": "No es la plataforma exigida; cotización no confirmada, discos de rendimiento no idéntico y 1 GiB RAM por VM.",
+        "riesgos": "Errores de NSG/rutas, costos variables por operaciones y tráfico, agotamiento de recursos y puntos únicos de falla."
+      }
+    ],
+    "proveedorImplementacion": "AWS Academy",
+    "seleccionJustificada": "AWS es la plataforma exigida por la evaluación y satisface los requerimientos de aislamiento web/BD, acceso restringido y recuperación. El presupuesto AWS se obtuvo de su calculadora oficial; Azure sigue siendo referencial. La selección responde a adecuación técnica y académica, no a ser necesariamente más barato.",
+    "estado": "en_progreso",
+    "impactoGobiernoTI": "Identidad y mínimo privilegio, separación de red, monitoreo, auditoría, respaldo y continuidad. Las restricciones de Academy se compensarán en Ubuntu y se validarán con evidencias.",
+    "requerimientosIds": [
+      "RF-15",
+      "RNF-01",
+      "RNF-02",
+      "RNF-03",
+      "RNF-04",
+      "RNF-06",
+      "RNF-16",
+      "RNF-18",
+      "RNF-28",
+      "RNF-29",
+      "RNF-31",
+      "RNF-32",
+      "RNF-33",
+      "RNF-34"
+    ]
+  },
+  "controlesNist": [
+    {
+      "id": "NIST-01",
+      "codigo": "AC-2",
+      "nombre": "Gestión de cuentas",
+      "riesgoMitigado": "Cuentas no autorizadas",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-07",
+        "RNF-14",
+        "RF-10"
+      ],
+      "justificacion": "Usuarios y grupos funcionales en ambos hosts; revisar ciclo completo de altas/bajas.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-07",
+        "EV-INF-08",
+        "EV-INF-17"
+      ]
+    },
+    {
+      "id": "NIST-02",
+      "codigo": "AC-3",
+      "nombre": "Aplicación del acceso",
+      "riesgoMitigado": "Acceso indebido",
+      "puntoAplicacion": "InfraGuard, Nginx, Gunicorn",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-04"
+      ],
+      "requerimientosIds": [
+        "RNF-17",
+        "RF-10"
+      ],
+      "justificacion": "InfraGuard verifica autorización y sesiones; escenarios negativos por rol de app pendientes.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-18",
+        "EV-INF-34"
+      ]
+    },
+    {
+      "id": "NIST-03",
+      "codigo": "AC-5",
+      "nombre": "Separación de funciones",
+      "riesgoMitigado": "Concentración de privilegios",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-07",
+        "RNF-08",
+        "RNF-09"
+      ],
+      "justificacion": "Grupos administración, desarrollo y auditoría diferenciados.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-07",
+        "EV-INF-08",
+        "EV-INF-38",
+        "EV-INF-10",
+        "EV-INF-06B",
+        "EV-INF-09"
+      ]
+    },
+    {
+      "id": "NIST-04",
+      "codigo": "AC-6",
+      "nombre": "Mínimo privilegio",
+      "riesgoMitigado": "Escalada de privilegios",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-09",
+        "RNF-15",
+        "RNF-17"
+      ],
+      "justificacion": "Sudo específico; dev denegado y registrado; cuenta de BD restringida.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-10",
+        "EV-INF-16",
+        "EV-INF-38",
+        "EV-INF-39",
+        "EV-INF-06B",
+        "EV-INF-09"
+      ]
+    },
+    {
+      "id": "NIST-05",
+      "codigo": "AC-7",
+      "nombre": "Intentos de inicio de sesión fallidos",
+      "riesgoMitigado": "Fuerza bruta",
+      "puntoAplicacion": "InfraGuard, Nginx, Gunicorn",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-04"
+      ],
+      "requerimientosIds": [
+        "RNF-12",
+        "RF-10"
+      ],
+      "justificacion": "SSH MaxAuthTries 3; aplicación registra y limita intentos; falta prueba de límites completa.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-11",
+        "EV-INF-12"
+      ]
+    },
+    {
+      "id": "NIST-06",
+      "codigo": "AC-17",
+      "nombre": "Acceso remoto",
+      "riesgoMitigado": "SSH no autorizado",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-04",
+        "RNF-10",
+        "RNF-11",
+        "RNF-13",
+        "RNF-14",
+        "RNF-26"
+      ],
+      "justificacion": "SG /32, llaves y MFA para administración; probar desde IP no autorizada con registro correlacionado.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-06A",
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-31",
+        "EV-INF-32",
+        "EV-INF-05",
+        "EV-INF-33",
+        "EV-INF-37"
+      ]
+    },
+    {
+      "id": "NIST-07",
+      "codigo": "IA-2",
+      "nombre": "Identificación y autenticación",
+      "riesgoMitigado": "Suplantación",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-07",
+        "RNF-10",
+        "RNF-11",
+        "RF-10"
+      ],
+      "justificacion": "Identidad individual y autenticación SSH.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-06A",
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-05",
+        "EV-INF-17",
+        "EV-INF-33"
+      ]
+    },
+    {
+      "id": "NIST-08",
+      "codigo": "IA-2(1)",
+      "nombre": "MFA de cuentas privilegiadas",
+      "riesgoMitigado": "Robo de llave",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-13",
+        "RF-10"
+      ],
+      "justificacion": "Match Group administracion exige publickey y keyboard-interactive PAM; prueba de rechazo registrada en sesión, falta captura negativa.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-06A",
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-33",
+        "EV-INF-37"
+      ]
+    },
+    {
+      "id": "NIST-09",
+      "codigo": "IA-5",
+      "nombre": "Gestión de autenticadores",
+      "riesgoMitigado": "Compromiso de credenciales",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-11",
+        "RNF-16",
+        "RNF-40"
+      ],
+      "justificacion": "Llaves y TOTP; credenciales SMTP/DB fuera de app.py. Rotación y revisión de repositorio pendientes.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-11",
+        "EV-INF-12"
+      ]
+    },
+    {
+      "id": "NIST-10",
+      "codigo": "AU-2",
+      "nombre": "Registro de eventos",
+      "riesgoMitigado": "Eventos sin trazabilidad",
+      "puntoAplicacion": "auditd y registros",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-06"
+      ],
+      "requerimientosIds": [
+        "RNF-23",
+        "RNF-24",
+        "RNF-25",
+        "RNF-26"
+      ],
+      "justificacion": "Reglas auditd para cambios relevantes y sudo.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14",
+        "EV-INF-39"
+      ]
+    },
+    {
+      "id": "NIST-11",
+      "codigo": "AU-3",
+      "nombre": "Contenido de registros",
+      "riesgoMitigado": "Registro insuficiente",
+      "puntoAplicacion": "auditd y registros",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-06"
+      ],
+      "requerimientosIds": [
+        "RNF-24",
+        "RNF-25"
+      ],
+      "justificacion": "USER_CMD incluye identidad, comando, fecha y resultado.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-39"
+      ]
+    },
+    {
+      "id": "NIST-12",
+      "codigo": "AU-6",
+      "nombre": "Revisión y análisis de registros",
+      "riesgoMitigado": "Incidentes no detectados",
+      "puntoAplicacion": "auditd y registros",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-06"
+      ],
+      "requerimientosIds": [
+        "RNF-23",
+        "RNF-24",
+        "RNF-26"
+      ],
+      "justificacion": "Consulta ausearch; análisis manual, sin alertas centralizadas.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-39"
+      ]
+    },
+    {
+      "id": "NIST-13",
+      "codigo": "AU-9",
+      "nombre": "Protección de información de auditoría",
+      "riesgoMitigado": "Manipulación de logs",
+      "puntoAplicacion": "auditd y registros",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-06"
+      ],
+      "requerimientosIds": [
+        "RNF-27"
+      ],
+      "justificacion": "Acceso administrativo limitado; falta prueba de protección y retención.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14",
+        "EV-INF-38"
+      ]
+    },
+    {
+      "id": "NIST-14",
+      "codigo": "AU-12",
+      "nombre": "Generación de registros",
+      "riesgoMitigado": "Ausencia de registros",
+      "puntoAplicacion": "auditd y registros",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-06"
+      ],
+      "requerimientosIds": [
+        "RNF-23",
+        "RNF-24",
+        "RNF-25",
+        "RNF-26"
+      ],
+      "justificacion": "auditd genera eventos reales de sudo.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14",
+        "EV-INF-39"
+      ]
+    },
+    {
+      "id": "NIST-15",
+      "codigo": "CM-2",
+      "nombre": "Configuración base",
+      "riesgoMitigado": "Configuración no controlada",
+      "puntoAplicacion": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-08"
+      ],
+      "requerimientosIds": [
+        "RF-12",
+        "RF-17",
+        "RF-25",
+        "RF-26",
+        "RF-27",
+        "RNF-35",
+        "RNF-36",
+        "RNF-38",
+        "RNF-39"
+      ],
+      "justificacion": "Archivos y módulos versionados; bitácora y configuración base documentadas.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-18",
+        "EV-INF-40"
+      ]
+    },
+    {
+      "id": "NIST-16",
+      "codigo": "CM-6",
+      "nombre": "Ajustes de configuración",
+      "riesgoMitigado": "Hardening inconsistente",
+      "puntoAplicacion": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "componentesIds": [
+        "CMP-03"
+      ],
+      "requerimientosIds": [
+        "RNF-05",
+        "RNF-10",
+        "RNF-12",
+        "RNF-14"
+      ],
+      "justificacion": "SSH, UFW y systemd; configuración comprobada por comandos.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-04",
+        "EV-INF-02",
+        "EV-INF-18"
+      ]
+    },
+    {
+      "id": "NIST-17",
+      "codigo": "CM-7",
+      "nombre": "Funcionalidad mínima",
+      "riesgoMitigado": "Servicios expuestos",
+      "puntoAplicacion": "Security Groups y UFW",
+      "capa": "red",
+      "componentesIds": [
+        "CMP-02"
+      ],
+      "requerimientosIds": [
+        "RNF-04",
+        "RNF-05",
+        "RNF-06"
+      ],
+      "justificacion": "Puertos limitados y servicio aislado; revisión de servicios completos pendiente.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-04",
+        "EV-INF-35",
+        "EV-INF-27",
+        "EV-INF-30"
+      ]
+    },
+    {
+      "id": "NIST-18",
+      "codigo": "CM-8",
+      "nombre": "Inventario de componentes",
+      "riesgoMitigado": "Activos sin inventario",
+      "puntoAplicacion": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-08"
+      ],
+      "requerimientosIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03",
+        "RF-08",
+        "RF-09",
+        "RF-11",
+        "RNF-01",
+        "RNF-02",
+        "RF-28",
+        "RF-29"
+      ],
+      "justificacion": "Inventario InfraGuard y consulta AWS real de diez secciones.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-36",
+        "EV-INF-40",
+        "EV-INF-41",
+        "EV-INF-15"
+      ]
+    },
+    {
+      "id": "NIST-19",
+      "codigo": "SC-7",
+      "nombre": "Protección de fronteras",
+      "riesgoMitigado": "Exposición de BD",
+      "puntoAplicacion": "AWS VPC, subredes y rutas",
+      "capa": "red",
+      "componentesIds": [
+        "CMP-01"
+      ],
+      "requerimientosIds": [
+        "RNF-01",
+        "RNF-02",
+        "RNF-03",
+        "RNF-04",
+        "RNF-05",
+        "RNF-06"
+      ],
+      "justificacion": "Subred privada sin ruta Internet, Nmap filtrado, conexión interna confirmada.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-25",
+        "EV-INF-29",
+        "EV-INF-35",
+        "EV-INF-36",
+        "EV-INF-41",
+        "EV-INF-27",
+        "EV-INF-28",
+        "EV-INF-30"
+      ]
+    },
+    {
+      "id": "NIST-20",
+      "codigo": "SC-8",
+      "nombre": "Confidencialidad e integridad de transmisión",
+      "riesgoMitigado": "Intercepción",
+      "puntoAplicacion": "InfraGuard, Nginx, Gunicorn",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-04"
+      ],
+      "requerimientosIds": [
+        "RNF-19"
+      ],
+      "justificacion": "HTTPS desplegado; confianza del certificado y validación de cifrado de enlace BD no confirmadas.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-18"
+      ]
+    },
+    {
+      "id": "NIST-21",
+      "codigo": "SC-13",
+      "nombre": "Protección criptográfica",
+      "riesgoMitigado": "Lectura de respaldos",
+      "puntoAplicacion": "LUKS, EBS, cron y restauración",
+      "capa": "proveedor",
+      "componentesIds": [
+        "CMP-07"
+      ],
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-30",
+        "RNF-32"
+      ],
+      "justificacion": "LUKS2 AES-XTS y snapshots cifrados; no equivale a certificar criptografía completa.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-24",
+        "EV-INF-26",
+        "EV-INF-42"
+      ]
+    },
+    {
+      "id": "NIST-22",
+      "codigo": "SC-28",
+      "nombre": "Protección de información en reposo",
+      "riesgoMitigado": "Exposición de respaldos",
+      "puntoAplicacion": "LUKS, EBS, cron y restauración",
+      "capa": "proveedor",
+      "componentesIds": [
+        "CMP-07"
+      ],
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-30"
+      ],
+      "justificacion": "Mapper cifrado, bloqueado en prueba; lectura cruda pendiente.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-26",
+        "EV-INF-42"
+      ]
+    },
+    {
+      "id": "NIST-23",
+      "codigo": "CP-9",
+      "nombre": "Respaldo del sistema",
+      "riesgoMitigado": "Pérdida de datos",
+      "puntoAplicacion": "LUKS, EBS, cron y restauración",
+      "capa": "proveedor",
+      "componentesIds": [
+        "CMP-07"
+      ],
+      "requerimientosIds": [
+        "RNF-29",
+        "RNF-30",
+        "RNF-32"
+      ],
+      "justificacion": "Cron y archivos de respaldo reales, snapshots asociados.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-21",
+        "EV-INF-22",
+        "EV-INF-24"
+      ]
+    },
+    {
+      "id": "NIST-24",
+      "codigo": "CP-10",
+      "nombre": "Recuperación y reconstitución",
+      "riesgoMitigado": "Interrupción prolongada",
+      "puntoAplicacion": "LUKS, EBS, cron y restauración",
+      "capa": "proveedor",
+      "componentesIds": [
+        "CMP-07"
+      ],
+      "requerimientosIds": [
+        "RNF-31"
+      ],
+      "justificacion": "Restauración BD contrastada; RTO/RPO no medidos.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-23"
+      ]
+    },
+    {
+      "id": "NIST-25",
+      "codigo": "SI-10",
+      "nombre": "Validación de entradas",
+      "riesgoMitigado": "Datos inválidos e inyección",
+      "puntoAplicacion": "InfraGuard, Nginx, Gunicorn",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-04"
+      ],
+      "requerimientosIds": [
+        "RNF-20",
+        "RNF-21",
+        "RNF-22",
+        "RF-04",
+        "RF-05",
+        "RF-06",
+        "RF-07"
+      ],
+      "justificacion": "Código con validaciones y consultas parametrizadas; falta prueba negativa de cada campo y fecha.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-36",
+        "EV-INF-43"
+      ]
+    },
+    {
+      "id": "NIST-26",
+      "codigo": "SI-11",
+      "nombre": "Manejo de errores",
+      "riesgoMitigado": "Errores con datos expuestos",
+      "puntoAplicacion": "InfraGuard, Nginx, Gunicorn",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-04"
+      ],
+      "requerimientosIds": [
+        "RNF-17",
+        "RNF-20"
+      ],
+      "justificacion": "Mensajes de acceso genéricos y excepciones; falta revisar rutas y pruebas negativas.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-18"
+      ]
+    },
+    {
+      "id": "NIST-27",
+      "codigo": "CA-2",
+      "nombre": "Evaluación de controles",
+      "riesgoMitigado": "Controles sin validación",
+      "puntoAplicacion": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-08"
+      ],
+      "requerimientosIds": [
+        "RF-16",
+        "RF-18",
+        "RF-19",
+        "RF-20",
+        "RF-32",
+        "RF-33",
+        "RNF-33",
+        "RNF-34",
+        "RNF-37"
+      ],
+      "justificacion": "P1–P8 ejecutadas y con evidencia vinculada; cobertura adicional de controles pendiente.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-31",
+        "EV-INF-35",
+        "EV-INF-36",
+        "EV-INF-39",
+        "EV-INF-26",
+        "EV-INF-37",
+        "EV-INF-42"
+      ]
+    },
+    {
+      "id": "NIST-28",
+      "codigo": "CA-7",
+      "nombre": "Monitoreo continuo",
+      "riesgoMitigado": "Cambios sin detección",
+      "puntoAplicacion": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-08"
+      ],
+      "requerimientosIds": [
+        "RF-11",
+        "RF-28",
+        "RF-29",
+        "RNF-33"
+      ],
+      "justificacion": "Inventario puntual AWS vía API; no es monitoreo continuo.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-40",
+        "EV-INF-41"
+      ]
+    },
+    {
+      "id": "NIST-29",
+      "codigo": "RA-3",
+      "nombre": "Evaluación de riesgos",
+      "riesgoMitigado": "Riesgo sin priorizar",
+      "puntoAplicacion": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-08"
+      ],
+      "requerimientosIds": [
+        "RF-20",
+        "RF-22",
+        "RF-31"
+      ],
+      "justificacion": "Matriz de riesgos residual y acciones documentadas, valoración cualitativa del proyecto.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-40",
+        "EV-INF-39"
+      ]
+    },
+    {
+      "id": "NIST-30",
+      "codigo": "PL-2",
+      "nombre": "Plan de seguridad y privacidad del sistema",
+      "riesgoMitigado": "Implementación sin planificación",
+      "puntoAplicacion": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "componentesIds": [
+        "CMP-08"
+      ],
+      "requerimientosIds": [
+        "RF-12",
+        "RF-13",
+        "RF-14",
+        "RF-15",
+        "RF-21",
+        "RF-23",
+        "RF-24",
+        "RF-30",
+        "RNF-28",
+        "RNF-38"
+      ],
+      "justificacion": "Plan, contexto, alcance, comparativa y Gobierno TI registrados.",
+      "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "estado": "implementado",
+      "evidenciasIds": [
+        "EV-INF-40"
+      ]
+    }
+  ],
+  "infraestructura": {
+    "estado": "verificada",
+    "region": "us-east-1",
+    "zonaDisponibilidad": "us-east-1a",
+    "justificacionZona": "Misma AZ para simplificar laboratorio y comunicación privada, evitar dependencia entre AZ y costos adicionales. No hay redundancia multi-AZ.",
+    "direccionamiento": {
+      "estado": "confirmado",
+      "octetoNumeroLista": 2,
+      "cidrVpc": "10.1.0.0/16",
+      "cidrPublica": "10.1.1.0/24",
+      "cidrPrivada": "10.1.2.0/24"
     },
     "vpc": {
       "nombre": "VPC-01",
-      "idAws": null
+      "idAws": "vpc-00e30458c7161032d"
     },
     "internetGateway": {
       "nombre": "IGW-01",
-      "idAws": null
+      "idAws": "igw-009a1555ad1322070"
     },
     "subredes": [
       {
         "tipo": "publica",
         "rutaPrevista": "0.0.0.0/0 -> IGW-01",
-        "idAws": null
+        "idAws": "subnet-02debdfcf5f2c2001"
       },
       {
         "tipo": "privada",
         "rutaPrevista": "solo local",
         "ipPublicaAutomaticaPrevista": false,
-        "idAws": null
+        "idAws": "subnet-05460376c6cd38f5f"
       }
     ],
     "instancias": [
@@ -1306,18 +3702,18 @@
         "funcion": "web",
         "sistema": "Ubuntu Server",
         "subred": "publica",
-        "ipPrivada": null,
-        "ipPublica": null,
-        "idAws": null
+        "ipPrivada": "10.1.1.97",
+        "ipPublica": "184.196.52.255",
+        "idAws": "i-0130982b2b3ac19f4"
       },
       {
         "hostname": "bd-01",
         "funcion": "base_datos",
         "sistema": "Ubuntu Server",
         "subred": "privada",
-        "ipPrivada": null,
+        "ipPrivada": "10.1.2.10",
         "ipPublica": null,
-        "idAws": null
+        "idAws": "i-0a7f216fe7155b54e"
       }
     ],
     "securityGroups": [
@@ -1360,319 +3756,2233 @@
       }
     ],
     "respaldos": {
-      "estado": "pendiente",
+      "estado": "verificado",
       "frecuenciaPrevista": "diaria",
       "rutaPrevista": "/respaldos"
+    },
+    "registroReal": {
+      "tablaPublica": "rtb-0054285836d812533",
+      "tablaPrivada": "rtb-05eef74b024e906f9",
+      "rutasReales": "Pública: 10.1.0.0/16 local y 0.0.0.0/0 a IGW. Privada: solo 10.1.0.0/16 local. Sin NAT permanente.",
+      "reglasReales": "sg_web_01: 80/443 Internet, 22 solo IP administrativa /32; sg_bd_01: 22 y 3306 desde SG web. SG default no se atribuye a BD sin verificar asociación. Salida SG permitida, limitada por ruta privada.",
+      "firewallReal": "UFW en ambas. BD 22/3306 solo 10.1.1.97. Web UFW según EV-INF-04.",
+      "respaldoReal": "LUKS2 /respaldos en ambos; cron web 03:30 y BD 03:00 UTC; restauración comprobada; API muestra 5 snapshots y 5 EBS asociados. Estado puntual 07/12.",
+      "evidenciasIds": [
+        "EV-INF-01",
+        "EV-INF-02",
+        "EV-INF-04",
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-21",
+        "EV-INF-22",
+        "EV-INF-23",
+        "EV-INF-24",
+        "EV-INF-25",
+        "EV-INF-29",
+        "EV-INF-40",
+        "EV-INF-41"
+      ]
     }
   },
-  "bitacora": [],
-  "evidencias": [],
+  "bitacora": [
+    {
+      "id": "BIT-01",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "administracion",
+      "componente": "AWS",
+      "titulo": "VPC, subredes, rutas e instancias",
+      "comando": "AWS EC2: DescribeInstances, DescribeSubnets y DescribeRouteTables",
+      "justificacion": "Aislamiento de BD y EIP de web",
+      "tareasIds": [
+        "T-23",
+        "T-24",
+        "T-25",
+        "T-29"
+      ],
+      "requerimientosIds": [
+        "RNF-01",
+        "RNF-02",
+        "RNF-03",
+        "RNF-04",
+        "RNF-28"
+      ],
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-01",
+        "EV-INF-25",
+        "EV-INF-29",
+        "EV-INF-40",
+        "EV-INF-41"
+      ]
+    },
+    {
+      "id": "BIT-02",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "administracion",
+      "componente": "Ubuntu",
+      "titulo": "Grupos, directorios y sudoers",
+      "comando": "getent; id; sudo -l -U admin01/dev01/audit01",
+      "justificacion": "Separación de roles y mínimo privilegio",
+      "tareasIds": [
+        "T-30"
+      ],
+      "requerimientosIds": [
+        "RNF-07",
+        "RNF-08",
+        "RNF-09"
+      ],
+      "controlesNistIds": [
+        "NIST-03",
+        "NIST-04"
+      ],
+      "evidenciasIds": [
+        "EV-INF-07",
+        "EV-INF-08",
+        "EV-INF-10",
+        "EV-INF-38"
+      ]
+    },
+    {
+      "id": "BIT-03",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "administracion",
+      "componente": "SSH",
+      "titulo": "Endurecimiento y MFA",
+      "comando": "sshd -t; sshd -T -C user=admin01,host=web-01,addr=127.0.0.1",
+      "justificacion": "Autenticación compuesta y acceso administrativo",
+      "tareasIds": [
+        "T-31"
+      ],
+      "requerimientosIds": [
+        "RNF-10",
+        "RNF-11",
+        "RNF-12",
+        "RNF-13",
+        "RNF-14"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07",
+        "NIST-08"
+      ],
+      "evidenciasIds": [
+        "EV-INF-06A",
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-31",
+        "EV-INF-32"
+      ]
+    },
+    {
+      "id": "BIT-04",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "administracion",
+      "componente": "UFW",
+      "titulo": "Filtrado local",
+      "comando": "sudo ufw status numbered",
+      "justificacion": "Defensa en profundidad",
+      "tareasIds": [
+        "T-32"
+      ],
+      "requerimientosIds": [
+        "RNF-05",
+        "RNF-06"
+      ],
+      "controlesNistIds": [
+        "NIST-16",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-04"
+      ]
+    },
+    {
+      "id": "BIT-05",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "desarrollo",
+      "componente": "MariaDB",
+      "titulo": "Cuenta y esquema",
+      "comando": "SHOW GRANTS; SELECT USER(),CURRENT_USER(),DATABASE(),@@hostname;",
+      "justificacion": "Cuenta limitada al servidor web y esquema",
+      "tareasIds": [
+        "T-26",
+        "T-28"
+      ],
+      "requerimientosIds": [
+        "RNF-06",
+        "RNF-15",
+        "RF-01",
+        "RF-02"
+      ],
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-18"
+      ],
+      "evidenciasIds": [
+        "EV-INF-16",
+        "EV-INF-36",
+        "EV-INF-03"
+      ]
+    },
+    {
+      "id": "BIT-06",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "desarrollo",
+      "componente": "InfraGuard",
+      "titulo": "Versión 4.0 desplegada",
+      "comando": "python3 -m py_compile app.py; sudo bash deploy.sh; systemctl is-active nginx infraguard",
+      "justificacion": "Actualización con backup, logo y recuperación SMTP; usuario confirma funcionamiento",
+      "tareasIds": [
+        "T-27",
+        "T-28"
+      ],
+      "requerimientosIds": [
+        "RF-01",
+        "RF-02",
+        "RF-10",
+        "RNF-17",
+        "RNF-19"
+      ],
+      "controlesNistIds": [
+        "NIST-02"
+      ],
+      "evidenciasIds": [
+        "EV-INF-18",
+        "EV-INF-34"
+      ]
+    },
+    {
+      "id": "BIT-07",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "auditoria",
+      "componente": "auditd",
+      "titulo": "Reglas y prueba de denegación",
+      "comando": "sudo auditctl -l; sudo ausearch -m USER_CMD -ts today -i",
+      "justificacion": "Eventos de sudo y cambios críticos",
+      "tareasIds": [
+        "T-33",
+        "T-38"
+      ],
+      "requerimientosIds": [
+        "RNF-23",
+        "RNF-24",
+        "RNF-25",
+        "RNF-26"
+      ],
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-11",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14",
+        "EV-INF-39"
+      ]
+    },
+    {
+      "id": "BIT-08",
+      "fecha": "2026-12-06",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "administracion",
+      "componente": "LUKS",
+      "titulo": "Volúmenes cifrados",
+      "comando": "lsblk -f; cryptsetup status respaldos",
+      "justificacion": "Cifrado de respaldos en ambas instancias",
+      "tareasIds": [
+        "T-34"
+      ],
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-30"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22"
+      ],
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-26"
+      ]
+    },
+    {
+      "id": "BIT-09",
+      "fecha": "2026-12-06",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "administracion",
+      "componente": "Respaldos",
+      "titulo": "Cron y restauración",
+      "comando": "/usr/local/sbin/backup-web.sh y backup-bd.sh; consulta restaurada",
+      "justificacion": "Continuidad operativa, copias y restauración",
+      "tareasIds": [
+        "T-35",
+        "T-36"
+      ],
+      "requerimientosIds": [
+        "RNF-29",
+        "RNF-30",
+        "RNF-31",
+        "RNF-32"
+      ],
+      "controlesNistIds": [
+        "NIST-23",
+        "NIST-24"
+      ],
+      "evidenciasIds": [
+        "EV-INF-21",
+        "EV-INF-22",
+        "EV-INF-23",
+        "EV-INF-24"
+      ]
+    },
+    {
+      "id": "BIT-10",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "desarrollo",
+      "componente": "CloudSentinel",
+      "titulo": "Integración AWS EC2 Query API",
+      "comando": "Consulta SigV4 desde Pages Function; botón Consultar AWS",
+      "justificacion": "Inventario de lectura puntual; 10/10 secciones reales",
+      "tareasIds": [
+        "T-16",
+        "T-25"
+      ],
+      "requerimientosIds": [
+        "RF-11",
+        "RF-28",
+        "RNF-01",
+        "RNF-02"
+      ],
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-28"
+      ],
+      "evidenciasIds": [
+        "EV-INF-40",
+        "EV-INF-41"
+      ]
+    },
+    {
+      "id": "BIT-11",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "auditoria",
+      "componente": "bd-01 / web-01 / InfraGuard",
+      "titulo": "Cierre P6 y P8; hallazgo de validación",
+      "comando": "SSH sin keyboard-interactive; cryptsetup status/luksDump; lectura cruda del sector; formulario de activos",
+      "justificacion": "P6 y P8 con resultados esperados. Se constató aceptación de una IPv4 inválida, sin corrección desplegada todavía.",
+      "tareasIds": [
+        "T-38",
+        "T-39"
+      ],
+      "requerimientosIds": [
+        "RNF-13",
+        "RNF-18",
+        "RNF-20",
+        "RNF-30"
+      ],
+      "controlesNistIds": [
+        "NIST-08",
+        "NIST-21",
+        "NIST-22",
+        "NIST-25"
+      ],
+      "evidenciasIds": [
+        "EV-INF-37",
+        "EV-INF-42",
+        "EV-INF-43"
+      ]
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "EV-INF-01",
+      "titulo": "IP elástica web",
+      "descripcion": "Asociación de IPv4 pública a web-01.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-23",
+        "T-25"
+      ],
+      "controlesNistIds": [],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-02",
+      "titulo": "Firewall BD",
+      "descripcion": "Reglas UFW de BD limitadas a web-01.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-32"
+      ],
+      "controlesNistIds": [
+        "NIST-16",
+        "NIST-17",
+        "NIST-19"
+      ],
+      "pruebasIds": [
+        "P2",
+        "P3"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-03",
+      "titulo": "Conectividad interna",
+      "descripcion": "Acceso desde web hacia MariaDB por red privada.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-28",
+        "T-37"
+      ],
+      "controlesNistIds": [],
+      "pruebasIds": [
+        "P3"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-04",
+      "titulo": "Firewall web",
+      "descripcion": "Estado y reglas UFW web-01.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-32"
+      ],
+      "controlesNistIds": [
+        "NIST-16",
+        "NIST-17"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-05",
+      "titulo": "Sesión administrativa web",
+      "descripcion": "Sesión SSH abierta en web-01 como admin01; sudo whoami devuelve root. Por sí sola no muestra el desafío TOTP.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-31"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-06A",
+      "titulo": "SSH y MFA por salto",
+      "descripcion": "Solicitud de factor TOTP en web y BD; acceso administrativo por salto.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-31"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07",
+        "NIST-08"
+      ],
+      "pruebasIds": [
+        "P6"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-06B",
+      "titulo": "Privilegios administrativos BD",
+      "descripcion": "Sesión admin01 en bd-01, grupo administracion y sudo whoami devuelve root.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-30"
+      ],
+      "controlesNistIds": [
+        "NIST-03",
+        "NIST-04"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-07",
+      "titulo": "Usuarios y directorios web",
+      "descripcion": "Grupos y permisos por área.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-30"
+      ],
+      "controlesNistIds": [
+        "NIST-01",
+        "NIST-03"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-08",
+      "titulo": "Usuarios y directorios BD",
+      "descripcion": "Grupos y permisos por área.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-30"
+      ],
+      "controlesNistIds": [
+        "NIST-01",
+        "NIST-03"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-09",
+      "titulo": "Política sudoers web",
+      "descripcion": "visudo valida sintaxis y sudo -l muestra privilegios diferenciados de administración, desarrollo y auditoría.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-30"
+      ],
+      "controlesNistIds": [
+        "NIST-03",
+        "NIST-04"
+      ],
+      "pruebasIds": [
+        "P7"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-10",
+      "titulo": "Sudoers BD",
+      "descripcion": "Privilegios administrativos y permisos específicos.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-30"
+      ],
+      "controlesNistIds": [
+        "NIST-03",
+        "NIST-04"
+      ],
+      "pruebasIds": [
+        "P7"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-11",
+      "titulo": "Hardening SSH web",
+      "descripcion": "Configuración SSH y Match Group administracion.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-31"
+      ],
+      "controlesNistIds": [
+        "NIST-05",
+        "NIST-06",
+        "NIST-07",
+        "NIST-08",
+        "NIST-09",
+        "NIST-16"
+      ],
+      "pruebasIds": [
+        "P5",
+        "P6"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-12",
+      "titulo": "Hardening SSH BD",
+      "descripcion": "Configuración equivalente en BD y validación sintáctica.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-31"
+      ],
+      "controlesNistIds": [
+        "NIST-05",
+        "NIST-06",
+        "NIST-07",
+        "NIST-08",
+        "NIST-09",
+        "NIST-16"
+      ],
+      "pruebasIds": [
+        "P5",
+        "P6"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-13",
+      "titulo": "Auditd web",
+      "descripcion": "Reglas de auditoría configuradas.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-33"
+      ],
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-13",
+        "NIST-14"
+      ],
+      "pruebasIds": [
+        "P7"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-14",
+      "titulo": "Auditd BD",
+      "descripcion": "Reglas de auditoría configuradas.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-33"
+      ],
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-13",
+        "NIST-14"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-15",
+      "titulo": "Esquema relacional InfraGuard",
+      "descripcion": "Listado de tablas de la base de datos ti3062_01.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-26"
+      ],
+      "controlesNistIds": [
+        "NIST-18"
+      ],
+      "pruebasIds": [
+        "P3"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-16",
+      "titulo": "Mínimo privilegio MariaDB",
+      "descripcion": "Permisos del usuario exclusivo sobre el esquema.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-26"
+      ],
+      "controlesNistIds": [
+        "NIST-04"
+      ],
+      "pruebasIds": [
+        "P3"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-17",
+      "titulo": "Cuenta administrativa InfraGuard",
+      "descripcion": "Consulta de usuario, rol administración, estado activo y prefijo del algoritmo Argon2id; no expone el hash completo.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-26"
+      ],
+      "controlesNistIds": [
+        "NIST-01",
+        "NIST-07"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-18",
+      "titulo": "Servicio InfraGuard",
+      "descripcion": "Servicio Gunicorn y endurecimiento systemd.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-28"
+      ],
+      "controlesNistIds": [
+        "NIST-02",
+        "NIST-15",
+        "NIST-16",
+        "NIST-20",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "P1"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-19",
+      "titulo": "LUKS web",
+      "descripcion": "Volumen cifrado montado para respaldos.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-34"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-20",
+      "titulo": "LUKS BD",
+      "descripcion": "LUKS2 activo, /respaldos y AES-XTS.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-34"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22"
+      ],
+      "pruebasIds": [
+        "P8"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-21",
+      "titulo": "Backup web",
+      "descripcion": "Cron activo y archivo de respaldo generado.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-35"
+      ],
+      "controlesNistIds": [
+        "NIST-23"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-22",
+      "titulo": "Backup BD",
+      "descripcion": "Cron diario y ejecución exitosa del respaldo SQL.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-35"
+      ],
+      "controlesNistIds": [
+        "NIST-23"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-23",
+      "titulo": "Restauración BD",
+      "descripcion": "Comparación de producción y restauración de prueba.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-36"
+      ],
+      "controlesNistIds": [
+        "NIST-24"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-24",
+      "titulo": "Snapshots cifrados",
+      "descripcion": "Evidencia de snapshots en AWS.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-36"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-23"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-25",
+      "titulo": "Aislamiento de Internet",
+      "descripcion": "Ping 100% pérdida y curl timeout desde bd-01.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-29",
+        "T-37"
+      ],
+      "controlesNistIds": [
+        "NIST-19"
+      ],
+      "pruebasIds": [
+        "P4"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-26",
+      "titulo": "LUKS cerrado",
+      "descripcion": "Mapper inactivo; falta comprobar lectura cruda ilegible.",
+      "fecha": "2026-12-06",
+      "tareasIds": [
+        "T-34",
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22",
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "P8"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-27",
+      "titulo": "Firewall y rutas locales de BD",
+      "descripcion": "UFW activo, entrada denegada por defecto; solo web-01 puede alcanzar 22 y 3306. La ruta local del SO no equivale a acceso a Internet.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-29"
+      ],
+      "controlesNistIds": [
+        "NIST-17",
+        "NIST-19"
+      ],
+      "pruebasIds": [
+        "P2"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-28",
+      "titulo": "Tabla de rutas privada",
+      "descripcion": "La tabla AWS rt-privada-01 contiene únicamente la ruta local de VPC, sin ruta por defecto a Internet.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-23",
+        "T-29"
+      ],
+      "controlesNistIds": [
+        "NIST-19"
+      ],
+      "pruebasIds": [
+        "P2",
+        "P4"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-29",
+      "titulo": "Asociación de subred privada",
+      "descripcion": "Tabla de rutas asociada a la subred de BD.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-23",
+        "T-29"
+      ],
+      "controlesNistIds": [
+        "NIST-19"
+      ],
+      "pruebasIds": [
+        "P2",
+        "P4"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-30",
+      "titulo": "UFW de BD y escucha SSH",
+      "descripcion": "UFW limita 22 y 3306 a web-01; sshd escucha en puerto 22.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-29"
+      ],
+      "controlesNistIds": [
+        "NIST-17",
+        "NIST-19"
+      ],
+      "pruebasIds": [
+        "P2"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-31",
+      "titulo": "SSH con contraseña rechazado",
+      "descripcion": "Intento de autenticación solamente por contraseña denegado.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "P5"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-32",
+      "titulo": "SSH root rechazado",
+      "descripcion": "Permission denied (publickey).",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-06"
+      ],
+      "pruebasIds": [
+        "P5"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-33",
+      "titulo": "SSH administrativo exige MFA",
+      "descripcion": "Configuración efectiva de admin01: UsePAM y keyboard-interactive habilitados; AuthenticationMethods publickey,keyboard-interactive:pam.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-31",
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07",
+        "NIST-08"
+      ],
+      "pruebasIds": [
+        "P6"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-34",
+      "titulo": "Registro real de activo",
+      "descripcion": "TEST-P1-001 incluido en listado; 46 registros.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-37"
+      ],
+      "controlesNistIds": [
+        "NIST-02",
+        "NIST-18"
+      ],
+      "pruebasIds": [
+        "P1"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-35",
+      "titulo": "Nmap externo BD",
+      "descripcion": "22 y 3306 filtrados desde Windows; se interpreta junto con SG y ausencia de IP pública.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-37"
+      ],
+      "controlesNistIds": [
+        "NIST-17",
+        "NIST-19",
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "P2"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-36",
+      "titulo": "Consulta MariaDB desde web",
+      "descripcion": "Usuario infraguard_app@10.1.1.97; bd-01, 14 tablas y 46 activos.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-26",
+        "T-37"
+      ],
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-19",
+        "NIST-25",
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "P3"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-37",
+      "titulo": "Rechazo SSH sin segundo factor",
+      "descripcion": "Desde Windows, llave seleccionada y keyboard-interactive deshabilitado; SSH responde Permission denied (keyboard-interactive).",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-08",
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "P6"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-38",
+      "titulo": "Privilegios por rol web",
+      "descripcion": "admin01, dev01 y audit01; comandos diferenciados.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-30"
+      ],
+      "controlesNistIds": [
+        "NIST-03",
+        "NIST-04",
+        "NIST-13"
+      ],
+      "pruebasIds": [
+        "P7"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-39",
+      "titulo": "Auditoría de sudo denegado",
+      "descripcion": "Evento USER_CMD, dev01, /usr/bin/id, res=failed.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-33",
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-10",
+        "NIST-11",
+        "NIST-12",
+        "NIST-14",
+        "NIST-27",
+        "NIST-29"
+      ],
+      "pruebasIds": [
+        "P7"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-40",
+      "titulo": "API AWS en CloudSentinel",
+      "descripcion": "Consulta completa 10/10, 3 EC2, 2 subredes, 3 SG, 5 EBS y 5 snapshots.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-16",
+        "T-25"
+      ],
+      "controlesNistIds": [
+        "NIST-15",
+        "NIST-18",
+        "NIST-28",
+        "NIST-29",
+        "NIST-30"
+      ],
+      "pruebasIds": [],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-41",
+      "titulo": "Instancias y subredes reales",
+      "descripcion": "web-01 y bd-01 running; instancia de preparación detenida.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-23",
+        "T-25"
+      ],
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-19",
+        "NIST-28"
+      ],
+      "pruebasIds": [
+        "P2"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-42",
+      "titulo": "P8: lectura cruda de LUKS cerrado",
+      "descripcion": "bd-01, mapper inactivo; luksDump indica aes-xts-plain64 y offset 16777216 bytes. Lectura de sector del área cifrada muestra bytes no interpretables. En terminal posterior se rechazaron frases incorrectas y se remontó el volumen con el respaldo disponible.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-34",
+        "T-38"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22",
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "P8"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-43",
+      "titulo": "Hallazgo: dirección IP inválida almacenada",
+      "descripcion": "InfraGuard admite 999.999.999.999 en un activo de prueba (assaDAADS), visible en listado. Debe rechazarse en servidor y formulario; implementación correctiva y repetición pendientes.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "pruebasIds": [
+        "PA-01"
+      ],
+      "incluirInforme": true
+    }
+  ],
   "pruebas": [
     {
       "id": "P1",
       "objetivo": "Acceso desde Internet a InfraGuard",
-      "comando": null,
+      "comando": "Navegador: iniciar sesión, crear TEST-P1-001 y consultar lista.",
       "resultadoEsperado": "Aplicación operativa; inserta y lista datos.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "Activo visible en inventario; 46 registros. Acceso operativo, confianza TLS no evaluada aquí.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RF-01",
-        "RF-02",
-        "RNF-19"
+        "RF-02"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-02",
+        "NIST-18"
+      ],
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-36",
+        "EV-INF-18"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
     },
     {
       "id": "P2",
       "objetivo": "Escaneo externo de BD mediante Nmap",
-      "comando": null,
+      "comando": "Nmap desde Windows: nmap -sT -Pn -p 22,3306 --host-timeout 20s 10.1.2.10",
       "resultadoEsperado": "Sin acceso; sin IP pública.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "22 y 3306 filtered; instancia sin IP pública, ruta privada local. Nmap de IP privada por sí solo no demuestra alcance.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-02",
         "RNF-03",
         "RNF-04"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-17",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-35",
+        "EV-INF-41",
+        "EV-INF-29",
+        "EV-INF-02",
+        "EV-INF-27",
+        "EV-INF-28",
+        "EV-INF-30"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
     },
     {
       "id": "P3",
       "objetivo": "Conexión web a BD con usuario de aplicación",
-      "comando": null,
+      "comando": "MariaDB desde web-01: SELECT USER(), CURRENT_USER(), DATABASE(), @@hostname; SHOW TABLES;",
       "resultadoEsperado": "Conexión exitosa solo desde web-01.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "infraguard_app@10.1.1.97, ti3062_01, bd-01; 14 tablas, 46 activos. Acceso restringido por SG y usuario.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-06",
         "RNF-15"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-36",
+        "EV-INF-16",
+        "EV-INF-03",
+        "EV-INF-02",
+        "EV-INF-15"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
     },
     {
       "id": "P4",
       "objetivo": "Salida a Internet desde bd-01 (ping/curl)",
-      "comando": null,
+      "comando": "En bd-01: ping -c 3 8.8.8.8; curl con límite de tiempo.",
       "resultadoEsperado": "Falla.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "100% pérdida y timeout de curl; ruta AWS privada solo local.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-03"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-25",
+        "EV-INF-29",
+        "EV-INF-28"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-06"
     },
     {
       "id": "P5",
       "objetivo": "SSH con contraseña o como root",
-      "comando": null,
+      "comando": "Desde Windows: ssh con PreferredAuthentications=password y PubkeyAuthentication=no; ssh root@web.",
       "resultadoEsperado": "Rechazado.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "Ambos rechazados; permission denied.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-10"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-07",
+        "NIST-16"
+      ],
+      "evidenciasIds": [
+        "EV-INF-31",
+        "EV-INF-32",
+        "EV-INF-11",
+        "EV-INF-12"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
     },
     {
       "id": "P6",
       "objetivo": "SSH administrativo sin código TOTP",
-      "comando": null,
+      "comando": "Desde Windows: ssh -4 -o IdentitiesOnly=yes -o KbdInteractiveAuthentication=no -i llave_admin admin01@web.",
       "resultadoEsperado": "Rechazado.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "Permission denied (keyboard-interactive) con llave seleccionada y segundo factor deshabilitado; EV-INF-37 contiene el rechazo y EV-INF-33 la configuración efectiva.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-13"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-08"
+      ],
+      "evidenciasIds": [
+        "EV-INF-06A",
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-33",
+        "EV-INF-37"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
     },
     {
       "id": "P7",
       "objetivo": "Comando no autorizado en sudoers",
-      "comando": null,
+      "comando": "Como dev01: sudo /usr/bin/id; como admin01: ausearch -m USER_CMD -ts today -i.",
       "resultadoEsperado": "Denegado y registrado en auditd.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "Sudo rechazado; evento USER_CMD de dev01 /usr/bin/id con res=failed.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-09",
         "RNF-24"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-10",
+        "NIST-11",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-38",
+        "EV-INF-39",
+        "EV-INF-09",
+        "EV-INF-10",
+        "EV-INF-13"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
     },
     {
       "id": "P8",
       "objetivo": "Lectura del volumen LUKS cerrado",
-      "comando": null,
+      "comando": "cryptsetup status respaldos; luksDump /dev/nvme1n1; dd if=/dev/nvme1n1 bs=512 skip=32768 count=1 status=none | hexdump -C",
       "resultadoEsperado": "Datos ilegibles.",
-      "resultadoObtenido": null,
-      "estado": "pendiente",
+      "resultadoObtenido": "Mapper inactivo; el sector del área cifrada no expone contenido legible. En sesión posterior, frases incorrectas rechazadas; con frase correcta, /respaldos remontado y archivo SQL.gz disponible. Alcance: volumen de respaldos bd-01.",
+      "estado": "aprobada",
       "requerimientosIds": [
         "RNF-18",
         "RNF-30"
       ],
-      "controlesNistIds": [],
-      "evidenciasIds": [],
-      "origen": "pauta"
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22"
+      ],
+      "evidenciasIds": [
+        "EV-INF-26",
+        "EV-INF-20",
+        "EV-INF-42"
+      ],
+      "origen": "pauta",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-01",
+      "objetivo": "Admisión de dirección IPv4 inválida en InfraGuard (prueba adicional)",
+      "comando": "Formulario Nuevo registro: dirección 999.999.999.999; Guardar registro.",
+      "resultadoEsperado": "Rechazo del valor fuera de rango, sin persistencia.",
+      "resultadoObtenido": "Se guardó el registro de prueba y aparece en el inventario con la IP inválida; pendiente corrección y repetición.",
+      "estado": "fallida",
+      "requerimientosIds": [
+        "RNF-20"
+      ],
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "evidenciasIds": [
+        "EV-INF-43"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
     }
   ],
-  "hallazgos": [],
+  "hallazgos": [
+    {
+      "id": "HAL-01",
+      "titulo": "BD aislada",
+      "tipo": "comportamiento_esperado",
+      "descripcion": "Nmap filtrado, sin IP pública, ruta privada y ping/curl fallidos.",
+      "impacto": "Conserva frontera de red.",
+      "correccion": "Mantener SG y rutas; repetir al cambiar configuración.",
+      "pruebasIds": [
+        "P2",
+        "P4"
+      ],
+      "requerimientosIds": [
+        "RNF-02",
+        "RNF-03",
+        "RNF-04"
+      ],
+      "controlesNistIds": [
+        "NIST-19"
+      ],
+      "evidenciasIds": [
+        "EV-INF-25",
+        "EV-INF-29",
+        "EV-INF-35",
+        "EV-INF-41"
+      ]
+    },
+    {
+      "id": "HAL-02",
+      "titulo": "Sudo y SSH rechazan accesos",
+      "tipo": "comportamiento_esperado",
+      "descripcion": "Contraseña/root y comando dev no autorizado rechazados; auditd registra sudo.",
+      "impacto": "Se reduce escalada.",
+      "correccion": "Conservar captura de rechazo MFA; verificar registros específicos de acceso condicional por IP si falta evidencia.",
+      "pruebasIds": [
+        "P5",
+        "P6",
+        "P7"
+      ],
+      "requerimientosIds": [
+        "RNF-09",
+        "RNF-10",
+        "RNF-13",
+        "RNF-24"
+      ],
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-08",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-31",
+        "EV-INF-32",
+        "EV-INF-38",
+        "EV-INF-39",
+        "EV-INF-33",
+        "EV-INF-37"
+      ]
+    },
+    {
+      "id": "HAL-03",
+      "titulo": "LUKS cerrado impide lectura legible",
+      "tipo": "comportamiento_esperado",
+      "descripcion": "Mapper inactivo; no hay prueba directa de lectura cruda ilegible.",
+      "impacto": "Confidencialidad de respaldos en reposo cuando están bloqueados.",
+      "correccion": "Mantener LUKS y procedimiento de desbloqueo autorizado. El volumen se remontó correctamente.",
+      "pruebasIds": [
+        "P8"
+      ],
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-30"
+      ],
+      "controlesNistIds": [
+        "NIST-21",
+        "NIST-22"
+      ],
+      "evidenciasIds": [
+        "EV-INF-26",
+        "EV-INF-42"
+      ]
+    },
+    {
+      "id": "HAL-04",
+      "titulo": "Disponibilidad de aplicación",
+      "tipo": "riesgo",
+      "descripcion": "Nginx tuvo bloqueos por IP cambiante; HTTPS ahora público; SSH restringido /32.",
+      "impacto": "Cambio de IP puede cortar administración; exposición web intencional.",
+      "correccion": "Mantener SSH restringido, actualizar /32 cuando proceda y verificar TLS y login.",
+      "pruebasIds": [
+        "P1",
+        "P5"
+      ],
+      "requerimientosIds": [
+        "RNF-04",
+        "RNF-19",
+        "RNF-33"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-20"
+      ],
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-40"
+      ]
+    },
+    {
+      "id": "HAL-05",
+      "titulo": "Sin redundancia activa",
+      "tipo": "riesgo",
+      "descripcion": "Dos servidores productivos en una sola AZ; la instancia preparada está detenida.",
+      "impacto": "Falla de AZ o EC2 interrumpe servicio.",
+      "correccion": "Restauración, medir RTO/RPO y evaluar HA fuera del laboratorio.",
+      "pruebasIds": [
+        "P1",
+        "P3"
+      ],
+      "requerimientosIds": [
+        "RNF-28",
+        "RNF-31",
+        "RNF-33"
+      ],
+      "controlesNistIds": [
+        "NIST-23",
+        "NIST-24"
+      ],
+      "evidenciasIds": [
+        "EV-INF-23",
+        "EV-INF-41"
+      ]
+    },
+    {
+      "id": "HAL-06",
+      "titulo": "InfraGuard acepta IPv4 inválida",
+      "tipo": "desviacion",
+      "descripcion": "No se ha demostrado rechazo de fechas/campos inválidos ni carga concurrente.",
+      "impacto": "Información inconsistente en inventario; otras validaciones y rendimiento quedan por comprobar.",
+      "correccion": "Aplicar validación acorde a cada campo en cliente y servidor; retirar/corregir exclusivamente el activo de prueba y repetir.",
+      "pruebasIds": [
+        "PA-01"
+      ],
+      "requerimientosIds": [
+        "RNF-20",
+        "RNF-22",
+        "RNF-34"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-27"
+      ],
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-36",
+        "EV-INF-43"
+      ]
+    },
+    {
+      "id": "HAL-07",
+      "titulo": "API temporal de AWS",
+      "tipo": "riesgo",
+      "descripcion": "10/10 secciones disponibles; credenciales de sesión AWS Academy expiran. Consulta no certifica controles de Ubuntu.",
+      "impacto": "Inventario puede quedar indisponible aun con instancias activas.",
+      "correccion": "Rotar secretos y consultar de nuevo antes de defensa.",
+      "pruebasIds": [
+        "P1"
+      ],
+      "requerimientosIds": [
+        "RNF-16",
+        "RNF-33",
+        "RNF-40",
+        "RF-11"
+      ],
+      "controlesNistIds": [
+        "NIST-09",
+        "NIST-28"
+      ],
+      "evidenciasIds": [
+        "EV-INF-40"
+      ]
+    }
+  ],
   "cia": {
-    "confidencialidad": null,
-    "integridad": null,
-    "disponibilidad": null
+    "confidencialidad": "SG/UFW, BD sin exposición pública, SSH/MFA, mínimo privilegio, cifrado LUKS; TLS y gestión de secretos requieren comprobación adicional.",
+    "integridad": "Autorización, consultas parametrizadas, auditd y respaldo restaurado. Se constató IPv4 inválida persistida; corrección de validación y pruebas adicionales pendientes.",
+    "disponibilidad": "Web y BD running, aplicación consultada, cron y snapshots. Sin HA, RTO/RPO no medidos y sesiones Academy temporales.",
+    "confidencialidadControlesIds": [
+      "NIST-04",
+      "NIST-08",
+      "NIST-19",
+      "NIST-20",
+      "NIST-22"
+    ],
+    "integridadControlesIds": [
+      "NIST-02",
+      "NIST-14",
+      "NIST-23",
+      "NIST-25"
+    ],
+    "disponibilidadControlesIds": [
+      "NIST-18",
+      "NIST-23",
+      "NIST-24",
+      "NIST-28"
+    ]
   },
-  "riesgosResiduales": [],
+  "riesgosResiduales": [
+    {
+      "id": "R-01",
+      "titulo": "Falla de AZ o instancia",
+      "descripcion": "Sin redundancia activa; restaurar desde respaldo",
+      "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
+      "probabilidad": "2",
+      "severidad": "3",
+      "hallazgosIds": [
+        "HAL-05"
+      ],
+      "requerimientosIds": [
+        "RNF-28",
+        "RNF-31",
+        "RNF-33"
+      ],
+      "controlesNistIds": [
+        "NIST-23",
+        "NIST-24"
+      ],
+      "tratamiento": "Medir recuperación y preparar plan de contingencia.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "R-02",
+      "titulo": "Expiración o exposición de credenciales",
+      "descripcion": "Sesiones Academy temporales y secretos compartidos previamente",
+      "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
+      "probabilidad": "4",
+      "severidad": "4",
+      "hallazgosIds": [
+        "HAL-07"
+      ],
+      "requerimientosIds": [
+        "RNF-16",
+        "RNF-40",
+        "RNF-33"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-09",
+        "NIST-28"
+      ],
+      "tratamiento": "Renovar secretos, rotar claves expuestas y revisar historial sin publicar credenciales.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "R-03",
+      "titulo": "Exposición de servicio web y TLS",
+      "descripcion": "HTTPS público; confianza TLS pendiente",
+      "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
+      "probabilidad": "3",
+      "severidad": "4",
+      "hallazgosIds": [
+        "HAL-04"
+      ],
+      "requerimientosIds": [
+        "RNF-19",
+        "RNF-04"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-20"
+      ],
+      "tratamiento": "Verificar certificado, redirección, controles de acceso y registros.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "R-04",
+      "titulo": "Validación de datos y rendimiento",
+      "descripcion": "IPv4 inválida almacenada; otras restricciones y rendimiento pendientes.",
+      "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
+      "probabilidad": "3",
+      "severidad": "3",
+      "hallazgosIds": [
+        "HAL-06"
+      ],
+      "requerimientosIds": [
+        "RNF-20",
+        "RNF-22",
+        "RNF-34"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-27"
+      ],
+      "tratamiento": "Corregir validación de entradas y repetir casos negativos/positivos; medir rendimiento.",
+      "estado": "pendiente"
+    },
+    {
+      "id": "R-05",
+      "titulo": "Auditoría y recuperación incompletas",
+      "descripcion": "Registros locales y falta de medición de RTO/RPO; P8 ya ejecutada.",
+      "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
+      "probabilidad": "2",
+      "severidad": "4",
+      "hallazgosIds": [
+        "HAL-03"
+      ],
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-27",
+        "RNF-31"
+      ],
+      "controlesNistIds": [
+        "NIST-13",
+        "NIST-22",
+        "NIST-24"
+      ],
+      "tratamiento": "Revisar protección y retención de registros, restauración y tiempos.",
+      "estado": "pendiente"
+    }
+  ],
   "gobiernoTI": {
-    "identidad": null,
-    "acceso": null,
-    "monitoreo": null,
-    "continuidad": null,
-    "respaldo": null
+    "identidad": "Identidades funcionales separadas y MFA administrativo; revisar ciclo de vida.",
+    "acceso": "SG, UFW, sudoers y usuario MariaDB exclusivo aplican mínimo privilegio.",
+    "monitoreo": "auditd y análisis manual, inventario AWS puntual. No equivale a monitoreo continuo.",
+    "continuidad": "Dos servidores, AZ única; restauración comprobada y plan de recuperación pendiente de tiempos.",
+    "respaldo": "Cron diario, LUKS en ambos, snapshots; verificar reapertura de LUKS y ejecución diaria."
   },
-  "mejoras": [],
-  "conclusiones": null,
-  "referencias": [],
+  "mejoras": [
+    {
+      "id": "MEJ-01",
+      "titulo": "Medir recuperación y preparar plan de contingencia.",
+      "descripcion": "Sin redundancia activa; restaurar desde respaldo",
+      "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
+      "riesgosIds": [
+        "R-01"
+      ],
+      "requerimientosIds": [
+        "RNF-28",
+        "RNF-31",
+        "RNF-33"
+      ],
+      "controlesNistIds": [
+        "NIST-23",
+        "NIST-24"
+      ],
+      "evidenciasIds": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "MEJ-02",
+      "titulo": "Renovar secretos, rotar claves expuestas y revisar historial sin publicar credenciales.",
+      "descripcion": "Sesiones Academy temporales y secretos compartidos previamente",
+      "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
+      "riesgosIds": [
+        "R-02"
+      ],
+      "requerimientosIds": [
+        "RNF-16",
+        "RNF-40",
+        "RNF-33"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-09",
+        "NIST-28"
+      ],
+      "evidenciasIds": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "MEJ-03",
+      "titulo": "Verificar certificado, redirección, controles de acceso y registros.",
+      "descripcion": "HTTPS público; confianza TLS pendiente",
+      "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
+      "riesgosIds": [
+        "R-03"
+      ],
+      "requerimientosIds": [
+        "RNF-19",
+        "RNF-04"
+      ],
+      "controlesNistIds": [
+        "NIST-06",
+        "NIST-20"
+      ],
+      "evidenciasIds": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "MEJ-04",
+      "titulo": "Corregir validación de entradas y repetir casos negativos/positivos; medir rendimiento.",
+      "descripcion": "IPv4 inválida almacenada; otras restricciones y rendimiento pendientes.",
+      "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
+      "riesgosIds": [
+        "R-04"
+      ],
+      "requerimientosIds": [
+        "RNF-20",
+        "RNF-22",
+        "RNF-34"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-27"
+      ],
+      "evidenciasIds": [],
+      "estado": "pendiente"
+    },
+    {
+      "id": "MEJ-05",
+      "titulo": "Revisar protección y retención de registros, restauración y tiempos.",
+      "descripcion": "Registros locales y falta de medición de RTO/RPO; P8 ya ejecutada.",
+      "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
+      "riesgosIds": [
+        "R-05"
+      ],
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-27",
+        "RNF-31"
+      ],
+      "controlesNistIds": [
+        "NIST-13",
+        "NIST-22",
+        "NIST-24"
+      ],
+      "evidenciasIds": [],
+      "estado": "pendiente"
+    }
+  ],
+  "conclusiones": "Titan Security dispone de infraestructura AWS segmentada, InfraGuard operativo y CloudSentinel con inventario real 10/10 en la consulta realizada. P1–P8 obtuvieron los resultados esperados dentro de su alcance. Una prueba adicional reveló una IPv4 inválida almacenada; la corrección todavía no se despliega. Los controles se evalúan por alcance, sin afirmar certificación NIST. Restan validaciones de campos, TLS, registros, rendimiento, rotación de secretos, persistencia, PDF y defensa. AWS Academy limita disponibilidad y permisos; el diseño no es multi-AZ.",
+  "referencias": [
+    {
+      "id": "REF-01",
+      "titulo": "NIST SP 800-53 Rev. 5",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Selección y aplicación de controles."
+    },
+    {
+      "id": "REF-02",
+      "titulo": "NIST SP 800-53A Rev. 5",
+      "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Métodos de evaluación."
+    },
+    {
+      "id": "REF-03",
+      "titulo": "AWS EC2 API",
+      "url": "https://docs.aws.amazon.com/AWSEC2/latest/APIReference/Welcome.html",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Inventario y consultas EC2."
+    },
+    {
+      "id": "REF-04",
+      "titulo": "AWS Pricing Calculator",
+      "url": "https://calculator.aws/",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Referencia del análisis económico existente."
+    },
+    {
+      "id": "REF-05",
+      "titulo": "Azure Pricing Calculator",
+      "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Alternativa; cotización no verificada."
+    },
+    {
+      "id": "REF-06",
+      "titulo": "Cloudflare Pages Functions",
+      "url": "https://developers.cloudflare.com/pages/functions/bindings/",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Secretos y variables servidor."
+    },
+    {
+      "id": "REF-07",
+      "titulo": "Repositorio del proyecto",
+      "url": "https://github.com/Vichouu/ti3062-01",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Código y modelo de datos."
+    }
+  ],
   "rubrica": [
     {
       "id": "4.1.1.G.1",
       "nombre": "Contexto y actores",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [],
+      "justificacion": "Contexto y actores documentados en módulo."
     },
     {
       "id": "4.1.1.G.2",
       "nombre": "Características del problema",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [],
+      "justificacion": "Características, procesos, necesidades y solución documentados."
     },
     {
       "id": "4.1.1.G.3",
       "nombre": "Requerimientos F/NF",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [],
+      "justificacion": "33 RF y 40 RNF registrados y vinculados."
     },
     {
       "id": "4.1.1.G.4",
       "nombre": "Dependencias y limitaciones",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [],
+      "justificacion": "Dependencias y limitaciones documentadas."
     },
     {
       "id": "4.1.2.G.5",
       "nombre": "Alternativas cloud",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [],
+      "justificacion": "Dos alternativas registradas; cotización Azure no acreditada."
     },
     {
       "id": "4.1.2.G.6",
       "nombre": "Análisis de alternativas",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [],
+      "justificacion": "Análisis técnico y económico conservado; revisar cotización."
     },
     {
       "id": "4.1.2.G.7",
       "nombre": "Tabla comparativa",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [],
+      "justificacion": "Tabla comparativa disponible; verificar fuente de Azure."
     },
     {
       "id": "4.1.2.G.8",
       "nombre": "Selección y Gobierno TI",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-40"
+      ],
+      "justificacion": "AWS elegido por compatibilidad con Academy y arquitectura; gobierno TI descrito."
     },
     {
       "id": "4.1.3.G.9",
       "nombre": "Componentes con control de acceso",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-16",
+        "EV-INF-38"
+      ],
+      "justificacion": "Ocho componentes y capas con acceso documentado."
     },
     {
       "id": "4.1.3.G.10",
       "nombre": "Controles NIST",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-39",
+        "EV-INF-40"
+      ],
+      "justificacion": "30 controles aplicables seleccionados y evaluados; no todos verificados."
     },
     {
       "id": "4.1.3.G.11",
       "nombre": "Justificación de controles",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-20",
+        "EV-INF-39"
+      ],
+      "justificacion": "Justificación, riesgo y punto de aplicación por control."
     },
     {
       "id": "4.1.3.G.12",
       "nombre": "Integración por capas",
       "puntajeMaximo": 5,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-02",
+        "EV-INF-11",
+        "EV-INF-16",
+        "EV-INF-40"
+      ],
+      "justificacion": "Capas IAM/identidad, red, app y proveedor vinculadas."
     },
     {
       "id": "4.1.4.G.13",
       "nombre": "Servicio principal",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-36"
+      ],
+      "justificacion": "InfraGuard operativo e inserción/consulta comprobadas."
     },
     {
       "id": "4.1.4.G.14",
       "nombre": "Seguridad mínima",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-11",
+        "EV-INF-12",
+        "EV-INF-38",
+        "EV-INF-39"
+      ],
+      "justificacion": "Hardening comprobado; tipo de todas las llaves y protección logs pendientes."
     },
     {
       "id": "4.1.4.G.15",
       "nombre": "Disponibilidad",
       "puntajeMaximo": 5,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-21",
+        "EV-INF-22",
+        "EV-INF-23",
+        "EV-INF-24"
+      ],
+      "justificacion": "Respaldos y restauración; comprobar reapertura LUKS y tiempos."
     },
     {
       "id": "4.1.4.G.16",
       "nombre": "Evidencias técnicas",
       "puntajeMaximo": 5,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-31",
+        "EV-INF-35",
+        "EV-INF-36",
+        "EV-INF-39",
+        "EV-INF-26",
+        "EV-INF-37",
+        "EV-INF-42"
+      ],
+      "justificacion": "Capturas consolidadas, incluidas negativa MFA y lectura cruda LUKS; validaciones adicionales pendientes."
     },
     {
       "id": "4.1.5.G.17",
       "nombre": "Pruebas de validación",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-31",
+        "EV-INF-32",
+        "EV-INF-35",
+        "EV-INF-36",
+        "EV-INF-39",
+        "EV-INF-26",
+        "EV-INF-37",
+        "EV-INF-42",
+        "EV-INF-34",
+        "EV-INF-25"
+      ],
+      "justificacion": "8/8 pruebas de pauta con resultados esperados. La validación adicional de IPv4 reveló una desviación."
     },
     {
       "id": "4.1.5.G.18",
       "nombre": "Verificación de controles",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-13",
+        "EV-INF-14",
+        "EV-INF-39",
+        "EV-INF-26"
+      ],
+      "justificacion": "Evaluación de alcance de controles, algunos parciales."
     },
     {
       "id": "4.1.5.G.19",
       "nombre": "Hallazgos técnicos",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-25",
+        "EV-INF-39",
+        "EV-INF-26",
+        "EV-INF-40",
+        "EV-INF-43"
+      ],
+      "justificacion": "Hallazgos con contraste y correcciones propuestas."
     },
     {
       "id": "4.1.5.G.20",
       "nombre": "Contraste requisitos/NIST",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "en_progreso",
+      "evidenciasIds": [
+        "EV-INF-34",
+        "EV-INF-36",
+        "EV-INF-39"
+      ],
+      "justificacion": "Trazabilidad explícita; quedan pruebas específicas."
     },
     {
       "id": "4.1.6.G.21",
       "nombre": "Análisis CIA",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-19",
+        "EV-INF-23",
+        "EV-INF-39"
+      ],
+      "justificacion": "CIA documentado con controles y límites."
     },
     {
       "id": "4.1.6.G.22",
       "nombre": "Riesgos residuales",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-26",
+        "EV-INF-40",
+        "EV-INF-41"
+      ],
+      "justificacion": "Cinco riesgos residuales cualitativos registrados."
     },
     {
       "id": "4.1.6.G.23",
       "nombre": "Coherencia Gobierno TI",
       "puntajeMaximo": 4,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [
+        "EV-INF-38",
+        "EV-INF-39",
+        "EV-INF-22",
+        "EV-INF-23"
+      ],
+      "justificacion": "Gobierno TI descrito desde identidad, acceso, monitoreo y recuperación."
     },
     {
       "id": "4.1.6.G.24",
       "nombre": "Mejoras",
       "puntajeMaximo": 5,
-      "estado": "pendiente",
-      "evidenciasIds": []
+      "estado": "verificado",
+      "evidenciasIds": [],
+      "justificacion": "Acciones de mejora vinculadas a riesgos y controles."
     }
-  ]
+  ],
+  "componentesSeguridad": [
+    {
+      "id": "CMP-01",
+      "nombre": "AWS VPC, subredes y rutas",
+      "capa": "red",
+      "rolProtector": "Segmentación y aislamiento de BD",
+      "acceso": "Internet únicamente hacia web pública; privada con ruta local",
+      "requerimientosIds": [
+        "RNF-01",
+        "RNF-02",
+        "RNF-03",
+        "RNF-28"
+      ]
+    },
+    {
+      "id": "CMP-02",
+      "nombre": "Security Groups y UFW",
+      "capa": "red",
+      "rolProtector": "Filtrado por origen y puerto",
+      "acceso": "22 web restringido /32; 80/443 públicos; BD 22/3306 solo web",
+      "requerimientosIds": [
+        "RNF-04",
+        "RNF-05",
+        "RNF-06"
+      ]
+    },
+    {
+      "id": "CMP-03",
+      "nombre": "SSH, PAM y roles Ubuntu",
+      "capa": "identidad",
+      "rolProtector": "Identificación, MFA y privilegios por área",
+      "acceso": "Llaves individuales, MFA administrativo, root y contraseña deshabilitados",
+      "requerimientosIds": [
+        "RNF-07",
+        "RNF-08",
+        "RNF-09",
+        "RNF-10",
+        "RNF-11",
+        "RNF-12",
+        "RNF-13",
+        "RNF-14",
+        "RNF-26"
+      ]
+    },
+    {
+      "id": "CMP-04",
+      "nombre": "InfraGuard, Nginx, Gunicorn",
+      "capa": "aplicacion",
+      "rolProtector": "Autenticación, autorización y gestión de activos",
+      "acceso": "HTTPS, login, MFA, sesiones, validación de registros, servicio restringido",
+      "requerimientosIds": [
+        "RF-01",
+        "RF-02",
+        "RF-03",
+        "RF-04",
+        "RF-05",
+        "RF-06",
+        "RF-07",
+        "RF-08",
+        "RF-09",
+        "RF-10",
+        "RNF-16",
+        "RNF-17",
+        "RNF-19",
+        "RNF-20",
+        "RNF-21",
+        "RNF-34"
+      ]
+    },
+    {
+      "id": "CMP-05",
+      "nombre": "MariaDB",
+      "capa": "aplicacion",
+      "rolProtector": "Persistencia e integridad relacional",
+      "acceso": "Usuario exclusivo limitado a IP web y esquema",
+      "requerimientosIds": [
+        "RNF-06",
+        "RNF-15",
+        "RNF-21",
+        "RNF-22"
+      ]
+    },
+    {
+      "id": "CMP-06",
+      "nombre": "auditd y registros",
+      "capa": "identidad",
+      "rolProtector": "Trazabilidad de cambios, accesos y sudo",
+      "acceso": "Lectura limitada a roles autorizados; registros locales",
+      "requerimientosIds": [
+        "RNF-23",
+        "RNF-24",
+        "RNF-25",
+        "RNF-26",
+        "RNF-27"
+      ]
+    },
+    {
+      "id": "CMP-07",
+      "nombre": "LUKS, EBS, cron y restauración",
+      "capa": "proveedor",
+      "rolProtector": "Protección y recuperación de respaldos",
+      "acceso": "Volúmenes cifrados, cron, restauración y snapshots",
+      "requerimientosIds": [
+        "RNF-18",
+        "RNF-29",
+        "RNF-30",
+        "RNF-31",
+        "RNF-32"
+      ]
+    },
+    {
+      "id": "CMP-08",
+      "nombre": "CloudSentinel y GitHub / Cloudflare",
+      "capa": "aplicacion",
+      "rolProtector": "Gestión, trazabilidad y lectura API",
+      "acceso": "Sesión de gestor, API SigV4 servidor, JSON y PDF; no modifica AWS",
+      "requerimientosIds": [
+        "RF-11",
+        "RF-12",
+        "RF-13",
+        "RF-14",
+        "RF-15",
+        "RF-16",
+        "RF-17",
+        "RF-18",
+        "RF-19",
+        "RF-20",
+        "RF-21",
+        "RF-22",
+        "RF-23",
+        "RF-24",
+        "RF-25",
+        "RF-26",
+        "RF-27",
+        "RF-28",
+        "RF-29",
+        "RF-30",
+        "RF-31",
+        "RF-32",
+        "RF-33",
+        "RNF-16",
+        "RNF-33",
+        "RNF-35",
+        "RNF-36",
+        "RNF-37",
+        "RNF-38",
+        "RNF-39",
+        "RNF-40"
+      ]
+    }
+  ],
+  "_cloudSeedV1": 1,
+  "_cierreVersion": 2
 }
