@@ -66,7 +66,7 @@ export async function onRequest(context){const {request,env}=context;const url=n
       const html=await res.text();return new Response(request.method==='HEAD'?null:html.replace('CS_TURNSTILE_SITE_KEY_PLACEHOLDER',env.CS_TURNSTILE_SITE_KEY),{headers:{...secureHeaders,'Content-Type':'text/html; charset=utf-8'}});
     }
     if(['/css/login.css','/js/login.js','/assets/logo-titan-security.png'].includes(p))return await context.next();
-    if(!await authenticated(request,env))return request.method==='GET'||request.method==='HEAD'?redirect('/login'):response('Sesión requerida',401);
+    if(!await authenticated(request,env))return p.startsWith('/api/')?response('Sesión requerida',401):request.method==='GET'||request.method==='HEAD'?redirect('/login'):response('Sesión requerida',401);
     const res=await context.next();const headers=new Headers(res.headers);for(const [k,v] of Object.entries(secureHeaders))headers.set(k,v);return new Response(res.body,{status:res.status,statusText:res.statusText,headers});
   }catch(e){console.error('CloudSentinel: error interno de autenticación',e?.name||'Error');return response('CloudSentinel: error interno de autenticación. Revisar registros de Functions.',503);}
 }
