@@ -12,7 +12,11 @@ const headers = {'Content-Type':'application/json; charset=utf-8','Cache-Control
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers});
 class ApiError extends Error { constructor(code){super(code);this.code=code;} }
 const config = env => {
-  const region=env.AWS_REGION, vpc=env.AWS_VPC_ID, key=env.AWS_ACCESS_KEY_ID, secret=env.AWS_SECRET_ACCESS_KEY, token=env.AWS_SESSION_TOKEN;
+  const clean = k => typeof env[k] === 'string' ? env[k].trim() : '';
+  const region=clean('AWS_REGION'), vpc=clean('AWS_VPC_ID'), key=clean('AWS_ACCESS_KEY_ID'), secret=clean('AWS_SECRET_ACCESS_KEY'), token=clean('AWS_SESSION_TOKEN').replace(/\s/g,'');
+  if(key && !/^[A-Z0-9]{16,128}$/.test(key))throw new ApiError('FORMATO_ACCESS_KEY');
+  if(secret && !/^[A-Za-z0-9/+=]{40}$/.test(secret))throw new ApiError('FORMATO_SECRET_KEY');
+  if(token && !/^[A-Za-z0-9/+=_-]+$/.test(token))throw new ApiError('FORMATO_SESSION_TOKEN');
   if(!/^[a-z]{2}(?:-[a-z]+)+-\d+$/.test(region||'')||!/^vpc-[a-f0-9]{8,17}$/.test(vpc||'')||!key||!secret||(key.startsWith('ASIA')&&!token))throw new ApiError('CONFIG_INCOMPLETA');
   return {region,vpc,key,secret,token};
 };
@@ -71,9 +75,22 @@ const filter=(k,values)=>Object.fromEntries([['Filter.1.Name',k],...values.map((
 const distinct=a=>[...new Set(a.filter(Boolean))];
 const errCode=e=>e instanceof ApiError?e.code:'ERROR_CONEXION';
 async function query(c,action,params,fetcher){
-  const {url,init}=await signedRequest(c,action,params);
-  const response=await fetcher(url,{...init,signal:AbortSignal.timeout(12000)});
-  const root=parseXml(await response.text());
+  let signed;
+  try { signed=await signedRequest(c,action,params); }
+  catch(e){if(e instanceof ApiError)throw e;throw new ApiError('FIRMA_'+(e?.name==='TypeError'?'TYPE_ERROR':'CRYPTO_ERROR'));}
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),12000);
+  let response,body;
+  try {
+    // Keep fetch bound to the runtime and pass only well-formed header values.
+    response=await fetcher(signed.url,{...signed.init,signal:controller.signal});
+    body=await response.text();
+  }catch(e){
+    // Do not reveal exception messages, headers or credential material.
+    throw new ApiError(controller.signal.aborted?'AWS_TIMEOUT':e?.name==='TypeError'?'AWS_FETCH_TYPE_ERROR':'AWS_FETCH_ERROR');
+  }finally{clearTimeout(timer);}
+  let root;
+  try{root=parseXml(body);}catch(e){throw new ApiError('AWS_HTTP_'+response.status+'_XML_INVALIDO');}
   if(!response.ok){
     const code=val(child(child(root,'Errors'),'Error'),'Code');
     throw new ApiError(/^[A-Za-z0-9.]{1,80}$/.test(code||'')?code:'AWS_HTTP_'+response.status);
@@ -92,7 +109,7 @@ async function pages(c,action,params,fetcher,extract){
 }
 const pick=(n,keys)=>Object.fromEntries(keys.map(k=>[k,val(n,k)]));
 const groupRule=n=>({...pick(n,['ipProtocol','fromPort','toPort']),ipv4:list(n,'ipRanges').map(x=>val(x,'cidrIp')),ipv6:list(n,'ipv6Ranges').map(x=>val(x,'cidrIpv6')),groups:list(n,'groups').map(x=>val(x,'groupId')),prefixes:list(n,'prefixListIds').map(x=>val(x,'prefixListId'))});
-export async function inventory(c,fetcher=fetch){
+export async function inventory(c,fetcher=(url,init)=>globalThis.fetch(url,init)){
   const sections={};
   const section=async (key,fn)=>{try{const items=await fn();sections[key]={status:'ok',items};return items;}catch(e){sections[key]={status:'error',code:errCode(e)};return null;}};
   const get=(action,params,set,map)=>pages(c,action,params,fetcher,r=>list(r,set).map(map));
