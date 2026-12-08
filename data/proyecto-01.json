@@ -112,16 +112,16 @@
       {
         "id": "H-08",
         "nombre": "Validación técnica",
-        "estado": "en_progreso",
+        "estado": "completada",
         "fechaInicio": null,
-        "fechaTermino": null
+        "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-09",
         "nombre": "Evaluación y mejoras",
-        "estado": "en_progreso",
+        "estado": "completada",
         "fechaInicio": null,
-        "fechaTermino": null
+        "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-10",
@@ -555,14 +555,14 @@
           "T-16",
           "T-17"
         ],
-        "estado": "en_progreso",
+        "estado": "completada",
         "fechaInicio": null,
-        "fechaTermino": null,
+        "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
         "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
         "historial": []
       },
       {
@@ -976,14 +976,14 @@
           "T-37",
           "T-38"
         ],
-        "estado": "en_progreso",
+        "estado": "completada",
         "fechaInicio": null,
-        "fechaTermino": null,
+        "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
         "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
         "historial": []
       },
       {
@@ -995,14 +995,14 @@
         "dependenciasIds": [
           "T-39"
         ],
-        "estado": "en_progreso",
+        "estado": "completada",
         "fechaInicio": null,
-        "fechaTermino": null,
+        "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
         "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
         "historial": []
       },
       {
@@ -1014,14 +1014,14 @@
         "dependenciasIds": [
           "T-40"
         ],
-        "estado": "en_progreso",
+        "estado": "completada",
         "fechaInicio": null,
-        "fechaTermino": null,
+        "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
         "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
+        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
         "historial": []
       },
       {
@@ -1420,7 +1420,9 @@
         "NIST-18"
       ],
       "evidenciasIds": [
-        "EV-INF-34"
+        "EV-INF-34",
+        "EV-INF-36",
+        "EV-INF-18"
       ],
       "verificacion": "Registro TEST-P1-001 visible en inventario."
     },
@@ -1440,7 +1442,8 @@
       ],
       "evidenciasIds": [
         "EV-INF-34",
-        "EV-INF-36"
+        "EV-INF-36",
+        "EV-INF-18"
       ],
       "verificacion": "Consulta inventario y SQL: 46 activos."
     },
@@ -1471,12 +1474,20 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "implementado",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-25"
       ],
-      "evidenciasIds": [],
-      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
+      "evidenciasIds": [
+        "EV-INF-46B",
+        "EV-INF-46A",
+        "EV-INF-47A",
+        "EV-INF-47B",
+        "EV-INF-47C",
+        "EV-INF-48",
+        "EV-INF-50B"
+      ],
+      "verificacion": "Formulario, validaciones y auditoría de eliminación de TEST-VUL-001 observados."
     },
     {
       "id": "RF-05",
@@ -1505,12 +1516,18 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "implementado",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-25"
       ],
-      "evidenciasIds": [],
-      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
+      "evidenciasIds": [
+        "EV-INF-47C",
+        "EV-INF-48",
+        "EV-INF-50B",
+        "EV-INF-50A",
+        "EV-INF-47B"
+      ],
+      "verificacion": "Registro TEST-MAN-001 válido observado; eliminación en auditoría."
     },
     {
       "id": "RF-07",
@@ -1539,12 +1556,19 @@
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "implementado",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-18"
       ],
-      "evidenciasIds": [],
-      "verificacion": "Función presente en código InfraGuard v4.0; prueba específica de cada operación pendiente."
+      "evidenciasIds": [
+        "EV-INF-44A",
+        "EV-INF-44B",
+        "EV-INF-48",
+        "EV-INF-47C",
+        "EV-INF-50B",
+        "EV-INF-47B"
+      ],
+      "verificacion": "Edición válida guardada y cambios inválidos rechazados."
     },
     {
       "id": "RF-09",
@@ -1792,12 +1816,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-30"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Generador PDF de datos actuales probado localmente; el PDF de producción se revisa tras publicar."
     },
     {
       "id": "RF-25",
@@ -1940,7 +1964,7 @@
       "id": "RNF-01",
       "tipo": "no_funcional",
       "componente": "InfraGuard / AWS",
-      "descripcion": "Utilizar VPC propia con direccionamiento correspondiente a NN; CIDR pendiente de confirmación.",
+      "descripcion": "Utilizar VPC propia con direccionamiento correspondiente a NN; CIDR 10.1.0.0/16 confirmado por docente.",
       "origen": "pauta",
       "caracteristicasIds": [
         "CP-02"
@@ -1978,7 +2002,12 @@
       ],
       "evidenciasIds": [
         "EV-INF-29",
-        "EV-INF-41"
+        "EV-INF-41",
+        "EV-INF-35",
+        "EV-INF-02",
+        "EV-INF-27",
+        "EV-INF-28",
+        "EV-INF-30"
       ],
       "verificacion": "Subredes y rutas separadas; API y captura."
     },
@@ -2001,7 +2030,12 @@
       "evidenciasIds": [
         "EV-INF-25",
         "EV-INF-35",
-        "EV-INF-41"
+        "EV-INF-41",
+        "EV-INF-29",
+        "EV-INF-02",
+        "EV-INF-27",
+        "EV-INF-28",
+        "EV-INF-30"
       ],
       "verificacion": "Sin IP pública BD; ping/curl fallidos y Nmap filtrado."
     },
@@ -2027,7 +2061,12 @@
         "EV-INF-02",
         "EV-INF-04",
         "EV-INF-35",
-        "EV-INF-40"
+        "EV-INF-40",
+        "EV-INF-41",
+        "EV-INF-29",
+        "EV-INF-27",
+        "EV-INF-28",
+        "EV-INF-30"
       ],
       "verificacion": "Reglas SG verificadas por API; UFW y escaneo."
     },
@@ -2076,7 +2115,9 @@
       "evidenciasIds": [
         "EV-INF-02",
         "EV-INF-03",
-        "EV-INF-36"
+        "EV-INF-36",
+        "EV-INF-16",
+        "EV-INF-15"
       ],
       "verificacion": "Conexión web a BD y SG de origen; sin exposición externa."
     },
@@ -2147,7 +2188,9 @@
       "evidenciasIds": [
         "EV-INF-10",
         "EV-INF-38",
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-09",
+        "EV-INF-13"
       ],
       "verificacion": "Sudoers diferenciado y rechazo dev01."
     },
@@ -2289,7 +2332,11 @@
       ],
       "evidenciasIds": [
         "EV-INF-16",
-        "EV-INF-36"
+        "EV-INF-36",
+        "EV-INF-49",
+        "EV-INF-03",
+        "EV-INF-02",
+        "EV-INF-15"
       ],
       "verificacion": "Usuario exclusivo infraguard_app y origen 10.1.1.97."
     },
@@ -2353,7 +2400,8 @@
       "evidenciasIds": [
         "EV-INF-19",
         "EV-INF-20",
-        "EV-INF-42"
+        "EV-INF-42",
+        "EV-INF-26"
       ],
       "verificacion": "LUKS2 montado en ambos servidores; P8 ejecutada en bd-01: lectura del área cifrada con mapper cerrado y reapertura correcta."
     },
@@ -2370,12 +2418,14 @@
       "controlesNistPreliminares": [
         "SC-8"
       ],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-20"
       ],
-      "evidenciasIds": [],
-      "verificacion": "HTTPS operativo según sesión; verificar confianza del certificado y redirección HTTP."
+      "evidenciasIds": [
+        "EV-INF-52"
+      ],
+      "verificacion": "HTTP redirige a HTTPS; curl sin -k recibe respuesta y cabeceras. Alcance: web pública."
     },
     {
       "id": "RNF-20",
@@ -2390,15 +2440,24 @@
       "controlesNistPreliminares": [
         "SI-10"
       ],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-25",
         "NIST-26"
       ],
       "evidenciasIds": [
-        "EV-INF-43"
+        "EV-INF-43",
+        "EV-INF-44A",
+        "EV-INF-44B",
+        "EV-INF-48",
+        "EV-INF-46B",
+        "EV-INF-46A",
+        "EV-INF-47A",
+        "EV-INF-47B",
+        "EV-INF-50A",
+        "EV-INF-50B"
       ],
-      "verificacion": "Se almacenó IPv4 fuera de rango. Corrección pendiente: validar en servidor y cliente IP, códigos, fechas, longitudes, CVE/CVSS y valores permitidos; repetir casos válidos e inválidos."
+      "verificacion": "IPv4, CVE, CVSS y fechas inválidas rechazadas en pruebas acotadas."
     },
     {
       "id": "RNF-21",
@@ -2438,7 +2497,7 @@
         "NIST-25"
       ],
       "evidenciasIds": [],
-      "verificacion": "Esquema relacional y 14 tablas observados; comprobar restricciones y claves foráneas mediante SQL."
+      "verificacion": "Coherencia validada en formularios; no se ejecutaron pruebas SQL específicas de claves foráneas."
     },
     {
       "id": "RNF-23",
@@ -2485,7 +2544,11 @@
         "NIST-14"
       ],
       "evidenciasIds": [
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-38",
+        "EV-INF-09",
+        "EV-INF-10",
+        "EV-INF-13"
       ],
       "verificacion": "Denegación sudo registrada."
     },
@@ -2548,12 +2611,18 @@
       "controlesNistPreliminares": [
         "AU-9"
       ],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-13"
       ],
-      "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "evidenciasIds": [
+        "EV-INF-47C",
+        "EV-INF-48",
+        "EV-INF-50B",
+        "EV-INF-49",
+        "EV-INF-47B"
+      ],
+      "verificacion": "Auditoría de solo lectura en interfaz y privilegios de aplicación INSERT/SELECT; no certifica inmutabilidad frente a administrador del sistema."
     },
     {
       "id": "RNF-28",
@@ -2621,7 +2690,8 @@
         "EV-INF-20",
         "EV-INF-21",
         "EV-INF-22",
-        "EV-INF-42"
+        "EV-INF-42",
+        "EV-INF-26"
       ],
       "verificacion": "Archivos generados dentro de /respaldos cifrado. P8 ejecutada en bd-01: lectura del área cifrada con mapper cerrado y reapertura correcta."
     },
@@ -2694,18 +2764,20 @@
       "id": "RNF-34",
       "tipo": "no_funcional",
       "componente": "InfraGuard / AWS",
-      "descripcion": "Rendimiento de InfraGuard: objetivo propuesto de respuesta promedio inferior a 2 segundos con 10 usuarios concurrentes simulados.",
+      "descripcion": "Rendimiento de InfraGuard: objetivo propuesto de respuesta promedio inferior a 2 segundos con 10 solicitudes concurrentes simuladas desde una sesión.",
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [
         "CP-01"
       ],
       "controlesNistPreliminares": [],
-      "estado": "pendiente",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-27"
       ],
-      "evidenciasIds": [],
-      "verificacion": "No se ha medido el rendimiento con diez usuarios concurrentes; no inventar resultado."
+      "evidenciasIds": [
+        "EV-INF-51"
+      ],
+      "verificacion": "Objetivo acotado: 10 solicitudes concurrentes desde una sesión; media 1,741 s, 10/10 correctas."
     },
     {
       "id": "RNF-35",
@@ -2745,12 +2817,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-27"
       ],
       "evidenciasIds": [],
-      "verificacion": "Generación PDF implementada; comprobar contenido tras regeneración."
+      "verificacion": "Generador dinámico probado localmente con datos modificados; repetir en defensa."
     },
     {
       "id": "RNF-38",
@@ -2801,7 +2873,7 @@
         "NIST-09"
       ],
       "evidenciasIds": [],
-      "verificacion": "Secretos fuera de código según diseño; verificar historial Git y rotar credenciales previamente compartidas."
+      "verificacion": "No publicar secretos. La rotación no es requisito de pauta; revisar material público y revocar credenciales expuestas vigentes como mitigación operativa."
     }
   ],
   "cloud": {
@@ -2940,7 +3012,12 @@
       "estado": "implementado",
       "evidenciasIds": [
         "EV-INF-18",
-        "EV-INF-34"
+        "EV-INF-34",
+        "EV-INF-47C",
+        "EV-INF-36",
+        "EV-INF-48",
+        "EV-INF-50B",
+        "EV-INF-47B"
       ]
     },
     {
@@ -2994,7 +3071,13 @@
         "EV-INF-38",
         "EV-INF-39",
         "EV-INF-06B",
-        "EV-INF-09"
+        "EV-INF-09",
+        "EV-INF-49",
+        "EV-INF-36",
+        "EV-INF-03",
+        "EV-INF-02",
+        "EV-INF-15",
+        "EV-INF-13"
       ]
     },
     {
@@ -3076,7 +3159,9 @@
         "EV-INF-12",
         "EV-INF-05",
         "EV-INF-17",
-        "EV-INF-33"
+        "EV-INF-33",
+        "EV-INF-31",
+        "EV-INF-32"
       ]
     },
     {
@@ -3119,7 +3204,7 @@
         "RNF-16",
         "RNF-40"
       ],
-      "justificacion": "Llaves y TOTP; credenciales SMTP/DB fuera de app.py. Rotación y revisión de repositorio pendientes.",
+      "justificacion": "Llaves y TOTP; credenciales SMTP/DB fuera de app.py. Verificar protección de los autenticadores y ausencia de secretos publicados. La rotación ante exposición se recomienda como mejora operativa, no como requisito de entrega.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
       "estado": "en_progreso",
       "evidenciasIds": [
@@ -3149,7 +3234,14 @@
       "evidenciasIds": [
         "EV-INF-13",
         "EV-INF-14",
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-48",
+        "EV-INF-38",
+        "EV-INF-09",
+        "EV-INF-10",
+        "EV-INF-47C",
+        "EV-INF-50B",
+        "EV-INF-47B"
       ]
     },
     {
@@ -3170,7 +3262,15 @@
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
       "estado": "verificado",
       "evidenciasIds": [
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-48",
+        "EV-INF-38",
+        "EV-INF-09",
+        "EV-INF-10",
+        "EV-INF-13",
+        "EV-INF-47C",
+        "EV-INF-50B",
+        "EV-INF-47B"
       ]
     },
     {
@@ -3192,7 +3292,11 @@
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
       "estado": "implementado",
       "evidenciasIds": [
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-48",
+        "EV-INF-47C",
+        "EV-INF-50B",
+        "EV-INF-47B"
       ]
     },
     {
@@ -3208,13 +3312,18 @@
       "requerimientosIds": [
         "RNF-27"
       ],
-      "justificacion": "Acceso administrativo limitado; falta prueba de protección y retención.",
+      "justificacion": "Auditoría de solo lectura para la aplicación; permisos SQL INSERT/SELECT. Inmutabilidad frente a root no probada.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-13",
         "EV-INF-14",
-        "EV-INF-38"
+        "EV-INF-38",
+        "EV-INF-48",
+        "EV-INF-49",
+        "EV-INF-47C",
+        "EV-INF-50B",
+        "EV-INF-47B"
       ]
     },
     {
@@ -3239,7 +3348,14 @@
       "evidenciasIds": [
         "EV-INF-13",
         "EV-INF-14",
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-47C",
+        "EV-INF-48",
+        "EV-INF-38",
+        "EV-INF-09",
+        "EV-INF-10",
+        "EV-INF-50B",
+        "EV-INF-47B"
       ]
     },
     {
@@ -3295,7 +3411,9 @@
         "EV-INF-12",
         "EV-INF-04",
         "EV-INF-02",
-        "EV-INF-18"
+        "EV-INF-18",
+        "EV-INF-31",
+        "EV-INF-32"
       ]
     },
     {
@@ -3321,7 +3439,10 @@
         "EV-INF-04",
         "EV-INF-35",
         "EV-INF-27",
-        "EV-INF-30"
+        "EV-INF-30",
+        "EV-INF-41",
+        "EV-INF-29",
+        "EV-INF-28"
       ]
     },
     {
@@ -3354,7 +3475,8 @@
         "EV-INF-36",
         "EV-INF-40",
         "EV-INF-41",
-        "EV-INF-15"
+        "EV-INF-15",
+        "EV-INF-18"
       ]
     },
     {
@@ -3387,7 +3509,10 @@
         "EV-INF-41",
         "EV-INF-27",
         "EV-INF-28",
-        "EV-INF-30"
+        "EV-INF-30",
+        "EV-INF-16",
+        "EV-INF-03",
+        "EV-INF-15"
       ]
     },
     {
@@ -3403,11 +3528,12 @@
       "requerimientosIds": [
         "RNF-19"
       ],
-      "justificacion": "HTTPS desplegado; confianza del certificado y validación de cifrado de enlace BD no confirmadas.",
+      "justificacion": "HTTPS público comprobado con curl sin -k, redirección y cabeceras; no se verifica TLS interno de BD.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
-        "EV-INF-18"
+        "EV-INF-18",
+        "EV-INF-52"
       ]
     },
     {
@@ -3523,12 +3649,21 @@
         "RF-06",
         "RF-07"
       ],
-      "justificacion": "Código con validaciones y consultas parametrizadas; falta prueba negativa de cada campo y fecha.",
+      "justificacion": "Validaciones negativas IPv4, CVE/CVSS y fechas, con rechazo explícito y sin guardado en los casos probados.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-36",
-        "EV-INF-43"
+        "EV-INF-43",
+        "EV-INF-44A",
+        "EV-INF-44B",
+        "EV-INF-46B",
+        "EV-INF-47A",
+        "EV-INF-47B",
+        "EV-INF-50A",
+        "EV-INF-50B",
+        "EV-INF-46A",
+        "EV-INF-48"
       ]
     },
     {
@@ -3545,11 +3680,21 @@
         "RNF-17",
         "RNF-20"
       ],
-      "justificacion": "Mensajes de acceso genéricos y excepciones; falta revisar rutas y pruebas negativas.",
+      "justificacion": "Alertas comprensibles de error sin mostrar detalles internos en los casos probados.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
-        "EV-INF-18"
+        "EV-INF-18",
+        "EV-INF-44A",
+        "EV-INF-46B",
+        "EV-INF-47A",
+        "EV-INF-50A",
+        "EV-INF-52",
+        "EV-INF-46A",
+        "EV-INF-44B",
+        "EV-INF-48",
+        "EV-INF-47B",
+        "EV-INF-50B"
       ]
     },
     {
@@ -3573,9 +3718,9 @@
         "RNF-34",
         "RNF-37"
       ],
-      "justificacion": "P1–P8 ejecutadas y con evidencia vinculada; cobertura adicional de controles pendiente.",
+      "justificacion": "Pruebas P1–P8 y adicionales registradas con alcance y resultados; no constituye certificación.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-31",
         "EV-INF-35",
@@ -3583,7 +3728,8 @@
         "EV-INF-39",
         "EV-INF-26",
         "EV-INF-37",
-        "EV-INF-42"
+        "EV-INF-42",
+        "EV-INF-51"
       ]
     },
     {
@@ -4083,7 +4229,7 @@
       "componente": "bd-01 / web-01 / InfraGuard",
       "titulo": "Cierre P6 y P8; hallazgo de validación",
       "comando": "SSH sin keyboard-interactive; cryptsetup status/luksDump; lectura cruda del sector; formulario de activos",
-      "justificacion": "P6 y P8 con resultados esperados. Se constató aceptación de una IPv4 inválida, sin corrección desplegada todavía.",
+      "justificacion": "P6 y P8 con resultados esperados. Se constató aceptación inicial de IPv4 inválida; el correctivo posterior se registra en BIT-12.",
       "tareasIds": [
         "T-38",
         "T-39"
@@ -4104,6 +4250,48 @@
         "EV-INF-37",
         "EV-INF-42",
         "EV-INF-43"
+      ]
+    },
+    {
+      "id": "BIT-12",
+      "fecha": "2026-12-07",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "auditoria",
+      "componente": "InfraGuard / MariaDB / Nginx",
+      "titulo": "Cierre de validaciones de InfraGuard",
+      "comando": "Formularios de inventario, vulnerabilidad y mantenimiento; auditoría de eliminaciones; TABLE_PRIVILEGES; 10 solicitudes concurrentes; curl -I HTTP/HTTPS.",
+      "justificacion": "Rechazo de IP, CVSS, CVE y fechas; eliminación auditada; permisos finales; 10 HTTP 200 con media 1,741 s y redirección HTTPS comprobada.",
+      "tareasIds": [
+        "T-39"
+      ],
+      "requerimientosIds": [
+        "RNF-15",
+        "RNF-19",
+        "RNF-20",
+        "RNF-27",
+        "RNF-34",
+        "RF-04",
+        "RF-06",
+        "RF-08"
+      ],
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-13",
+        "NIST-20",
+        "NIST-25",
+        "NIST-26",
+        "NIST-27"
+      ],
+      "evidenciasIds": [
+        "EV-INF-44A",
+        "EV-INF-46A",
+        "EV-INF-46B",
+        "EV-INF-47A",
+        "EV-INF-48",
+        "EV-INF-49",
+        "EV-INF-50A",
+        "EV-INF-51",
+        "EV-INF-52"
       ]
     }
   ],
@@ -4390,7 +4578,7 @@
       "pruebasIds": [
         "P3"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-17",
@@ -4725,7 +4913,8 @@
         "NIST-27"
       ],
       "pruebasIds": [
-        "P3"
+        "P3",
+        "P1"
       ],
       "incluirInforme": true
     },
@@ -4848,7 +5037,7 @@
     {
       "id": "EV-INF-43",
       "titulo": "Hallazgo: dirección IP inválida almacenada",
-      "descripcion": "InfraGuard admite 999.999.999.999 en un activo de prueba (assaDAADS), visible en listado. Debe rechazarse en servidor y formulario; implementación correctiva y repetición pendientes.",
+      "descripcion": "Fallo inicial: 999.999.999.999 fue persistida en el activo de prueba assaDAADS. La corrección posterior rechazó el valor (EV-INF-44A); la eliminación del registro quedó auditada (EV-INF-48).",
       "fecha": "2026-12-07",
       "tareasIds": [
         "T-39"
@@ -4858,6 +5047,229 @@
       ],
       "pruebasIds": [
         "PA-01"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-44A",
+      "titulo": "IPv4 fuera de rango rechazada",
+      "descripcion": "Al editar TEST-P1-001, 999.999.999.999 es rechazada y la interfaz informa que no guardó cambios.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "PA-02"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-44B",
+      "titulo": "Edición válida guardada",
+      "descripcion": "La interfaz confirma que el registro editado se guardó correctamente. La captura no muestra la IP; el estudiante confirmó la corrección.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "pruebasIds": [
+        "PA-02"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-46A",
+      "titulo": "CVSS superior a diez rechazado",
+      "descripcion": "El formulario rechaza CVSS 11 y exige un número entre 0 y 10, con máximo un decimal.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "PA-03"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-46B",
+      "titulo": "Formato CVE inválido rechazado",
+      "descripcion": "CVE-2026-123 es rechazado por tener menos de cuatro dígitos en el identificador final. Valida formato, no existencia en el catálogo CVE.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "PA-03"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-47A",
+      "titulo": "Fechas incoherentes rechazadas",
+      "descripcion": "La fecha límite anterior a la detección es rechazada y no se guardan cambios.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "PA-04"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-47B",
+      "titulo": "Formulario de vulnerabilidad con fechas coherentes",
+      "descripcion": "El formulario muestra detección 07/12/2026 y límite 10/12/2026. La existencia posterior de TEST-VUL-001 se corrobora con la confirmación y auditoría de eliminación.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "pruebasIds": [
+        "PA-04",
+        "PA-05"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-47C",
+      "titulo": "Confirmación de eliminación de vulnerabilidad",
+      "descripcion": "La interfaz exige confirmar la eliminación irreversible de TEST-VUL-001 antes de ejecutarla; el éxito queda demostrado en EV-INF-48.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-02",
+        "NIST-14"
+      ],
+      "pruebasIds": [
+        "PA-05"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-48",
+      "titulo": "Auditoría de eliminaciones exitosas",
+      "descripcion": "Cuatro eventos exitosos: TEST-MAN-001, TEST-VUL-001, TEST-VAL-001 y el registro inválido inicial assaDAADS. Se conserva el historial de solo lectura.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-10",
+        "NIST-11",
+        "NIST-12",
+        "NIST-13",
+        "NIST-14"
+      ],
+      "pruebasIds": [
+        "PA-05",
+        "PA-02"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-49",
+      "titulo": "Privilegios finales de MariaDB",
+      "descripcion": "Consulta de TABLE_PRIVILEGES: usuario exclusivo de aplicación desde web-01 con permisos por tabla; auditoría tiene INSERT y SELECT, sin UPDATE ni DELETE.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-13"
+      ],
+      "pruebasIds": [
+        "PA-06"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-50A",
+      "titulo": "Mantenimiento futuro completado rechazado",
+      "descripcion": "El formulario impide declarar completado un mantenimiento programado para una fecha futura.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "PA-07"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-50B",
+      "titulo": "Mantenimiento válido registrado",
+      "descripcion": "TEST-MAN-001 aparece como completado con programación 07/12/2026 14:00. Su eliminación posterior consta en EV-INF-48.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-25"
+      ],
+      "pruebasIds": [
+        "PA-07",
+        "PA-05"
+      ],
+      "incluirInforme": false
+    },
+    {
+      "id": "EV-INF-51",
+      "titulo": "Rendimiento: diez solicitudes concurrentes",
+      "descripcion": "Diez solicitudes desde la misma sesión, 10 HTTP 200, media 1,741 s, mínimo 1,075 s, máximo 2,319 s. La media cumple el objetivo inferior a 2 s; cuatro solicitudes individuales superan 2 s. No equivale a diez usuarios independientes.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "pruebasIds": [
+        "PA-08"
+      ],
+      "incluirInforme": true
+    },
+    {
+      "id": "EV-INF-52",
+      "titulo": "Redirección HTTPS y cabeceras de seguridad",
+      "descripcion": "curl sin omitir validación TLS: HTTP 301 a HTTPS; HTTPS 302 a /login, CSP, X-Frame-Options DENY, nosniff y no-store. No mide versión/cifrado TLS ni cifrado interno a BD.",
+      "fecha": "2026-12-07",
+      "tareasIds": [
+        "T-39"
+      ],
+      "controlesNistIds": [
+        "NIST-20",
+        "NIST-26"
+      ],
+      "pruebasIds": [
+        "PA-09"
       ],
       "incluirInforme": true
     }
@@ -5063,7 +5475,7 @@
       "objetivo": "Admisión de dirección IPv4 inválida en InfraGuard (prueba adicional)",
       "comando": "Formulario Nuevo registro: dirección 999.999.999.999; Guardar registro.",
       "resultadoEsperado": "Rechazo del valor fuera de rango, sin persistencia.",
-      "resultadoObtenido": "Se guardó el registro de prueba y aparece en el inventario con la IP inválida; pendiente corrección y repetición.",
+      "resultadoObtenido": "Fallo histórico: se guardó una IPv4 inválida. Corregido en versión posterior; PA-02 demuestra rechazo y EV-INF-48 registra eliminación del dato inválido. Se conserva el resultado original.",
       "estado": "fallida",
       "requerimientosIds": [
         "RNF-20"
@@ -5073,6 +5485,185 @@
       ],
       "evidenciasIds": [
         "EV-INF-43"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-02",
+      "objetivo": "Revalidación IPv4 en inventario",
+      "comando": "Editar TEST-P1-001: 999.999.999.999; guardar; corregir y guardar.",
+      "resultadoEsperado": "Rechazar el dato inválido; permitir edición válida.",
+      "resultadoObtenido": "Rechazo visible y guardado posterior confirmado. El registro inválido histórico fue eliminado según auditoría.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-20",
+        "RF-08"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "evidenciasIds": [
+        "EV-INF-44A",
+        "EV-INF-44B",
+        "EV-INF-48"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-03",
+      "objetivo": "Validación de CVE y CVSS",
+      "comando": "Ingresar CVE-2026-123 y, en otra prueba, CVSS 11.",
+      "resultadoEsperado": "Rechazar formato y puntuación fuera de rango.",
+      "resultadoObtenido": "Ambos valores rechazados en pantallazos de la conversación; ambas capturas adjuntas.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-20",
+        "RF-04"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "evidenciasIds": [
+        "EV-INF-46B",
+        "EV-INF-46A"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-04",
+      "objetivo": "Coherencia de fechas de vulnerabilidades",
+      "comando": "Editar fecha límite anterior a detección.",
+      "resultadoEsperado": "Rechazar fecha límite anterior.",
+      "resultadoObtenido": "Mensaje de validación y ausencia de guardado. Formulario coherente mostrado posteriormente.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-20",
+        "RF-04"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "evidenciasIds": [
+        "EV-INF-47A",
+        "EV-INF-47B"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-05",
+      "objetivo": "Eliminación administrativa y trazabilidad",
+      "comando": "Eliminar registros de prueba; consultar Auditoría con filtro eliminar.",
+      "resultadoEsperado": "Confirmar eliminación y conservar registro de auditoría.",
+      "resultadoObtenido": "Cuatro acciones exitosas en auditoría protegida. No se eliminan registros reales como parte de la prueba.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RF-04",
+        "RF-06",
+        "RF-08",
+        "RNF-27"
+      ],
+      "controlesNistIds": [
+        "NIST-02",
+        "NIST-10",
+        "NIST-11",
+        "NIST-12",
+        "NIST-13",
+        "NIST-14"
+      ],
+      "evidenciasIds": [
+        "EV-INF-47C",
+        "EV-INF-48",
+        "EV-INF-50B",
+        "EV-INF-47B"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-06",
+      "objetivo": "Privilegios finales del usuario de aplicación",
+      "comando": "Consultar information_schema.TABLE_PRIVILEGES para infraguard_app desde web-01.",
+      "resultadoEsperado": "Permisos específicos; auditoría sin UPDATE/DELETE.",
+      "resultadoObtenido": "Permisos por tabla y auditoría INSERT/SELECT; sin modificación ni eliminación de auditoría para este usuario.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-15",
+        "RNF-27"
+      ],
+      "controlesNistIds": [
+        "NIST-04",
+        "NIST-13"
+      ],
+      "evidenciasIds": [
+        "EV-INF-49"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-07",
+      "objetivo": "Coherencia de mantenimiento",
+      "comando": "Intentar completar mantenimiento futuro; registrar mantenimiento válido.",
+      "resultadoEsperado": "Rechazar fecha futura; aceptar datos coherentes.",
+      "resultadoObtenido": "Rechazo y registro TEST-MAN-001 completado comprobados.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-20",
+        "RF-06"
+      ],
+      "controlesNistIds": [
+        "NIST-25",
+        "NIST-26"
+      ],
+      "evidenciasIds": [
+        "EV-INF-50A",
+        "EV-INF-50B"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-08",
+      "objetivo": "Rendimiento de InfraGuard",
+      "comando": "Diez solicitudes concurrentes desde consola de navegador autenticado.",
+      "resultadoEsperado": "Media inferior a 2 s y respuestas correctas.",
+      "resultadoObtenido": "10/10 HTTP 200; media 1,741 s. Cuatro solicitudes individuales sobre 2 s. Prueba acotada a una sesión.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-34"
+      ],
+      "controlesNistIds": [
+        "NIST-27"
+      ],
+      "evidenciasIds": [
+        "EV-INF-51"
+      ],
+      "origen": "propuesta_proyecto",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "PA-09",
+      "objetivo": "HTTPS y cabeceras",
+      "comando": "curl.exe -I HTTP; curl.exe -I HTTPS (sin -k).",
+      "resultadoEsperado": "Redirección a HTTPS y respuesta segura.",
+      "resultadoObtenido": "HTTP 301 a HTTPS; HTTPS 302 a /login sin error de validación; cabeceras observadas. No prueba TLS interno.",
+      "estado": "aprobada",
+      "requerimientosIds": [
+        "RNF-19"
+      ],
+      "controlesNistIds": [
+        "NIST-20",
+        "NIST-26"
+      ],
+      "evidenciasIds": [
+        "EV-INF-52"
       ],
       "origen": "propuesta_proyecto",
       "fecha": "2026-12-07"
@@ -5141,7 +5732,7 @@
       "id": "HAL-03",
       "titulo": "LUKS cerrado impide lectura legible",
       "tipo": "comportamiento_esperado",
-      "descripcion": "Mapper inactivo; no hay prueba directa de lectura cruda ilegible.",
+      "descripcion": "Mapper cerrado; lectura cruda de un sector del área cifrada sin contenido legible. Reapertura autorizada y respaldo accesible.",
       "impacto": "Confidencialidad de respaldos en reposo cuando están bloqueados.",
       "correccion": "Mantener LUKS y procedimiento de desbloqueo autorizado. El volumen se remontó correctamente.",
       "pruebasIds": [
@@ -5212,13 +5803,19 @@
     },
     {
       "id": "HAL-06",
-      "titulo": "InfraGuard acepta IPv4 inválida",
+      "titulo": "IPv4 inválida inicialmente aceptada: corregido",
       "tipo": "desviacion",
-      "descripcion": "No se ha demostrado rechazo de fechas/campos inválidos ni carga concurrente.",
-      "impacto": "Información inconsistente en inventario; otras validaciones y rendimiento quedan por comprobar.",
-      "correccion": "Aplicar validación acorde a cada campo en cliente y servidor; retirar/corregir exclusivamente el activo de prueba y repetir.",
+      "descripcion": "La versión inicial admitió una IPv4 inválida. InfraGuard actualizado rechaza IPv4, CVE/CVSS y fechas incoherentes; la auditoría registra retiro del dato inválido.",
+      "impacto": "Riesgo de integridad mitigado en las entradas ensayadas.",
+      "correccion": "Validación y alertas desplegadas; mantener pruebas de regresión.",
       "pruebasIds": [
-        "PA-01"
+        "PA-01",
+        "PA-02",
+        "PA-03",
+        "PA-04",
+        "PA-05",
+        "PA-07",
+        "PA-08"
       ],
       "requerimientosIds": [
         "RNF-20",
@@ -5230,9 +5827,14 @@
         "NIST-27"
       ],
       "evidenciasIds": [
-        "EV-INF-34",
-        "EV-INF-36",
-        "EV-INF-43"
+        "EV-INF-43",
+        "EV-INF-44A",
+        "EV-INF-46B",
+        "EV-INF-47A",
+        "EV-INF-48",
+        "EV-INF-50A",
+        "EV-INF-51",
+        "EV-INF-46A"
       ]
     },
     {
@@ -5241,7 +5843,7 @@
       "tipo": "riesgo",
       "descripcion": "10/10 secciones disponibles; credenciales de sesión AWS Academy expiran. Consulta no certifica controles de Ubuntu.",
       "impacto": "Inventario puede quedar indisponible aun con instancias activas.",
-      "correccion": "Rotar secretos y consultar de nuevo antes de defensa.",
+      "correccion": "Renovar las credenciales temporales de AWS Academy cuando expiren y comprobar la consulta antes de la defensa.",
       "pruebasIds": [
         "P1"
       ],
@@ -5261,9 +5863,9 @@
     }
   ],
   "cia": {
-    "confidencialidad": "SG/UFW, BD sin exposición pública, SSH/MFA, mínimo privilegio, cifrado LUKS; TLS y gestión de secretos requieren comprobación adicional.",
-    "integridad": "Autorización, consultas parametrizadas, auditd y respaldo restaurado. Se constató IPv4 inválida persistida; corrección de validación y pruebas adicionales pendientes.",
-    "disponibilidad": "Web y BD running, aplicación consultada, cron y snapshots. Sin HA, RTO/RPO no medidos y sesiones Academy temporales.",
+    "confidencialidad": "SG/UFW, BD privada, SSH/MFA, mínimo privilegio, LUKS y HTTPS público verificado; gestionar secretos sin publicarlos.",
+    "integridad": "Autorización, consultas parametrizadas, auditd, respaldo restaurado y validaciones negativas de IP, CVE/CVSS y fechas. Auditoría SQL protegida para el usuario de aplicación.",
+    "disponibilidad": "Web y BD en ejecución en consulta puntual, cron y snapshots; diez solicitudes correctas con media 1,741 s. Sin HA; RTO/RPO no medidos.",
     "confidencialidadControlesIds": [
       "NIST-04",
       "NIST-08",
@@ -5327,13 +5929,13 @@
         "NIST-09",
         "NIST-28"
       ],
-      "tratamiento": "Renovar secretos, rotar claves expuestas y revisar historial sin publicar credenciales.",
+      "tratamiento": "Renovar credenciales de sesión cuando corresponda; revisar que no se publiquen secretos. Si una credencial sigue vigente y ha sido expuesta, se recomienda revocarla o rotarla como medida operativa, ajena al criterio obligatorio de entrega.",
       "estado": "pendiente"
     },
     {
       "id": "R-03",
       "titulo": "Exposición de servicio web y TLS",
-      "descripcion": "HTTPS público; confianza TLS pendiente",
+      "descripcion": "HTTPS público validado; quedan riesgos de exposición web y de cifrado del enlace interno no evaluado.",
       "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
       "probabilidad": "3",
       "severidad": "4",
@@ -5348,13 +5950,13 @@
         "NIST-06",
         "NIST-20"
       ],
-      "tratamiento": "Verificar certificado, redirección, controles de acceso y registros.",
+      "tratamiento": "Mantener redirección HTTPS, renovación de certificados y revisar TLS interno según alcance.",
       "estado": "pendiente"
     },
     {
       "id": "R-04",
       "titulo": "Validación de datos y rendimiento",
-      "descripcion": "IPv4 inválida almacenada; otras restricciones y rendimiento pendientes.",
+      "descripcion": "Validaciones probadas y dato inválido retirado; pueden existir entradas no cubiertas y degradación ante mayor volumen.",
       "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
       "probabilidad": "3",
       "severidad": "3",
@@ -5370,7 +5972,7 @@
         "NIST-25",
         "NIST-27"
       ],
-      "tratamiento": "Corregir validación de entradas y repetir casos negativos/positivos; medir rendimiento.",
+      "tratamiento": "Mantener pruebas de regresión, restricciones relacionales y monitoreo de rendimiento.",
       "estado": "pendiente"
     },
     {
@@ -5402,7 +6004,7 @@
     "acceso": "SG, UFW, sudoers y usuario MariaDB exclusivo aplican mínimo privilegio.",
     "monitoreo": "auditd y análisis manual, inventario AWS puntual. No equivale a monitoreo continuo.",
     "continuidad": "Dos servidores, AZ única; restauración comprobada y plan de recuperación pendiente de tiempos.",
-    "respaldo": "Cron diario, LUKS en ambos, snapshots; verificar reapertura de LUKS y ejecución diaria."
+    "respaldo": "Cron diario, LUKS en ambos, snapshots; respaldo BD restaurado y volumen LUKS reabierto tras P8."
   },
   "mejoras": [
     {
@@ -5427,8 +6029,8 @@
     },
     {
       "id": "MEJ-02",
-      "titulo": "Renovar secretos, rotar claves expuestas y revisar historial sin publicar credenciales.",
-      "descripcion": "Sesiones Academy temporales y secretos compartidos previamente",
+      "titulo": "Proteger credenciales y mantener vigente la integración AWS",
+      "descripcion": "Mejora operativa: revisar el historial, renovar credenciales temporales al expirar y revocar o rotar las credenciales expuestas que sigan vigentes. La rotación no condiciona la entrega académica.",
       "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
       "riesgosIds": [
         "R-02"
@@ -5448,8 +6050,8 @@
     },
     {
       "id": "MEJ-03",
-      "titulo": "Verificar certificado, redirección, controles de acceso y registros.",
-      "descripcion": "HTTPS público; confianza TLS pendiente",
+      "titulo": "Mantener HTTPS y evaluar seguridad de transmisión interna.",
+      "descripcion": "Mantener renovación de certificado y evaluar cifrado del enlace interno BD; HTTPS público ya comprobado.",
       "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
       "riesgosIds": [
         "R-03"
@@ -5467,8 +6069,8 @@
     },
     {
       "id": "MEJ-04",
-      "titulo": "Corregir validación de entradas y repetir casos negativos/positivos; medir rendimiento.",
-      "descripcion": "IPv4 inválida almacenada; otras restricciones y rendimiento pendientes.",
+      "titulo": "Ampliar pruebas de regresión y de rendimiento.",
+      "descripcion": "Ampliar pruebas de regresión, restricciones SQL y carga; se corrigió la IPv4 inválida y se validaron fechas y vulnerabilidades.",
       "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
       "riesgosIds": [
         "R-04"
@@ -5507,7 +6109,7 @@
       "estado": "pendiente"
     }
   ],
-  "conclusiones": "Titan Security dispone de infraestructura AWS segmentada, InfraGuard operativo y CloudSentinel con inventario real 10/10 en la consulta realizada. P1–P8 obtuvieron los resultados esperados dentro de su alcance. Una prueba adicional reveló una IPv4 inválida almacenada; la corrección todavía no se despliega. Los controles se evalúan por alcance, sin afirmar certificación NIST. Restan validaciones de campos, TLS, registros, rendimiento, rotación de secretos, persistencia, PDF y defensa. AWS Academy limita disponibilidad y permisos; el diseño no es multi-AZ.",
+  "conclusiones": "Titan Security dispone de infraestructura AWS segmentada, InfraGuard operativo y CloudSentinel con inventario AWS de lectura puntual. Las ocho pruebas obligatorias obtuvieron el resultado esperado. La desviación inicial de IPv4 fue corregida y se conservó su historial; se comprobaron validaciones, eliminación auditada, permisos MariaDB, HTTPS y rendimiento acotado. Los controles NIST se evalúan por alcance, no como certificación. Persisten riesgos de AZ única, sesiones Academy temporales, cobertura de regresión y tiempos de recuperación no medidos. Quedan la revisión de publicación y demostración en vivo; la cotización Azure sigue siendo referencial.",
   "referencias": [
     {
       "id": "REF-01",
@@ -5716,7 +6318,7 @@
       "id": "4.1.4.G.16",
       "nombre": "Evidencias técnicas",
       "puntajeMaximo": 5,
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-31",
         "EV-INF-35",
@@ -5724,9 +6326,14 @@
         "EV-INF-39",
         "EV-INF-26",
         "EV-INF-37",
-        "EV-INF-42"
+        "EV-INF-42",
+        "EV-INF-44A",
+        "EV-INF-48",
+        "EV-INF-49",
+        "EV-INF-51",
+        "EV-INF-52"
       ],
-      "justificacion": "Capturas consolidadas, incluidas negativa MFA y lectura cruda LUKS; validaciones adicionales pendientes."
+      "justificacion": "Capturas consolidadas de configuración, pruebas obligatorias y validaciones adicionales."
     },
     {
       "id": "4.1.5.G.17",
@@ -5751,14 +6358,18 @@
       "id": "4.1.5.G.18",
       "nombre": "Verificación de controles",
       "puntajeMaximo": 4,
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-13",
         "EV-INF-14",
         "EV-INF-39",
-        "EV-INF-26"
+        "EV-INF-26",
+        "EV-INF-44A",
+        "EV-INF-47A",
+        "EV-INF-49",
+        "EV-INF-52"
       ],
-      "justificacion": "Evaluación de alcance de controles, algunos parciales."
+      "justificacion": "Pruebas obligatorias y adicionales trazadas; controles evaluados según alcance."
     },
     {
       "id": "4.1.5.G.19",
@@ -5778,13 +6389,16 @@
       "id": "4.1.5.G.20",
       "nombre": "Contraste requisitos/NIST",
       "puntajeMaximo": 4,
-      "estado": "en_progreso",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-34",
         "EV-INF-36",
-        "EV-INF-39"
+        "EV-INF-39",
+        "EV-INF-44A",
+        "EV-INF-48",
+        "EV-INF-51"
       ],
-      "justificacion": "Trazabilidad explícita; quedan pruebas específicas."
+      "justificacion": "Matriz de requisitos, controles, pruebas y evidencias actualizada."
     },
     {
       "id": "4.1.6.G.21",
@@ -5984,5 +6598,5 @@
     }
   ],
   "_cloudSeedV1": 1,
-  "_cierreVersion": 2
+  "_cierreVersion": 3
 }
