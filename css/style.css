@@ -239,3 +239,14 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .aws-group h3 small{font-size:.75em;font-weight:400;color:#9aacc6}
 .aws-group p{margin:10px 0 6px}
 #aws-refresh:disabled{opacity:.6;cursor:wait}
+
+/* Edición directa del cronograma: conservar el significado de los colores por estado. */
+.gantt-edit-name,.gantt-edit-bar,.gantt-edit-empty{font:inherit;cursor:pointer;text-align:left;appearance:none;min-width:0}
+.gantt-edit-name{border:0;border-bottom:1px solid #233650;color:inherit;border-radius:0;line-height:1.35}
+.gantt-edit-name:hover,.gantt-edit-name:focus-visible{background:#244064;color:#fff}
+.gantt-edit-bar{border:0;padding:0;min-height:16px;align-self:center}
+.gantt-edit-bar.pendiente{background:#8597b0}
+.gantt-edit-bar:hover{filter:brightness(1.2)}
+.gantt-edit-empty{background:transparent;border:0;padding:6px 9px}
+.gantt-edit-empty:hover{color:#a8d5ff}
+.gantt-edit-name:focus-visible,.gantt-edit-bar:focus-visible,.gantt-edit-empty:focus-visible{outline:2px solid #b4dbff;outline-offset:-2px}
