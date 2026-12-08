@@ -64,70 +64,70 @@
         "id": "H-01",
         "nombre": "Análisis y preparación",
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02"
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03"
       },
       {
         "id": "H-02",
         "nombre": "CloudSentinel: desarrollo",
         "estado": "en_progreso",
-        "fechaInicio": "2026-12-02",
+        "fechaInicio": "2026-12-03",
         "fechaTermino": null
       },
       {
         "id": "H-03",
         "nombre": "Diseño Cloud y NIST",
-        "estado": "en_progreso",
-        "fechaInicio": null,
-        "fechaTermino": null
+        "estado": "completada",
+        "fechaInicio": "2026-12-04",
+        "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-04",
         "nombre": "Red e instancias AWS",
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-05",
         "nombre": "InfraGuard y MariaDB",
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-06",
         "nombre": "Endurecimiento de Ubuntu",
         "estado": "completada",
-        "fechaInicio": null,
-        "fechaTermino": "2026-12-06"
+        "fechaInicio": "2026-12-06",
+        "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-07",
         "nombre": "Disponibilidad y respaldo",
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06"
       },
       {
         "id": "H-08",
         "nombre": "Validación técnica",
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-09",
         "nombre": "Evaluación y mejoras",
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": "2026-12-07"
       },
       {
         "id": "H-10",
         "nombre": "Entrega y defensa",
         "estado": "en_progreso",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": null
       }
     ],
@@ -140,18 +140,23 @@
         "rol": "auditoria",
         "dependenciasIds": [],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -165,18 +170,23 @@
           "T-01"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -190,18 +200,23 @@
           "T-02"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -215,18 +230,23 @@
           "T-03"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -241,18 +261,23 @@
           "T-04"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -266,18 +291,23 @@
           "T-05"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -291,18 +321,23 @@
           "T-01"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-03",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -316,18 +351,23 @@
           "T-07"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-04",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -343,18 +383,23 @@
           "T-07"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-04",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -368,18 +413,23 @@
           "T-02"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-04",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -394,18 +444,23 @@
           "T-10"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-03",
+        "fechaTermino": "2026-12-04",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -420,18 +475,23 @@
           "T-11"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
-        "fechaTermino": "2026-12-02",
+        "fechaInicio": "2026-12-04",
+        "fechaTermino": "2026-12-04",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Registro retrospectivo de la jornada del 02/12/2026; fechas editables.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -445,18 +505,23 @@
           "T-12"
         ],
         "estado": "completada",
-        "fechaInicio": "2026-12-02",
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T21:52:08.671Z",
             "estado": "en_progreso",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -470,14 +535,20 @@
           "T-12"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-15",
@@ -489,14 +560,20 @@
           "T-12"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-16",
@@ -508,14 +585,20 @@
           "T-12"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-40.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-17",
@@ -527,18 +610,23 @@
           "T-12"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T22:16:32Z",
-        "origenFechas": "Cierre retrospectivo del 07/12/2026; inicio no documentado.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
         "historial": [
           {
             "fecha": "2026-12-07T22:16:32Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -556,14 +644,20 @@
           "T-17"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-19",
@@ -579,14 +673,20 @@
           "T-17"
         ],
         "estado": "en_progreso",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": null,
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Trabajo de cierre iniciado; conservar fecha efectiva de término cuando se complete.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "en_progreso",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-20",
@@ -598,15 +698,26 @@
           "T-05",
           "T-06"
         ],
-        "estado": "en_progreso",
-        "fechaInicio": null,
-        "fechaTermino": null,
+        "estado": "completada",
+        "fechaInicio": "2026-12-04",
+        "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.428Z",
+        "origenFechas": "Comparación técnica revisada con documentación oficial AWS y Microsoft; presupuesto Azure referencial, no cotización confirmada.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "en_progreso",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.428Z",
+            "estado": "completada",
+            "tipo": "revision_documental"
+          }
+        ]
       },
       {
         "id": "T-21",
@@ -618,14 +729,20 @@
           "T-01"
         ],
         "estado": "completada",
-        "fechaInicio": null,
-        "fechaTermino": "2026-12-07",
+        "fechaInicio": "2026-12-06",
+        "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-22",
@@ -638,14 +755,20 @@
           "T-20"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-23",
@@ -657,14 +780,20 @@
           "T-21"
         ],
         "estado": "completada",
-        "fechaInicio": null,
-        "fechaTermino": "2026-12-07",
+        "fechaInicio": "2026-12-06",
+        "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-01, EV-INF-28, EV-INF-29, EV-INF-41.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-24",
@@ -676,14 +805,20 @@
           "T-23"
         ],
         "estado": "completada",
-        "fechaInicio": null,
-        "fechaTermino": "2026-12-07",
+        "fechaInicio": "2026-12-06",
+        "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-25",
@@ -695,14 +830,20 @@
           "T-24"
         ],
         "estado": "completada",
-        "fechaInicio": null,
-        "fechaTermino": "2026-12-07",
+        "fechaInicio": "2026-12-06",
+        "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-01, EV-INF-40, EV-INF-41.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-26",
@@ -714,14 +855,20 @@
           "T-25"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-15, EV-INF-16, EV-INF-17, EV-INF-36.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-27",
@@ -733,14 +880,20 @@
           "T-05"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-04",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-28",
@@ -753,14 +906,20 @@
           "T-27"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-03, EV-INF-18.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-29",
@@ -772,14 +931,20 @@
           "T-26"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-25, EV-INF-27, EV-INF-28, EV-INF-29, EV-INF-30.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-30",
@@ -791,14 +956,20 @@
           "T-25"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-06B, EV-INF-07, EV-INF-08, EV-INF-09, EV-INF-10, EV-INF-38.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-31",
@@ -810,14 +981,20 @@
           "T-30"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-05, EV-INF-06A, EV-INF-11, EV-INF-12, EV-INF-33.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-32",
@@ -830,14 +1007,20 @@
           "T-25"
         ],
         "estado": "completada",
-        "fechaInicio": null,
-        "fechaTermino": "2026-12-06",
+        "fechaInicio": "2026-12-06",
+        "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-02, EV-INF-04.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-33",
@@ -850,14 +1033,20 @@
           "T-31"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-13, EV-INF-14, EV-INF-39.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-34",
@@ -869,14 +1058,20 @@
           "T-25"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-19, EV-INF-20, EV-INF-26, EV-INF-42.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-35",
@@ -889,14 +1084,20 @@
           "T-34"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-21, EV-INF-22.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-36",
@@ -908,14 +1109,20 @@
           "T-35"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-06",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-23, EV-INF-24.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-37",
@@ -929,14 +1136,20 @@
           "T-32"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": null,
         "fechaTerminoPlanificada": null,
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Fecha de constatación de evidencia; fecha inicial exacta no registrada.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-03, EV-INF-25, EV-INF-34, EV-INF-35, EV-INF-36.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-38",
@@ -950,18 +1163,23 @@
           "T-36"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-06",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T22:16:32Z",
-        "origenFechas": "Cierre retrospectivo del 07/12/2026; inicio no documentado.",
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-26, EV-INF-31, EV-INF-32, EV-INF-33, EV-INF-37, EV-INF-39, EV-INF-42.",
         "historial": [
           {
             "fecha": "2026-12-07T22:16:32Z",
             "estado": "completada",
             "tipo": "registro_retrospectivo"
+          },
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
           }
         ]
       },
@@ -977,14 +1195,20 @@
           "T-38"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Evidencia de actividad: EV-INF-43, EV-INF-44A, EV-INF-44B, EV-INF-46A, EV-INF-46B, EV-INF-47A, EV-INF-47B, EV-INF-47C, EV-INF-48, EV-INF-49, EV-INF-50A, EV-INF-50B, EV-INF-51, EV-INF-52.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-40",
@@ -996,14 +1220,20 @@
           "T-39"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-41",
@@ -1015,14 +1245,20 @@
           "T-40"
         ],
         "estado": "completada",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": "2026-12-07",
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Cierre técnico documentado el 07/12/2026; inicio real no confirmado.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "completada",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-42",
@@ -1036,14 +1272,20 @@
           "T-41"
         ],
         "estado": "en_progreso",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": null,
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-10",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Trabajo de cierre iniciado; conservar fecha efectiva de término cuando se complete.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "en_progreso",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-43",
@@ -1055,14 +1297,20 @@
           "T-42"
         ],
         "estado": "en_progreso",
-        "fechaInicio": null,
+        "fechaInicio": "2026-12-07",
         "fechaTermino": null,
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-10",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.427Z",
+        "origenFechas": "Reconstrucción retrospectiva por jornada informada por el estudiante (03, 04, 06 y 07/12/2026); fechas de tarea aproximadas, editables. Trabajo de cierre iniciado; conservar fecha efectiva de término cuando se complete.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.427Z",
+            "estado": "en_progreso",
+            "tipo": "ajuste retrospectivo de fechas (jornadas 03, 04, 06, 07 dic.)"
+          }
+        ]
       },
       {
         "id": "T-44",
@@ -1073,19 +1321,25 @@
         "dependenciasIds": [
           "T-43"
         ],
-        "estado": "pendiente",
-        "fechaInicio": null,
+        "estado": "en_progreso",
+        "fechaInicio": "2026-12-07",
         "fechaTermino": null,
         "fechaInicioPlanificada": "2026-12-08",
         "fechaTerminoPlanificada": "2026-12-10",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
-        "fechaActualizacion": "2026-12-07T21:52:08.671Z",
-        "origenFechas": "Plan de cierre propuesto; no representa ejecución real.",
-        "historial": []
+        "fechaActualizacion": "2026-12-08T01:06:17.428Z",
+        "origenFechas": "Preparación de la demostración iniciada el 07/12; verificación final pendiente.",
+        "historial": [
+          {
+            "fecha": "2026-12-08T01:06:17.428Z",
+            "estado": "en_progreso",
+            "tipo": "preparacion_demostracion"
+          }
+        ]
       }
     ],
     "versionModulo": 1,
-    "fechaInicioProyecto": "2026-12-02",
+    "fechaInicioProyecto": "2026-12-03",
     "fechaMetaProyecto": "2026-12-10",
     "participantes": [
       {
@@ -1106,7 +1360,15 @@
         "rol": "auditoria",
         "responsabilidad": "Validación, evidencias, controles y riesgos"
       }
-    ]
+    ],
+    "_cronogramaDic2026": 1,
+    "jornadasTrabajo": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "notaCronograma": "Jornadas informadas: 03, 04, 06 y 07 de diciembre de 2026. Fechas por tarea reconstruidas según fases y evidencias, aproximadas cuando no hay registro exacto. T-44 inicia el 07/12; la defensa es el 10/12. No se anticipa el cierre de las verificaciones pendientes."
   },
   "problematica": {
     "contexto": "Titan Security presta servicios de soporte informático, mantenimiento de infraestructura tecnológica y seguridad de la información. Debido al crecimiento de la empresa, necesita centralizar la información de sus computadores, servidores y dispositivos de red, vulnerabilidades y mantenimientos.",
@@ -4490,7 +4752,7 @@
         "P5",
         "P6"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-12",
@@ -4613,7 +4875,7 @@
       "pruebasIds": [
         "P1"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-19",
@@ -4994,7 +5256,7 @@
         "NIST-30"
       ],
       "pruebasIds": [],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-41",
@@ -5013,7 +5275,7 @@
       "pruebasIds": [
         "P2"
       ],
-      "incluirInforme": false
+      "incluirInforme": true
     },
     {
       "id": "EV-INF-42",
@@ -5048,7 +5310,7 @@
       "pruebasIds": [
         "PA-01"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-44A",
@@ -5065,7 +5327,7 @@
       "pruebasIds": [
         "PA-02"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-44B",
@@ -5098,7 +5360,7 @@
       "pruebasIds": [
         "PA-03"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-46B",
@@ -5115,7 +5377,7 @@
       "pruebasIds": [
         "PA-03"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-47A",
@@ -5132,7 +5394,7 @@
       "pruebasIds": [
         "PA-04"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-47B",
@@ -5187,7 +5449,7 @@
         "PA-05",
         "PA-02"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-49",
@@ -5221,7 +5483,7 @@
       "pruebasIds": [
         "PA-07"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-50B",
@@ -5254,7 +5516,7 @@
       "pruebasIds": [
         "PA-08"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     },
     {
       "id": "EV-INF-52",
@@ -5271,7 +5533,7 @@
       "pruebasIds": [
         "PA-09"
       ],
-      "incluirInforme": true
+      "incluirInforme": false
     }
   ],
   "pruebas": [
@@ -6159,6 +6421,20 @@
       "url": "https://github.com/Vichouu/ti3062-01",
       "fechaConsulta": "2026-12-07",
       "descripcion": "Código y modelo de datos."
+    },
+    {
+      "id": "REF-08",
+      "titulo": "Amazon EC2 T3",
+      "url": "https://aws.amazon.com/ec2/instance-types/t3/",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Confirma 2 vCPU y 1 GiB RAM de t3.micro."
+    },
+    {
+      "id": "REF-09",
+      "titulo": "Microsoft Azure Basv2",
+      "url": "https://learn.microsoft.com/es-es/azure/virtual-machines/sizes/general-purpose/basv2-series",
+      "fechaConsulta": "2026-12-07",
+      "descripcion": "Confirma 2 vCPU y 1 GiB RAM de Standard_B2ats_v2."
     }
   ],
   "rubrica": [
@@ -6310,9 +6586,10 @@
         "EV-INF-21",
         "EV-INF-22",
         "EV-INF-23",
-        "EV-INF-24"
+        "EV-INF-24",
+        "EV-INF-42"
       ],
-      "justificacion": "Respaldos y restauración; comprobar reapertura LUKS y tiempos."
+      "justificacion": "Respaldos, restauración y snapshots documentados; P8 confirma reapertura LUKS en bd-01 y archivo SQL.gz disponible. RTO/RPO no medidos."
     },
     {
       "id": "4.1.4.G.16",
@@ -6598,5 +6875,7 @@
     }
   ],
   "_cloudSeedV1": 1,
-  "_cierreVersion": 3
+  "_cierreVersion": 3,
+  "_seleccionEsencial2026": 1,
+  "_revisionFinal2026": 1
 }
