@@ -4603,7 +4603,8 @@
       ],
       "controlesNistIds": [],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-01_Web-01_IP-Elastica.png"
     },
     {
       "id": "EV-INF-02",
@@ -4637,7 +4638,8 @@
       "pruebasIds": [
         "P3"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-03_WEB-01_Conectividad-BD-01.png"
     },
     {
       "id": "EV-INF-04",
@@ -4667,7 +4669,8 @@
         "NIST-07"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-05_WEB-01_Acceso-SSH-MFA.png"
     },
     {
       "id": "EV-INF-06A",
@@ -4685,7 +4688,8 @@
       "pruebasIds": [
         "P6"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-06A_BD-01_Acceso-SSH-MFA.png"
     },
     {
       "id": "EV-INF-06B",
@@ -4700,7 +4704,8 @@
         "NIST-04"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-06B_BD-01_Privilegios-Administrativos.png"
     },
     {
       "id": "EV-INF-07",
@@ -4715,7 +4720,8 @@
         "NIST-03"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-07_WEB-01_Usuarios-Grupos-Directorios.png"
     },
     {
       "id": "EV-INF-08",
@@ -4730,7 +4736,8 @@
         "NIST-03"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-08_BD-01_Usuarios-Grupos-Directorios.png"
     },
     {
       "id": "EV-INF-09",
@@ -4747,7 +4754,8 @@
       "pruebasIds": [
         "P7"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-09_WEB-01_Privilegios-Sudo.png"
     },
     {
       "id": "EV-INF-10",
@@ -4764,7 +4772,8 @@
       "pruebasIds": [
         "P7"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-10_BD-01_Privilegios-Sudo.png"
     },
     {
       "id": "EV-INF-11",
@@ -4786,7 +4795,8 @@
         "P5",
         "P6"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-11_WEB-01_Hardening-SSH.png"
     },
     {
       "id": "EV-INF-12",
@@ -4808,7 +4818,8 @@
         "P5",
         "P6"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-12_BD-01_Hardening-SSH.png"
     },
     {
       "id": "EV-INF-13",
@@ -4826,7 +4837,8 @@
       "pruebasIds": [
         "P7"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-13_WEB-01_Reglas-Auditd.png"
     },
     {
       "id": "EV-INF-14",
@@ -4842,7 +4854,8 @@
         "NIST-14"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-14_BD-01_Reglas-Auditd.png"
     },
     {
       "id": "EV-INF-15",
@@ -4858,7 +4871,8 @@
       "pruebasIds": [
         "P3"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-15_BD-01_Esquema-InfraGuard.png"
     },
     {
       "id": "EV-INF-16",
@@ -4874,7 +4888,8 @@
       "pruebasIds": [
         "P3"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-16_BD-01_Minimo-Privilegio-MariaDB.png"
     },
     {
       "id": "EV-INF-17",
@@ -4889,7 +4904,8 @@
         "NIST-07"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-17_WEB-01_Creacion-Administrador-InfraGuard.png"
     },
     {
       "id": "EV-INF-18",
@@ -4909,7 +4925,8 @@
       "pruebasIds": [
         "P1"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-18_WEB-01_Servicio-InfraGuard-Hardening.png"
     },
     {
       "id": "EV-INF-19",
@@ -4924,7 +4941,8 @@
         "NIST-22"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-19_WEB-01_Cifrado-LUKS.png"
     },
     {
       "id": "EV-INF-20",
@@ -4941,7 +4959,8 @@
       "pruebasIds": [
         "P8"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-20_BD-01_Cifrado-LUKS.png"
     },
     {
       "id": "EV-INF-21",
@@ -4955,7 +4974,8 @@
         "NIST-23"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-21_WEB-01_Respaldo-Automatico.png"
     },
     {
       "id": "EV-INF-22",
@@ -4969,7 +4989,8 @@
         "NIST-23"
       ],
       "pruebasIds": [],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-22_BD-01_Respaldo-Automatico.png"
     },
     {
       "id": "EV-INF-23",
@@ -4983,7 +5004,8 @@
         "NIST-24"
       ],
       "pruebasIds": [],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-23_BD-01_Prueba-Restauracion.png"
     },
     {
       "id": "EV-INF-24",
@@ -4998,7 +5020,8 @@
         "NIST-23"
       ],
       "pruebasIds": [],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-24_AWS_Snapshots-Cifrados.png"
     },
     {
       "id": "EV-INF-25",
@@ -5015,7 +5038,8 @@
       "pruebasIds": [
         "P4"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-25_BD-01_Aislamiento-Internet.png"
     },
     {
       "id": "EV-INF-26",
@@ -5051,7 +5075,8 @@
       "pruebasIds": [
         "P2"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-27_BD-01_Firewall-Rutas.png"
     },
     {
       "id": "EV-INF-28",
@@ -5069,7 +5094,8 @@
         "P2",
         "P4"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-28_BD-01_Tabla-Rutas-Privada.png"
     },
     {
       "id": "EV-INF-29",
@@ -5087,7 +5113,8 @@
         "P2",
         "P4"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-29_BD-01_Asociacion-Subred-Privada.png"
     },
     {
       "id": "EV-INF-30",
@@ -5104,7 +5131,8 @@
       "pruebasIds": [
         "P2"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-30_BD-01_UFW-SSH-MariaDB.png"
     },
     {
       "id": "EV-INF-31",
@@ -5121,7 +5149,8 @@
       "pruebasIds": [
         "P5"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-31_WEB-01_SSH-Rechazo-Contrasena.png"
     },
     {
       "id": "EV-INF-32",
@@ -5137,7 +5166,8 @@
       "pruebasIds": [
         "P5"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-32_WEB-01_SSH-Bloqueo-Root.png"
     },
     {
       "id": "EV-INF-33",
@@ -5156,7 +5186,8 @@
       "pruebasIds": [
         "P6"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-33_WEB-01_SSH-MFA-Obligatorio.png"
     },
     {
       "id": "EV-INF-34",
@@ -5173,7 +5204,8 @@
       "pruebasIds": [
         "P1"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-34_WEB-01_Acceso-Publico-Registro-Persistencia.png"
     },
     {
       "id": "EV-INF-35",
@@ -5191,7 +5223,8 @@
       "pruebasIds": [
         "P2"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-35_BD-01_Escaneo-Externo-Nmap.png"
     },
     {
       "id": "EV-INF-36",
@@ -5212,7 +5245,8 @@
         "P3",
         "P1"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-36_WEB-01_Conexion-MariaDB-Consulta-Exitosa.png"
     },
     {
       "id": "EV-INF-37",
@@ -5230,7 +5264,8 @@
       "pruebasIds": [
         "P6"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-37_WEB-01_Rechazo-SSH-Sin-MFA.png"
     },
     {
       "id": "EV-INF-38",
@@ -5248,7 +5283,8 @@
       "pruebasIds": [
         "P7"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-38_WEB-01_Privilegios-Tres-Roles.png"
     },
     {
       "id": "EV-INF-39",
@@ -5271,7 +5307,8 @@
       "pruebasIds": [
         "P7"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-39_WEB-01_Auditoria-Privilegios-Rechazados.png"
     },
     {
       "id": "EV-INF-40",
@@ -5328,7 +5365,8 @@
       "pruebasIds": [
         "P8"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-42_BD-01_LUKS-Lectura-Cifrada-P8.png"
     },
     {
       "id": "EV-INF-43",
@@ -5361,7 +5399,8 @@
       "pruebasIds": [
         "PA-02"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-44A_InfraGuard_IP-Rechazada.png"
     },
     {
       "id": "EV-INF-44B",
@@ -5377,7 +5416,8 @@
       "pruebasIds": [
         "PA-02"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-44B_InfraGuard_IP-Aceptada.png"
     },
     {
       "id": "EV-INF-46A",
@@ -5411,7 +5451,8 @@
       "pruebasIds": [
         "PA-03"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-46B_InfraGuard_CVE-Rechazado.png"
     },
     {
       "id": "EV-INF-47A",
@@ -5428,7 +5469,8 @@
       "pruebasIds": [
         "PA-04"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-47A_InfraGuard_Fechas-Rechazadas.png"
     },
     {
       "id": "EV-INF-47B",
@@ -5445,7 +5487,8 @@
         "PA-04",
         "PA-05"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-47B_InfraGuard_Vulnerabilidad-Creada.png"
     },
     {
       "id": "EV-INF-47C",
@@ -5462,7 +5505,8 @@
       "pruebasIds": [
         "PA-05"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-47C_InfraGuard_Vulnerabilidad-Eliminada.png"
     },
     {
       "id": "EV-INF-48",
@@ -5483,7 +5527,8 @@
         "PA-05",
         "PA-02"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-48_InfraGuard_Auditoria-Eliminaciones.png"
     },
     {
       "id": "EV-INF-49",
@@ -5500,7 +5545,8 @@
       "pruebasIds": [
         "PA-06"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-49_BD-01_Privilegios-Finales.png"
     },
     {
       "id": "EV-INF-50A",
@@ -5517,7 +5563,8 @@
       "pruebasIds": [
         "PA-07"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-50A_InfraGuard_Mantenimiento-Rechazado.png"
     },
     {
       "id": "EV-INF-50B",
@@ -5534,7 +5581,8 @@
         "PA-07",
         "PA-05"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-50B_InfraGuard_Mantenimiento-Creado.png"
     },
     {
       "id": "EV-INF-51",
@@ -5550,7 +5598,8 @@
       "pruebasIds": [
         "PA-08"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-51_InfraGuard_Rendimiento.png"
     },
     {
       "id": "EV-INF-52",
@@ -5567,7 +5616,8 @@
       "pruebasIds": [
         "PA-09"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-52_InfraGuard_Verificacion-TLS.png"
     }
   ],
   "pruebas": [
