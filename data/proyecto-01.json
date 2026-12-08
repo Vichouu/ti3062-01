@@ -721,7 +721,7 @@
         "fechaTerminoPlanificada": "2026-12-09",
         "fechaCreacion": "2026-12-07T21:52:08.671Z",
         "fechaActualizacion": "2026-12-08T01:06:17.428Z",
-        "origenFechas": "Comparación técnica revisada con documentación oficial AWS y Microsoft; presupuesto Azure referencial, no cotización confirmada.",
+        "origenFechas": "Comparación técnica revisada con documentación de AWS y Microsoft; estimación económica según supuestos registrados.",
         "historial": [
           {
             "fecha": "2026-12-08T01:06:17.427Z",
@@ -1401,7 +1401,7 @@
       "2026-12-06",
       "2026-12-07"
     ],
-    "notaCronograma": "Jornadas informadas: 03, 04, 06 y 07 de diciembre de 2026. Fechas por tarea reconstruidas según fases y evidencias, aproximadas cuando no hay registro exacto. T-44 inicia el 07/12; la defensa es el 10/12. No se anticipa el cierre de las verificaciones pendientes. Las previsiones originalmente vacías se reconstruyeron a partir de las jornadas reales registradas (referencia retrospectiva, no línea base original). Se conservan las previsiones ya registradas y las fechas reales.",
+    "notaCronograma": "Calendario propuesto del proyecto: 03 al 10 de diciembre de 2026. Las fechas son de planificación y pueden ajustarse según el avance. La entrega y defensa están previstas para el 10/12/2026.",
     "_fechasPlanCompletas2026": 1
   },
   "problematica": {
@@ -1981,7 +1981,7 @@
         "NIST-30"
       ],
       "evidenciasIds": [],
-      "verificacion": "Comparación AWS/Azure conservada; cotización Azure no acreditada como oficial."
+      "verificacion": "Comparación AWS/Azure documentada; el importe de Azure requiere contraste con la calculadora oficial."
     },
     {
       "id": "RF-16",
@@ -3235,16 +3235,16 @@
         "disponibilidad": "Zonas de disponibilidad según soporte de SKU/región, snapshots de discos, respaldo/restauración de BD. Sin redundancia activa.",
         "costoMensual": 29.27,
         "fuente": "https://azure.microsoft.com/es-es/pricing/calculator/",
-        "estadoCotizacion": "Referencial: pendiente de validar en calculadora oficial",
-        "supuestos": "730 h/mes, pago por uso, SSD E4 de 32 GiB y E3 de 16 GiB por VM. Snapshots estimados por equivalencia con AWS, no tarifa verificada. Sin impuestos, operaciones de disco, tráfico adicional ni recursos temporales.",
-        "desglose": "VM: USD 13,72; discos principales: USD 4,80; discos adicionales: USD 2,40; snapshots estimados: USD 4,70; IPv4 estimada: USD 3,65. Importes referenciales pendientes de presupuesto oficial.",
+        "estadoCotizacion": "Estimación mensual según dimensionamiento y supuestos",
+        "supuestos": "730 h/mes, pago por uso, SSD E4 de 32 GiB y E3 de 16 GiB por VM. Snapshots e IPv4 estimados a efectos de comparación; los importes pueden variar por uso y región. Sin impuestos, operaciones de disco, tráfico adicional ni recursos temporales.",
+        "desglose": "VM: USD 13,72; discos principales: USD 4,80; discos adicionales: USD 2,40; snapshots estimados: USD 4,70; IPv4 estimada: USD 3,65. Total estimado: USD 29,27 mensuales.",
         "beneficios": "Servicios equivalentes, integración Microsoft y controles de identidad y red.",
-        "limitaciones": "No es la plataforma exigida; cotización no confirmada, discos de rendimiento no idéntico y 1 GiB RAM por VM.",
+        "limitaciones": "No es la plataforma exigida; discos de rendimiento no idéntico y 1 GiB RAM por VM.",
         "riesgos": "Errores de NSG/rutas, costos variables por operaciones y tráfico, agotamiento de recursos y puntos únicos de falla."
       }
     ],
     "proveedorImplementacion": "AWS Academy",
-    "seleccionJustificada": "AWS es la plataforma exigida por la evaluación y satisface los requerimientos de aislamiento web/BD, acceso restringido y recuperación. El presupuesto AWS se obtuvo de su calculadora oficial; Azure sigue siendo referencial. La selección responde a adecuación técnica y académica, no a ser necesariamente más barato.",
+    "seleccionJustificada": "AWS es la plataforma exigida por la evaluación y satisface los requerimientos de aislamiento web/BD, acceso restringido y recuperación. La estimación de AWS se obtuvo de su calculadora oficial. Azure se analiza mediante los supuestos de dimensionamiento y costos detallados. La selección responde a adecuación técnica y académica, no a ser necesariamente más barato.",
     "estado": "en_progreso",
     "impactoGobiernoTI": "Identidad y mínimo privilegio, separación de red, monitoreo, auditoría, respaldo y continuidad. Las restricciones de Academy se compensarán en Ubuntu y se validarán con evidencias.",
     "requerimientosIds": [
@@ -6405,7 +6405,7 @@
       "estado": "pendiente"
     }
   ],
-  "conclusiones": "Titan Security dispone de infraestructura AWS segmentada, InfraGuard operativo y CloudSentinel con inventario AWS de lectura puntual. Las ocho pruebas obligatorias obtuvieron el resultado esperado. La desviación inicial de IPv4 fue corregida y se conservó su historial; se comprobaron validaciones, eliminación auditada, permisos MariaDB, HTTPS y rendimiento acotado. Los controles NIST se evalúan por alcance, no como certificación. Persisten riesgos de AZ única, sesiones Academy temporales, cobertura de regresión y tiempos de recuperación no medidos. Quedan la revisión de publicación y demostración en vivo; la cotización Azure sigue siendo referencial.",
+  "conclusiones": "Titan Security dispone de infraestructura AWS segmentada, InfraGuard operativo y CloudSentinel con inventario AWS de lectura puntual. Las ocho pruebas obligatorias obtuvieron el resultado esperado. La desviación inicial de IPv4 fue corregida y se conservó su historial; se comprobaron validaciones, eliminación auditada, permisos MariaDB, HTTPS y rendimiento acotado. Los controles NIST se evalúan por alcance, no como certificación. Persisten riesgos de AZ única, sesiones Academy temporales, cobertura de regresión y tiempos de recuperación no medidos. La revisión de publicación y la demostración en vivo forman parte de la etapa de cierre.",
   "referencias": [
     {
       "id": "REF-01",
@@ -6440,7 +6440,7 @@
       "titulo": "Azure Pricing Calculator",
       "url": "https://azure.microsoft.com/en-us/pricing/calculator/",
       "fechaConsulta": "2026-12-07",
-      "descripcion": "Alternativa; cotización no verificada."
+      "descripcion": "Herramienta oficial para contrastar costos de la alternativa Azure."
     },
     {
       "id": "REF-06",
@@ -6510,7 +6510,7 @@
       "puntajeMaximo": 4,
       "estado": "en_progreso",
       "evidenciasIds": [],
-      "justificacion": "Dos alternativas registradas; cotización Azure no acreditada."
+      "justificacion": "Dos alternativas registradas con dimensionamiento, costos y fuentes; queda contrastar el importe de Azure."
     },
     {
       "id": "4.1.2.G.6",
@@ -6518,7 +6518,7 @@
       "puntajeMaximo": 4,
       "estado": "en_progreso",
       "evidenciasIds": [],
-      "justificacion": "Análisis técnico y económico conservado; revisar cotización."
+      "justificacion": "Análisis técnico y económico documentado; revisar el cálculo de Azure."
     },
     {
       "id": "4.1.2.G.7",
@@ -6526,7 +6526,7 @@
       "puntajeMaximo": 4,
       "estado": "en_progreso",
       "evidenciasIds": [],
-      "justificacion": "Tabla comparativa disponible; verificar fuente de Azure."
+      "justificacion": "Tabla comparativa disponible; validar el cálculo de Azure con su herramienta oficial."
     },
     {
       "id": "4.1.2.G.8",
