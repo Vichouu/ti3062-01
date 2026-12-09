@@ -3474,7 +3474,7 @@
         "RNF-13",
         "RF-10"
       ],
-      "justificacion": "Match Group administracion exige publickey y keyboard-interactive PAM; prueba de rechazo registrada en sesión, falta captura negativa.",
+      "justificacion": "Match Group administracion exige publickey y keyboard-interactive PAM; configuración efectiva en EV-INF-33 y rechazo SSH sin segundo factor comprobado en EV-INF-37.",
       "fuente": "https://csrc.nist.gov/pubs/sp/800/53/r5/final",
       "estado": "verificado",
       "evidenciasIds": [
@@ -4623,7 +4623,8 @@
         "P2",
         "P3"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-02_BD-01_Firewall-UFW.png"
     },
     {
       "id": "EV-INF-03",
@@ -4654,7 +4655,8 @@
         "NIST-17"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-04_WEB-01_Firewall-UFW.png"
     },
     {
       "id": "EV-INF-05",
@@ -5044,7 +5046,7 @@
     {
       "id": "EV-INF-26",
       "titulo": "LUKS cerrado",
-      "descripcion": "Mapper inactivo; falta comprobar lectura cruda ilegible.",
+      "descripcion": "Mapper inactivo con volumen LUKS cerrado; lectura cruda comprobada posteriormente en EV-INF-42.",
       "fecha": "2026-12-06",
       "tareasIds": [
         "T-34",
@@ -5058,7 +5060,8 @@
       "pruebasIds": [
         "P8"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-26_BD-01_Bloqueo-LUKS.png"
     },
     {
       "id": "EV-INF-27",
@@ -5327,7 +5330,8 @@
         "NIST-30"
       ],
       "pruebasIds": [],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-40_CloudSentinel_API-AWS.png"
     },
     {
       "id": "EV-INF-41",
@@ -5346,7 +5350,8 @@
       "pruebasIds": [
         "P2"
       ],
-      "incluirInforme": true
+      "incluirInforme": true,
+      "imagenRuta": "assets/evidencias/EV-INF-41_AWS_Instancias-Subredes.png"
     },
     {
       "id": "EV-INF-42",
@@ -5382,7 +5387,8 @@
       "pruebasIds": [
         "PA-01"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-43_InfraGuard_IP-Invalida-Hallazgo.png"
     },
     {
       "id": "EV-INF-44A",
@@ -5434,7 +5440,8 @@
       "pruebasIds": [
         "PA-03"
       ],
-      "incluirInforme": false
+      "incluirInforme": false,
+      "imagenRuta": "assets/evidencias/EV-INF-46A_InfraGuard_CVSS-Rechazado.png"
     },
     {
       "id": "EV-INF-46B",
