@@ -250,3 +250,26 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .gantt-edit-empty{background:transparent;border:0;padding:6px 9px}
 .gantt-edit-empty:hover{color:#a8d5ff}
 .gantt-edit-name:focus-visible,.gantt-edit-bar:focus-visible,.gantt-edit-empty:focus-visible{outline:2px solid #b4dbff;outline-offset:-2px}
+
+/* Resumen interactivo, evidencias y riesgos */
+button.metric-link{appearance:none;display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.metric-link .num,.metric .metric-label{display:block}
+.metric .metric-label{color:var(--muted);font-size:12px;font-weight:550}
+.metric-link:focus-visible{outline:3px solid #78c5ff;outline-offset:2px}
+.evidence-grid{display:flex;flex-direction:column;gap:22px}
+.evidence-grid figure[hidden]{display:none}
+.evidence-grid figure{padding:16px;overflow:visible}
+.evidence-grid figcaption{padding:0 0 14px}
+.evidence-grid h3{margin:0 0 6px;color:#dceaff;font-size:16px}
+.evidence-grid figcaption p{margin:0 0 6px}
+.evidence-image{display:flex;justify-content:center;overflow:auto;background:#080f1d;border-radius:8px;padding:8px}
+.evidence-grid .evidence-image img{width:auto;height:auto;max-width:100%;max-height:none;object-fit:contain;display:block;margin:auto;transition:none}
+.evidence-grid .evidence-image img:hover{filter:none}
+.evidence-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-top:14px}
+.evidence-actions label{display:flex;align-items:center;gap:6px}
+.evidence-actions input{width:auto;accent-color:#4597ee}
+.evidence-actions a{text-decoration:none}
+.evidence-search{width:100%;margin-top:8px}
+.risk-cards{display:grid;gap:12px;margin-top:14px}
+.risk-cards article{padding:13px;margin:0}
+.risk-cards h3{margin-top:0}
