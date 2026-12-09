@@ -182,12 +182,12 @@ document.addEventListener('click',e=>{if(!d)return;const b=e.target.closest('but
 document.addEventListener('change',e=>{if(!d)return;if(e.target.id==='plan-edit-status')e.target.className='plan-status '+e.target.value;if(e.target.id==='planfilter'){planFilter=e.target.value;show('plan');}if(e.target.dataset.planStatus){const t=plan.tareas.find(x=>x.id===e.target.dataset.planStatus);if(!t)return;try{const copy=structuredClone(t);transitionTask(copy,e.target.value,t.estado);checkPlanTask(copy);Object.assign(t,copy);planSaved('Estado y fechas actualizados.');}catch(err){e.target.value=t.estado;feedback(err.message);}}});
 document.addEventListener('submit',e=>{if(!d||!['planform','hitoform','planrange'].includes(e.target.id))return;e.preventDefault();const f=new FormData(e.target);try{if(e.target.id==='planrange'){const a=f.get('inicio'),b=f.get('meta');if(dayNumber(a)===null||dayNumber(b)===null||a>b)throw Error('Revisa el rango del calendario.');plan.fechaInicioProyecto=a;plan.fechaMetaProyecto=b;planSaved('Calendario actualizado.');return;}if(e.target.id==='hitoform'){const name=String(f.get('nombre')).trim();if(!name)throw Error('Ingresa el nombre del hito.');const h=plan.hitos.find(x=>x.id===milestoneEdit);if(h)h.nombre=name;else plan.hitos.push({id:nextId(plan.hitos,'H-'),nombre:name,estado:'pendiente'});milestoneEdit=null;planSaved('Hito guardado.');return;}const old=plan.tareas.find(x=>x.id===planEdit),now=new Date().toISOString();const t=old?structuredClone(old):{id:nextId(plan.tareas,'T-'),fechaCreacion:now,historial:[]};for(const k of ['nombre','responsable','rol','hitoId'])t[k]=String(f.get(k)||'').trim();t.fechaInicio=t.fechaInicio||null;t.fechaTermino=t.fechaTermino||null;for(const k of ['fechaInicioPlanificada','fechaTerminoPlanificada'])t[k]=f.get(k)||null;if(old&&(t.fechaInicioPlanificada!==old.fechaInicioPlanificada||t.fechaTerminoPlanificada!==old.fechaTerminoPlanificada))t.origenFechasPlanificadas=null;t.dependenciasIds=f.getAll('dependenciasIds');const state=f.get('estado');transitionTask(t,state,old?.estado);checkPlanTask(t);if(old&&old.estado===state)t.historial.push({fecha:now,estado:state,tipo:'edicion_de_tarea'});if(old)Object.assign(old,t);else plan.tareas.push(t);planLastEdited=t.id;planEdit=null;planSaved('Tarea guardada.');const edited=q('.gantt-edit-name[data-plan-edit='+JSON.stringify(planLastEdited)+']');edited?.scrollIntoView({block:'nearest',behavior:'smooth'});edited?.focus({preventScroll:true});planLastEdited=null;}catch(err){feedback(err.message);}});
 function testPage(){const t=tests.find(x=>x.id===editTest);let rows=tests.map(x=>`<tr><td>${esc(x.id)}</td><td>${esc(x.objetivo)}</td><td>${esc(x.resultadoEsperado)}</td><td class="${x.estado==='aprobada'?'tagdone':x.estado==='fallida'?'tagfail':'tagwait'}">${esc(x.estado)}</td><td><button class="row-edit" data-test="${esc(x.id)}">Editar</button></td></tr>`).join('');return heading('Pruebas de seguridad','Ocho validaciones obligatorias y registro de resultados')+panel('Pruebas',`<div class="tablewrap"><table><thead><tr><th>ID</th><th>Objetivo</th><th>Resultado esperado</th><th>Estado</th><th>Acción</th></tr></thead><tbody>${rows}</tbody></table></div>`)+(t?panel('Registrar resultado · '+esc(t.id),`<form id="testform"><div class="fieldgrid"><label>Estado<select name="estado">${['pendiente','aprobada','fallida'].map(x=>`<option ${x===t.estado?'selected':''}>${x}</option>`).join('')}</select></label><label>Comando o procedimiento<input name="comando" value="${esc(t.comando??'')}"></label><label class="wide">Resultado obtenido<textarea name="resultado">${esc(t.resultadoObtenido??'')}</textarea></label></div><p>Registra únicamente resultados reales. Las capturas y controles NIST se vincularán en el módulo de evidencias.</p><div class="actions"><button class="button" type="submit">Guardar resultado</button><button class="row-edit" type="button" data-cancel-test>Cancelar</button></div></form>`):'')}
-function reportPage(){const counts=[plan.tareas.length,d.cloud.alternativas.length,d.controlesNist.length,d.evidencias.length,tests.filter(t=>t.estado!=='pendiente').length];return heading('Informe técnico','Documento PDF construido desde el proyecto actual','<button class="button" id="generate-pdf">Descargar PDF</button>')+panel('Estado documental',`<p>El PDF se genera en el navegador, con las ocho secciones de la pauta. El informe utiliza la versión abierta en este navegador; su estado de sincronización se indica en Datos del proyecto. Si faltan registros, se identifican como pendientes.</p><div class="notice">${d.proyecto.estudiante?'Estudiante: '+esc(d.proyecto.estudiante):'Falta completar el nombre del estudiante en Datos del proyecto.'} · ${counts[0]} tareas · Avance: ${plan.tareas.length?Math.round(100*plan.tareas.filter(t=>t.estado==='completada').length/plan.tareas.length):0}% · ${counts[1]} proveedores · ${counts[2]} controles · ${counts[3]} evidencias (${d.evidencias.filter(e=>e.incluirInforme===true).length} seleccionadas para PDF) · ${counts[4]} pruebas ejecutadas.</div><div class="actions"><button class="row-edit" data-go="data">Datos de portada</button><button class="row-edit" data-go="tests">Editar pruebas</button><button class="row-edit" data-go="evidence">Seleccionar evidencias</button><button class="row-edit" data-report-recommended>Aplicar selección esencial (P1-P8)</button></div>`)+evidencePreview()+panel('Secciones obligatorias',table(['N°','Sección'],['Portada','Planificación y gestión','Problemática y requerimientos','Alternativas Cloud','Controles NIST','Implementación y evidencias','Validación','Evaluación final'].map((x,i)=>[i,x])))+panel('Vista de datos · sección 1',table(['ID','Tarea','Rol','Inicio propuesto','Término propuesto','Estado'],plan.tareas.map(t=>[t.id,t.nombre,roleLabels[t.rol],shortDate(t.fechaInicioPlanificada),shortDate(t.fechaTerminoPlanificada),planLabels[t.estado]])))+panel('Vista de datos · sección 6',table(['ID','Prueba','Resultado obtenido','Estado'],tests.map(x=>[x.id,x.objetivo,x.resultadoObtenido,x.estado])));}
+function reportPage(){const counts=[plan.tareas.length,d.cloud.alternativas.length,d.controlesNist.length,d.evidencias.length,tests.filter(t=>t.estado!=='pendiente').length];return heading('Informe técnico','Documento PDF construido desde el proyecto actual','<button class="button" id="generate-pdf">Descargar PDF</button>')+panel('Estado documental',`<p>El PDF se genera en el navegador, con las ocho secciones de la pauta. El informe utiliza la versión abierta en este navegador; su estado de guardado se indica en Datos del proyecto. Si faltan registros, se identifican como pendientes.</p><div class="notice">${d.proyecto.estudiante?'Estudiante: '+esc(d.proyecto.estudiante):'Falta completar el nombre del estudiante en Datos del proyecto.'} · ${counts[0]} tareas · Avance: ${plan.tareas.length?Math.round(100*plan.tareas.filter(t=>t.estado==='completada').length/plan.tareas.length):0}% · ${counts[1]} proveedores · ${counts[2]} controles · ${counts[3]} evidencias (${d.evidencias.filter(e=>e.incluirInforme===true).length} seleccionadas para PDF) · ${counts[4]} pruebas ejecutadas.</div><div class="actions"><button class="row-edit" data-go="data">Datos de portada</button><button class="row-edit" data-go="tests">Editar pruebas</button><button class="row-edit" data-go="evidence">Seleccionar evidencias</button><button class="row-edit" data-report-recommended>Aplicar selección esencial (P1-P8)</button></div>`)+evidencePreview()+panel('Secciones obligatorias',table(['N°','Sección'],['Portada','Planificación y gestión','Problemática y requerimientos','Alternativas Cloud','Controles NIST','Implementación y evidencias','Validación','Evaluación final'].map((x,i)=>[i,x])))+panel('Vista de datos · sección 1',table(['ID','Tarea','Rol','Inicio propuesto','Término propuesto','Estado'],plan.tareas.map(t=>[t.id,t.nombre,roleLabels[t.rol],shortDate(t.fechaInicioPlanificada),shortDate(t.fechaTerminoPlanificada),planLabels[t.estado]])))+panel('Vista de datos · sección 6',table(['ID','Prueba','Resultado obtenido','Estado'],tests.map(x=>[x.id,x.objetivo,x.resultadoObtenido,x.estado])));}
 document.addEventListener('click',async e=>{const b=e.target.closest('#generate-pdf');if(!b||!d)return;b.disabled=true;b.textContent='Generando…';try{if(!window.CloudSentinelReport)throw Error('No se cargó report.js. Revisa la publicación.');const bad=selectedEvidence().filter(x=>!safeImage(x.imagen));if(bad.length)throw Error('Desmarca o repara estas evidencias: '+bad.map(x=>x.id).join(', '));await window.CloudSentinelReport.download(structuredClone(d));feedback('PDF generado desde los datos actuales de este navegador.');}catch(err){feedback('No se pudo generar el PDF: '+err.message);}finally{b.disabled=false;b.textContent='Descargar PDF';}});
-function dataPage(){return heading('Datos del proyecto','Persistencia compartida y respaldo')+panel('Sincronización entre navegadores',`<p id="cloud-sync-status" class="notice" role="status">${esc(cloudStatus)}</p><p>Con R2 configurado, los cambios se guardan en la nube y aparecen al recargar desde otro navegador autenticado. IndexedDB conserva un respaldo local. El repositorio GitHub sigue siendo el código y la semilla inicial; no se publica información nueva automáticamente.</p><div class="actions"><button class="button" id="cloud-save">Sincronizar ahora</button><button class="row-edit" id="cloud-reload">Cargar versión compartida</button></div>`)+panel('Modelo de datos',`<p>Esquema ${esc(d.versionEsquema)} · Proyecto ${esc(d.proyecto.numeroLista)} · ${esc(d.proyecto.empresa.nombre)}</p><div class="actions"><button class="button" id="exportjson">Exportar JSON completo</button><button class="row-edit" id="exportpublicjson">Exportar JSON público para GitHub</button><button class="button" id="importjson">Importar JSON</button><input id="jsonfile" type="file" accept=".json,application/json" hidden></div>`);}
+function dataPage(){return heading('Datos del proyecto','Persistencia y respaldo')+panel('Almacenamiento del proyecto',`<p id="local-save-status" class="notice" role="status">${esc(localSaveStatus)}</p><p>Los cambios se conservan en este navegador. Puedes exportar un respaldo JSON e importarlo para restaurar el proyecto completo.</p>`)+panel('Modelo de datos',`<p>Esquema ${esc(d.versionEsquema)} · Proyecto ${esc(d.proyecto.numeroLista)} · ${esc(d.proyecto.empresa.nombre)}</p><div class="actions"><button class="button" id="exportjson">Exportar JSON completo</button><button class="row-edit" id="exportpublicjson">Exportar JSON público para GitHub</button><button class="button" id="importjson">Importar JSON</button><input id="jsonfile" type="file" accept=".json,application/json" hidden></div>`);}
 document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b||!d)return;if(b.dataset.test){editTest=b.dataset.test;show('tests');q('#testform')?.scrollIntoView({behavior:'smooth',block:'nearest'})}if(b.hasAttribute('data-cancel-test')){editTest=null;show('tests')}if(b.id==='exportjson'){const url=URL.createObjectURL(new Blob([JSON.stringify(cloudPayload(d),null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='proyecto-01.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}if(b.id==='importjson')q('#jsonfile').click()});
 document.addEventListener('submit',e=>{if(e.target.id!=='testform')return;e.preventDefault();const f=new FormData(e.target),t=tests.find(x=>x.id===editTest);if(!t)return;const result=String(f.get('resultado')||'').trim();if(f.get('estado')!=='pendiente'&&(!result||!String(f.get('comando')||'').trim())){feedback('Registra el comando o procedimiento y el resultado real antes de cerrar la prueba.');return}t.estado=f.get('estado');t.comando=String(f.get('comando')||'').trim()||null;t.resultadoObtenido=result||null;const saved=persist();editTest=null;show('tests');if(saved)feedback('Resultado guardado en el navegador.')});
-document.addEventListener('change',async e=>{if(e.target.id!=='jsonfile'||!e.target.files.length)return;try{const x=JSON.parse(await e.target.files[0].text());if(!valid(x))throw Error('El archivo no corresponde al esquema del proyecto 01.');if(!confirm('¿Importar este JSON y reemplazar los datos actuales? Con la nube conectada, también se actualizará la versión compartida.'))return;d=x;let baseline=null;try{const res=await fetch('./data/proyecto-01.json',{cache:'no-store'});if(res.ok)baseline=await res.json();}catch{}correctPublishedEvidenceMetadata(d,baseline);await hydrateEvidence(d,baseline||d);sync();editTest=null;refreshSource('JSON importado');const saved=persist();show('data');if(saved)feedback('Proyecto importado correctamente.')}catch(err){feedback('Importación rechazada: '+err.message)}finally{if(q('#jsonfile'))q('#jsonfile').value=''}});
+document.addEventListener('change',async e=>{if(e.target.id!=='jsonfile'||!e.target.files.length)return;try{const x=JSON.parse(await e.target.files[0].text());if(!valid(x))throw Error('El archivo no corresponde al esquema del proyecto 01.');if(!confirm('¿Importar este JSON y reemplazar los datos actuales?'))return;d=x;let baseline=null;try{const res=await fetch('./data/proyecto-01.json',{cache:'no-store'});if(res.ok)baseline=await res.json();}catch{}correctPublishedEvidenceMetadata(d,baseline);await hydrateEvidence(d,baseline||d);sync();editTest=null;refreshSource('JSON importado');const saved=persist();show('data');if(saved)feedback('Proyecto importado correctamente.')}catch(err){feedback('Importación rechazada: '+err.message)}finally{if(q('#jsonfile'))q('#jsonfile').value=''}});
 
 // Inicio: después de cargar el DOM (script defer).
 // Módulos de gestión: formularios, referencias y almacenamiento de evidencias.
@@ -275,7 +275,7 @@ document.addEventListener('click',e=>{
  const key=b.dataset.recordRemove,id=b.dataset.recordId;if(!['evidence','risks'].includes(key))return;
  const rows=key==='evidence'?d.evidencias:d.riesgosResiduales,row=rows.find(x=>x.id===id);
  if(!row||inboundReferences(key,id)){feedback('No se puede eliminar: conserva las relaciones del proyecto.');return;}
- if(!confirm('¿Eliminar '+id+'? Se quitará también del informe y de la versión compartida.'))return;
+ if(!confirm('¿Eliminar '+id+'? Se quitará también del informe y de los datos del proyecto.'))return;
  rows.splice(rows.indexOf(row),1);managementEdit=null;persist();show(active);
 });
 function mgData(){return dataPage()+mgSection('project',['estudiante','carrera','fechaEntrega'])+mgSection('sources',['titulo','url','fechaConsulta','descripcion']);}
@@ -307,63 +307,28 @@ const dbName='CloudSentinel-01', dbStore='proyecto';let dbPromise=null,saveQueue
 function openProjectDB(){if(!dbPromise)dbPromise=new Promise((resolve,reject)=>{try{const request=indexedDB.open(dbName,1);request.onupgradeneeded=()=>{if(!request.result.objectStoreNames.contains(dbStore))request.result.createObjectStore(dbStore);};request.onsuccess=()=>resolve(request.result);request.onerror=()=>reject(request.error);request.onblocked=()=>reject(Error('Almacenamiento bloqueado por otra pestaña.'));}catch(err){reject(err);}});return dbPromise;}
 async function readProjectDB(){const db=await openProjectDB();return new Promise((resolve,reject)=>{const tx=db.transaction(dbStore,'readonly'),r=tx.objectStore(dbStore).get(storageKey);r.onsuccess=()=>resolve(r.result||null);r.onerror=()=>reject(r.error);});}
 async function writeProjectDB(snapshot){const db=await openProjectDB();return new Promise((resolve,reject)=>{const tx=db.transaction(dbStore,'readwrite');tx.objectStore(dbStore).put(snapshot,storageKey);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error||Error('Escritura interrumpida.'));});}
-// Estado compartido: R2 es la fuente canónica; IndexedDB conserva copias y borradores.
-let cloudRevision=null,cloudKnown=false,cloudConflict=false,cloudStatus='Consultando almacenamiento compartido…',saveVersion=0;
-function setCloudStatus(message){cloudStatus=message;const el=q('#cloud-sync-status');if(el)el.textContent=message;const source=q('#source-status');if(source)source.textContent=message;}
+// Persistencia local: IndexedDB y respaldo de compatibilidad en localStorage.
+let localSaveStatus='Datos disponibles',saveVersion=0;
+function setLocalStatus(message){localSaveStatus=message;const el=q('#local-save-status');if(el)el.textContent=message;const source=q('#source-status');if(source)source.textContent=message;}
 function cloudPayload(data){const x=structuredClone(data);delete x._csSync;return x;}
-let cloudProblem='';
-async function getCloudProject(){
- try{
- const res=await fetch('./api/project',{cache:'no-store',credentials:'same-origin'});
- const isJson=(res.headers.get('Content-Type')||'').includes('application/json');
- if(res.status===401)throw Error('Sesión vencida (HTTP 401). Vuelve a iniciar sesión.');
- if(!isJson)throw Error('API de proyecto no disponible (HTTP '+res.status+'). Verifica functions/api/project.js y el despliegue de producción.');
- const data=await res.json();
- if(res.status===404&&data.error==='Sin versión compartida todavía.'){cloudProblem='';return {data:null,rev:null};}
- if(!res.ok)throw Error((data.error||'Consulta compartida')+' (HTTP '+res.status+').');
- const rev=res.headers.get('ETag');
- if(!rev||!valid(data))throw Error('Versión compartida inválida o sin ETag.');
- cloudProblem='';return {data,rev};
- }catch(err){cloudProblem=err.message;throw err;}
-}
 async function cacheSnapshot(snapshot){
  let local=false;
  try{localStorage.setItem(storageKey,JSON.stringify(snapshot));local=true;}catch{}
  try{await writeProjectDB(snapshot);return true;}catch{return local;}
 }
-async function publishSnapshot(snapshot){
- if(!cloudKnown){
-  const result=await getCloudProject();
-  const base=snapshot._csSync?.base??null;
-  cloudKnown=true;
-  if(result.rev!==base){cloudConflict=true;throw Error('Hay una versión compartida diferente. Exporta tu borrador y carga la versión compartida.');}
-  cloudRevision=result.rev;
- }
- if(!cloudRevision&&snapshot.evidencias.some(e=>!safeImage(e.imagen)))throw Error('No se inicializó la nube: faltan imágenes del catálogo. Revisa Evidencias.');
- if(cloudConflict)throw Error('Existe una versión más reciente. Exporta tu borrador y carga la versión compartida.');
- const headers={'Content-Type':'application/json',...(cloudRevision?{'If-Match':cloudRevision}:{'If-None-Match':'*'})};
- const res=await fetch('./api/project',{method:'PUT',credentials:'same-origin',headers,body:JSON.stringify(cloudPayload(snapshot))});
- if(res.status===412){cloudConflict=true;throw Error('Otro navegador modificó el proyecto. Exporta tu borrador y carga la versión compartida.');}
- if(!res.ok){let detail='HTTP '+res.status;try{detail=(await res.json()).error||detail;}catch{}throw Error(detail);}
- const rev=res.headers.get('ETag');if(!rev)throw Error('No se recibió confirmación de versión.');
- cloudRevision=rev;
-}
 function saveProject(){
  const sequence=++saveVersion;
  d._guardadoEn=new Date().toISOString();
- d._csSync={pending:true,base:cloudRevision};
+ delete d._csSync;
  const snapshot=structuredClone(d);
- setCloudStatus('Guardando cambios…');
+ setLocalStatus('Guardando cambios…');
  saveQueue=saveQueue.catch(()=>{}).then(async()=>{
   const cached=await cacheSnapshot(snapshot);
-  try{
-   await publishSnapshot(snapshot);
-   if(sequence===saveVersion){d._csSync={pending:false,base:cloudRevision};await cacheSnapshot(structuredClone(d));setCloudStatus('Sincronizado en la nube · cambios compartidos');feedback('Cambios guardados y sincronizados.');}
-  }catch(err){
-   if(sequence===saveVersion){d._csSync={pending:true,base:cloudRevision};const kept=await cacheSnapshot(structuredClone(d));setCloudStatus((kept||cached?'Borrador local · ':'Sin respaldo local · ')+err.message);feedback((kept||cached?'Cambios guardados en este navegador. No sincronizados con otros dispositivos. ':'No se logró guardar el respaldo local. Exporta JSON. ')+err.message);}
-  }
+  if(sequence!==saveVersion)return;
+  if(cached){setLocalStatus('Datos guardados en el navegador');feedback('Cambios guardados correctamente.');}
+  else{setLocalStatus('No se pudo guardar el proyecto');feedback('No se pudo guardar en el navegador. Exporta un respaldo JSON para conservar los cambios.');}
  });
- return false; // No declarar éxito antes de la confirmación del almacenamiento.
+ return false;
 }
 // Actualiza únicamente referencias conocidas; conserva las ediciones del usuario.
 function normalizeOfficialReferences(project){
@@ -387,40 +352,20 @@ function correctPublishedEvidenceMetadata(project,published){
 }
 async function bootManagement(){
  q('#content').setAttribute('aria-busy','true');
- let published=null,problem='',local=null,idb=null,shared=null;
+ let published=null,problem='',local=null,idb=null;
  try{const res=await fetch('./data/proyecto-01.json',{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(!valid(data))throw Error('Estructura JSON inválida');published=data;}catch(err){problem=err.message;}
  try{const raw=localStorage.getItem(storageKey);if(raw){const data=JSON.parse(raw);if(valid(data))local=data;}}catch{}
  try{const data=await readProjectDB();if(valid(data))idb=data;}catch{}
  if(idb&&(!local||(idb._guardadoEn||'')>=(local._guardadoEn||'')))local=idb;
- try{shared=await getCloudProject();cloudKnown=true;cloudRevision=shared.rev;cloudConflict=false;}catch(err){cloudKnown=false;cloudRevision=local?._csSync?.base||null;problem=err.message;}
- const pending=local?._csSync?.pending===true;
- if(shared?.data&&!pending){d=shared.data;d._csSync={pending:false,base:cloudRevision};setCloudStatus('Sincronizado en la nube · versión compartida');}
- else if(pending&&local){d=local;cloudConflict=cloudKnown&&(d._csSync.base??null)!==cloudRevision;setCloudStatus(cloudConflict?'Conflicto de versiones · exporta el borrador':'Borrador local pendiente de sincronización'+(!cloudKnown?' · '+(cloudProblem||problem):''));if(cloudConflict)cloudRevision=d._csSync.base??null;}
- else if(cloudKnown&&!shared?.data){d=local||published;setCloudStatus('Nube preparada · inicializa desde Datos del proyecto');}
- else{d=local||published;setCloudStatus('Modo local · '+(problem||'almacenamiento no disponible'));}
+ d=local||published;
  if(!d){loadError(problem||'No hay datos válidos.');return;}
+ delete d._csSync;
  correctPublishedEvidenceMetadata(d,published);
  await hydrateEvidence(d,published);sync(true);seedCloudComparison();
  q('#infra-status').textContent='Infraestructura: '+String(d.infraestructura.estado??'pendiente');show('home');
- if(!cloudConflict&&!pending&&!d._csSync)d._csSync={pending:false,base:cloudRevision};
- await cacheSnapshot(structuredClone(d));setCloudStatus(cloudStatus);
+ const cached=await cacheSnapshot(structuredClone(d));
+ setLocalStatus(cached?'Datos guardados en el navegador':'Datos cargados · exporta un respaldo JSON');
 }
-async function reloadShared(){
- await saveQueue;
- if(d?._csSync?.pending&&!confirm('Hay cambios locales pendientes. Exporta un respaldo JSON antes de reemplazarlos. ¿Cargar la versión compartida?'))return;
- const result=await getCloudProject();if(!result.data)throw Error('Todavía no existe una versión compartida.');
- d=result.data;cloudRevision=result.rev;cloudKnown=true;cloudConflict=false;d._csSync={pending:false,base:cloudRevision};
- await hydrateEvidence(d);sync(true);seedCloudComparison();await cacheSnapshot(structuredClone(d));show('data');setCloudStatus('Sincronizado en la nube · versión compartida');feedback('Versión compartida cargada.');
-}
-document.addEventListener('click',async e=>{
- const b=e.target.closest('#cloud-save,#cloud-reload');if(!b||!d)return;
- b.disabled=true;
- try{if(b.id==='cloud-save'){
-  if(!cloudKnown){const result=await getCloudProject();cloudKnown=true;const base=d._csSync?.base??null;cloudConflict=result.rev!==base;if(cloudConflict)throw Error('Existe una versión compartida diferente. Exporta el borrador y carga la versión compartida.');cloudRevision=result.rev;}
-  if(d.evidencias.some(x=>!safeImage(x.imagen)))throw Error('Hay evidencias sin imagen. Revisa el catálogo antes de inicializar la nube.');
-  saveProject();await saveQueue;
- }else await reloadShared();}catch(err){feedback(err.message);}finally{b.disabled=false;}
-});
 function validManagement(x){if(x.planificacion.participantes!==undefined&&(!Array.isArray(x.planificacion.participantes)||x.planificacion.participantes.some(p=>!p||typeof p.id!=='string'||typeof p.nombre!=='string'||typeof p.responsabilidad!=='string'||!planRoles.includes(p.rol))))return false;const rows=(a)=>Array.isArray(a)&&a.every(r=>r&&typeof r==='object'&&!Array.isArray(r));const i=x.infraestructura,p=x.problematica;if(!x.proyecto.gestor||!rows(i.instancias)||!rows(i.subredes)||!i.vpc||!i.internetGateway||!i.direccionamiento||!rows(x.referencias||[])||!rows(x.componentesSeguridad||[]))return false;const lists=[...['actores','procesos','necesidades','caracteristicas','dependencias','limitaciones'].map(k=>p[k]),x.cloud.alternativas,x.controlesNist,x.bitacora,x.evidencias,x.hallazgos,x.riesgosResiduales,x.mejoras,x.componentesSeguridad||[],x.referencias||[]];if(lists.some(a=>!rows(a)||a.some(r=>typeof r.id!=='string')||new Set(a.map(r=>r.id)).size!==a.length))return false;const known=new Map([['requerimientosIds',x.requerimientos],['controlesNistIds',x.controlesNist],['tareasIds',x.planificacion.tareas],['pruebasIds',x.pruebas],['evidenciasIds',x.evidencias],['riesgosIds',x.riesgosResiduales],['componentesIds',x.componentesSeguridad||[]],['hallazgosIds',x.hallazgos],['caracteristicasIds',p.caracteristicas]]);for(const row of [...lists.flat(),...x.requerimientos,...x.pruebas,...x.rubrica,x.cia,x.cloud,x.infraestructura.registroReal||{}]){for(const [key,arr] of known){if(key in row&&(!Array.isArray(row[key])||row[key].some(id=>typeof id!=='string'||!arr.some(r=>r.id===id))))return false;}if('imagen' in row&&!safeImage(row.imagen))return false;}return true;}
 
 bootManagement().catch(err=>loadError(err.message));
