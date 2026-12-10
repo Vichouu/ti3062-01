@@ -1668,7 +1668,7 @@
       {
         "id": "LIM-07",
         "descripcion": "Direccionamiento asociado a NN",
-        "tratamiento": "NN 01 en tercer octeto por corrección verbal; CIDR pendiente.",
+        "tratamiento": "VPC 10.1.0.0/16, subred pública 10.1.1.0/24 y privada 10.1.2.0/24 confirmadas e implementadas.",
         "origen": "pauta_y_correccion_verbal"
       },
       {
@@ -1709,14 +1709,14 @@
       },
       {
         "id": "LIM-14",
-        "descripcion": "Direccionamiento sin confirmar",
-        "tratamiento": "No crear VPC hasta confirmar subredes y máscaras.",
+        "descripcion": "Confirmación del direccionamiento (resuelta)",
+        "tratamiento": "VPC, subredes y tablas de rutas creadas y validadas.",
         "origen": "diseno_proyecto"
       },
       {
         "id": "LIM-99",
-        "descripcion": "AWS Academy: credenciales temporales, una AZ, acceso administrativo por IP dinámica.",
-        "tratamiento": "Renovar sesión, conservar mínimo privilegio y prever recuperación.",
+        "descripcion": "Dependencia de AWS Academy, AZ única e IP administrativa dinámica",
+        "tratamiento": "Lambda con rol IAM elimina la renovación manual de credenciales EC2 en Cloudflare; subsiste la dependencia del laboratorio y la actualización de IP autorizada.",
         "origen": "Implementación y validación real"
       }
     ]
@@ -1997,12 +1997,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-30"
       ],
       "evidenciasIds": [],
-      "verificacion": "Comparación AWS/Azure documentada; el importe de Azure requiere contraste con la calculadora oficial."
+      "verificacion": "Comparación AWS/Azure y selección documentadas; importe Azure pendiente de contraste con calculadora oficial."
     },
     {
       "id": "RF-16",
@@ -2178,12 +2178,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-15"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Importación JSON implementada; restauración completa específica no acreditada."
     },
     {
       "id": "RF-28",
@@ -2550,14 +2550,14 @@
       "controlesNistPreliminares": [
         "IA-5"
       ],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-06",
         "NIST-07",
         "NIST-09"
       ],
       "evidenciasIds": [],
-      "verificacion": "Llaves SSH operativas; confirmar tipo ED25519 de las tres cuentas por servidor."
+      "verificacion": "Acceso SSH mediante llaves operativo; tipo ED25519 de todas las cuentas no comprobado individualmente."
     },
     {
       "id": "RNF-12",
@@ -2669,12 +2669,12 @@
       "controlesNistPreliminares": [
         "IA-5"
       ],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-09"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Credenciales de aplicación fuera del código en archivo de entorno y secretos del backend; revisión integral del repositorio no acreditada."
     },
     {
       "id": "RNF-17",
@@ -2688,14 +2688,14 @@
       "controlesNistPreliminares": [
         "AC-3"
       ],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-02",
         "NIST-04",
         "NIST-26"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Roles de aplicación implementados; pruebas negativas completas por rol no acreditadas."
     },
     {
       "id": "RNF-18",
@@ -2809,12 +2809,12 @@
       "controlesNistPreliminares": [
         "SI-7"
       ],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-25"
       ],
       "evidenciasIds": [],
-      "verificacion": "Coherencia validada en formularios; no se ejecutaron pruebas SQL específicas de claves foráneas."
+      "verificacion": "Modelo relacional y validaciones implementados; pruebas SQL específicas de claves foráneas no acreditadas."
     },
     {
       "id": "RNF-23",
@@ -2906,7 +2906,7 @@
       "controlesNistPreliminares": [
         "AU-12"
       ],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-06",
         "NIST-10",
@@ -2914,7 +2914,7 @@
         "NIST-14"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Registro SSH y auditoría configurados; revisión específica de todos los eventos de acceso no acreditada."
     },
     {
       "id": "RNF-27",
@@ -3104,12 +3104,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-15"
       ],
       "evidenciasIds": [],
-      "verificacion": "Persistencia implementada en localStorage/IndexedDB; comprobar recarga después de importar."
+      "verificacion": "Persistencia local implementada mediante localStorage/IndexedDB."
     },
     {
       "id": "RNF-36",
@@ -3119,12 +3119,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-15"
       ],
       "evidenciasIds": [],
-      "verificacion": "Importación implementada; restauración completa en navegador aún por verificar."
+      "verificacion": "Importación y restauración JSON implementadas; prueba integral de restauración no acreditada."
     },
     {
       "id": "RNF-37",
@@ -3165,12 +3165,12 @@
       "origen": "pauta",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-15"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Historial progresivo de commits registrado en GitHub; revisión integral pendiente."
     },
     {
       "id": "RNF-40",
@@ -3185,12 +3185,12 @@
       "controlesNistPreliminares": [
         "IA-5"
       ],
-      "estado": "en_progreso",
+      "estado": "implementado",
       "controlesNistIds": [
         "NIST-09"
       ],
       "evidenciasIds": [],
-      "verificacion": "No publicar secretos. La rotación no es requisito de pauta; revisar material público y revocar credenciales expuestas vigentes como mitigación operativa."
+      "verificacion": "Protección de secretos mediante configuración externa; revisión integral del material público pendiente."
     }
   ],
   "cloud": {
@@ -3265,9 +3265,9 @@
       }
     ],
     "proveedorImplementacion": "AWS Academy",
-    "seleccionJustificada": "AWS es la plataforma exigida por la evaluación y satisface los requerimientos de aislamiento web/BD, acceso restringido y recuperación. La estimación de AWS se obtuvo de su calculadora oficial. Azure se analiza mediante los supuestos de dimensionamiento y costos detallados. La selección responde a adecuación técnica y académica, no a ser necesariamente más barato.",
-    "estado": "en_progreso",
-    "impactoGobiernoTI": "Identidad y mínimo privilegio, separación de red, monitoreo, auditoría, respaldo y continuidad. Las restricciones de Academy se compensarán en Ubuntu y se validarán con evidencias.",
+    "seleccionJustificada": "AWS fue seleccionado por adecuación técnica y académica: satisface el aislamiento web/BD, acceso restringido y recuperación. AWS se estimó mediante su calculadora oficial; Azure mediante supuestos de dimensionamiento y costos documentados, pendientes de contraste con su calculadora oficial. La decisión no se basó únicamente en el precio.",
+    "estado": "completado",
+    "impactoGobiernoTI": "Se implementaron identidad, mínimo privilegio, segmentación, auditoría, respaldo y recuperación. AWS Lambda con rol IAM permite consultar el inventario bajo demanda sin renovar manualmente credenciales EC2 en Cloudflare. Las restricciones restantes de Academy se mantienen documentadas.",
     "requerimientosIds": [
       "RF-15",
       "RNF-01",
@@ -7169,5 +7169,6 @@
   "_seleccionEsencial2026": 1,
   "_revisionFinal2026": 1,
   "_guardadoEn": "2026-12-09T18:04:06.270Z",
-  "_nistRevision": 2
+  "_nistRevision": 2,
+  "_documentRevision": 1
 }
