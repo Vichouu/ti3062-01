@@ -3301,9 +3301,9 @@
         "RNF-14",
         "RF-10"
       ],
-      "justificacion": "Usuarios y grupos funcionales en ambos hosts; revisar ciclo completo de altas/bajas.",
+      "justificacion": "Cuentas individuales y grupos funcionales comprobados en ambos hosts y creación de administrador de InfraGuard; ciclo completo de bajas fuera de las pruebas realizadas.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-07",
         "EV-INF-08",
@@ -3437,7 +3437,7 @@
         "RNF-14",
         "RNF-26"
       ],
-      "justificacion": "SG /32, llaves y MFA para administración; probar desde IP no autorizada con registro correlacionado.",
+      "justificacion": "SSH restringido por SG a IP administrativa, acceso a BD mediante bastión, llaves y MFA comprobados; falta correlación de registros del bloqueo por IP.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
       "estado": "implementado",
       "evidenciasIds": [
@@ -3448,7 +3448,10 @@
         "EV-INF-32",
         "EV-INF-05",
         "EV-INF-33",
-        "EV-INF-37"
+        "EV-INF-37",
+        "EV-INF-04",
+        "EV-INF-30",
+        "EV-INF-41"
       ]
     },
     {
@@ -3467,9 +3470,9 @@
         "RNF-11",
         "RF-10"
       ],
-      "justificacion": "Identidad individual y autenticación SSH.",
+      "justificacion": "Identidades individuales y autenticación SSH comprobadas en ambos hosts, con rechazo de acceso no autorizado.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-06A",
         "EV-INF-11",
@@ -3478,7 +3481,8 @@
         "EV-INF-17",
         "EV-INF-33",
         "EV-INF-31",
-        "EV-INF-32"
+        "EV-INF-32",
+        "EV-INF-37"
       ]
     },
     {
@@ -3521,12 +3525,17 @@
         "RNF-16",
         "RNF-40"
       ],
-      "justificacion": "Llaves y TOTP; credenciales SMTP/DB fuera de app.py. Verificar protección de los autenticadores y ausencia de secretos publicados. La rotación ante exposición se recomienda como mejora operativa, no como requisito de entrega.",
+      "justificacion": "Llaves SSH individuales, TOTP mediante Google Authenticator y credenciales de aplicación fuera del código. Protección específica de archivos de autenticación no comprobada en las capturas revisadas.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "en_progreso",
+      "estado": "implementado",
       "evidenciasIds": [
         "EV-INF-11",
-        "EV-INF-12"
+        "EV-INF-12",
+        "EV-INF-05",
+        "EV-INF-06A",
+        "EV-INF-18",
+        "EV-INF-33",
+        "EV-INF-37"
       ]
     },
     {
@@ -3605,9 +3614,9 @@
         "RNF-24",
         "RNF-26"
       ],
-      "justificacion": "Consulta ausearch; análisis manual, sin alertas centralizadas.",
+      "justificacion": "Revisión manual de registros mediante ausearch y auditoría de operaciones de InfraGuard; sin alertas centralizadas.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-39",
         "EV-INF-48",
@@ -3696,12 +3705,14 @@
         "RNF-38",
         "RNF-39"
       ],
-      "justificacion": "Archivos y módulos versionados; bitácora y configuración base documentadas.",
+      "justificacion": "Configuración base documentada en bitácora, topología y archivos versionados del repositorio.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-18",
-        "EV-INF-40"
+        "EV-INF-40",
+        "EV-INF-11",
+        "EV-INF-12"
       ]
     },
     {
@@ -3748,9 +3759,9 @@
         "RNF-05",
         "RNF-06"
       ],
-      "justificacion": "Puertos limitados y servicio aislado; revisión de servicios completos pendiente.",
+      "justificacion": "Restricción de puertos mediante SG y UFW y aislamiento de MariaDB comprobados; alcance limitado a servicios del proyecto.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-02",
         "EV-INF-04",
@@ -3759,7 +3770,8 @@
         "EV-INF-30",
         "EV-INF-41",
         "EV-INF-29",
-        "EV-INF-28"
+        "EV-INF-28",
+        "EV-INF-18"
       ]
     },
     {
@@ -3893,7 +3905,7 @@
         "RNF-18",
         "RNF-30"
       ],
-      "justificacion": "Mapper cifrado, bloqueado en prueba; lectura cruda pendiente.",
+      "justificacion": "LUKS2 en ambos hosts; cierre del mapper y lectura cruda del volumen cifrado comprobados en P8.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
       "estado": "verificado",
       "evidenciasIds": [
@@ -4065,7 +4077,7 @@
         "RF-29",
         "RNF-33"
       ],
-      "justificacion": "Inventario puntual AWS vía API; no es monitoreo continuo.",
+      "justificacion": "Inventario AWS bajo demanda mediante Lambda y rol IAM; consulta de diez secciones comprobada. No incluye monitoreo continuo automatizado.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
       "estado": "en_progreso",
       "evidenciasIds": [
@@ -4088,9 +4100,9 @@
         "RF-22",
         "RF-31"
       ],
-      "justificacion": "Matriz de riesgos residual y acciones documentadas, valoración cualitativa del proyecto.",
+      "justificacion": "Evaluación documental mediante matriz de riesgos residuales, probabilidad, severidad y tratamiento registrados.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-40",
         "EV-INF-39"
@@ -4118,9 +4130,9 @@
         "RNF-28",
         "RNF-38"
       ],
-      "justificacion": "Plan, contexto, alcance, comparativa y Gobierno TI registrados.",
+      "justificacion": "Verificación documental del plan, alcance, requisitos, controles, arquitectura y gobierno TI registrados en CloudSentinel.",
       "fuente": "https://nvlpubs.nist.gov/NISTpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
-      "estado": "implementado",
+      "estado": "verificado",
       "evidenciasIds": [
         "EV-INF-40"
       ]
@@ -4610,6 +4622,29 @@
         "EV-INF-51",
         "EV-INF-52"
       ]
+    },
+    {
+      "id": "BIT-13",
+      "fecha": "2026-12-09",
+      "responsable": "Vicente Esteban Aguirre Campos",
+      "rol": "desarrollo",
+      "componente": "CloudSentinel / AWS Lambda",
+      "titulo": "Migración de inventario AWS a Lambda",
+      "comando": "Consulta desde Pages Function a Lambda con rol IAM",
+      "justificacion": "Consulta bajo demanda de 10/10 secciones comprobada; elimina renovación manual de credenciales EC2 en Cloudflare.",
+      "tareasIds": [
+        "T-16",
+        "T-25"
+      ],
+      "requerimientosIds": [
+        "RF-11",
+        "RF-28"
+      ],
+      "controlesNistIds": [
+        "NIST-18",
+        "NIST-28"
+      ],
+      "evidenciasIds": []
     }
   ],
   "evidencias": [
@@ -4676,7 +4711,8 @@
       ],
       "controlesNistIds": [
         "NIST-16",
-        "NIST-17"
+        "NIST-17",
+        "NIST-06"
       ],
       "pruebasIds": [],
       "incluirInforme": false,
@@ -4693,7 +4729,8 @@
       ],
       "controlesNistIds": [
         "NIST-06",
-        "NIST-07"
+        "NIST-07",
+        "NIST-09"
       ],
       "pruebasIds": [],
       "incluirInforme": false,
@@ -4711,7 +4748,8 @@
       "controlesNistIds": [
         "NIST-06",
         "NIST-07",
-        "NIST-08"
+        "NIST-08",
+        "NIST-09"
       ],
       "pruebasIds": [
         "P6"
@@ -4823,7 +4861,8 @@
         "NIST-07",
         "NIST-08",
         "NIST-09",
-        "NIST-16"
+        "NIST-16",
+        "NIST-15"
       ],
       "pruebasIds": [
         "P5",
@@ -4847,7 +4886,8 @@
         "NIST-07",
         "NIST-08",
         "NIST-09",
-        "NIST-16"
+        "NIST-16",
+        "NIST-15"
       ],
       "pruebasIds": [
         "P5",
@@ -4961,7 +5001,9 @@
         "NIST-15",
         "NIST-16",
         "NIST-20",
-        "NIST-26"
+        "NIST-26",
+        "NIST-17",
+        "NIST-09"
       ],
       "pruebasIds": [
         "P1"
@@ -5180,7 +5222,8 @@
       ],
       "controlesNistIds": [
         "NIST-17",
-        "NIST-19"
+        "NIST-19",
+        "NIST-06"
       ],
       "pruebasIds": [
         "P2"
@@ -5238,7 +5281,8 @@
       "controlesNistIds": [
         "NIST-06",
         "NIST-07",
-        "NIST-08"
+        "NIST-08",
+        "NIST-09"
       ],
       "pruebasIds": [
         "P6"
@@ -5320,7 +5364,9 @@
       "controlesNistIds": [
         "NIST-06",
         "NIST-08",
-        "NIST-27"
+        "NIST-27",
+        "NIST-07",
+        "NIST-09"
       ],
       "pruebasIds": [
         "P6"
@@ -5407,7 +5453,8 @@
       "controlesNistIds": [
         "NIST-18",
         "NIST-19",
-        "NIST-28"
+        "NIST-28",
+        "NIST-06"
       ],
       "pruebasIds": [
         "P2"
@@ -6270,11 +6317,11 @@
     },
     {
       "id": "HAL-07",
-      "titulo": "API temporal de AWS",
+      "titulo": "Disponibilidad de integración AWS",
       "tipo": "riesgo",
-      "descripcion": "10/10 secciones disponibles; credenciales de sesión AWS Academy expiran. Consulta no certifica controles de Ubuntu.",
-      "impacto": "Inventario puede quedar indisponible aun con instancias activas.",
-      "correccion": "Renovar las credenciales temporales de AWS Academy cuando expiren y comprobar la consulta antes de la defensa.",
+      "descripcion": "La integración inicial dependía de credenciales temporales. Migrada a Lambda con rol IAM y consulta bajo demanda de 10/10 secciones.",
+      "impacto": "La consulta depende de la disponibilidad del laboratorio y de Lambda.",
+      "correccion": "Validar disponibilidad antes de la defensa y proteger el token de integración.",
       "pruebasIds": [
         "P1"
       ],
@@ -6343,7 +6390,7 @@
     {
       "id": "R-02",
       "titulo": "Expiración o exposición de credenciales",
-      "descripcion": "Sesiones Academy temporales y secretos compartidos previamente",
+      "descripcion": "Exposición del token de integración o indisponibilidad del laboratorio AWS Academy.",
       "impacto": "Riesgo residual cualitativo; probabilidad e impacto estimados 1–5, no medición estadística.",
       "probabilidad": "4",
       "severidad": "4",
@@ -6360,7 +6407,7 @@
         "NIST-09",
         "NIST-28"
       ],
-      "tratamiento": "Renovar credenciales de sesión cuando corresponda; revisar que no se publiquen secretos. Si una credencial sigue vigente y ha sido expuesta, se recomienda revocarla o rotarla como medida operativa, ajena al criterio obligatorio de entrega.",
+      "tratamiento": "Proteger y rotar secretos expuestos; comprobar disponibilidad de Lambda y del laboratorio.",
       "estado": "pendiente"
     },
     {
@@ -6461,7 +6508,7 @@
     {
       "id": "MEJ-02",
       "titulo": "Proteger credenciales y mantener vigente la integración AWS",
-      "descripcion": "Mejora operativa: revisar el historial, renovar credenciales temporales al expirar y revocar o rotar las credenciales expuestas que sigan vigentes. La rotación no condiciona la entrega académica.",
+      "descripcion": "Proteger y rotar el token si fue expuesto, revisar secretos publicados y comprobar disponibilidad de Lambda y del laboratorio.",
       "impacto": "Reducir exposición, mejorar continuidad o reforzar validación.",
       "riesgosIds": [
         "R-02"
@@ -7007,7 +7054,7 @@
       "nombre": "CloudSentinel y GitHub / Cloudflare",
       "capa": "aplicacion",
       "rolProtector": "Gestión, trazabilidad y lectura API",
-      "acceso": "Sesión de gestor, API SigV4 servidor, JSON y PDF; no modifica AWS",
+      "acceso": "Sesión de gestor, Pages Function y AWS Lambda con rol IAM; JSON y PDF; consulta AWS de solo lectura.",
       "requerimientosIds": [
         "RF-11",
         "RF-12",
