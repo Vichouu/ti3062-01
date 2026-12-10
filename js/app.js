@@ -364,6 +364,14 @@ function mergeNistRevision(local,published){
  }
  local._nistRevision=published._nistRevision;
 }
+// Migración documental puntual: conserva evidencias y cambios locales ajenos a esta revisión.
+function mergeDocumentRevision(local,published){
+ if(!published || !published._documentRevision || (local._documentRevision||0)>=published._documentRevision)return;
+ for(const k of ['estado','seleccionJustificada','impactoGobiernoTI'])local.cloud[k]=published.cloud[k];
+ for(const id of ['LIM-07','LIM-14','LIM-99']){const a=local.problematica.limitaciones.find(x=>x.id===id),b=published.problematica.limitaciones.find(x=>x.id===id);if(a&&b)Object.assign(a,{descripcion:b.descripcion,tratamiento:b.tratamiento});}
+ for(const id of ["RF-15", "RF-27", "RNF-11", "RNF-16", "RNF-17", "RNF-22", "RNF-26", "RNF-35", "RNF-36", "RNF-39", "RNF-40"]){const a=local.requerimientos.find(x=>x.id===id),b=published.requerimientos.find(x=>x.id===id);if(a&&b&&a.estado!=='verificado')Object.assign(a,{estado:b.estado,verificacion:b.verificacion});}
+ local._documentRevision=published._documentRevision;
+}
 async function bootManagement(){
  q('#content').setAttribute('aria-busy','true');
  let published=null,problem='',local=null,idb=null;
@@ -375,6 +383,7 @@ async function bootManagement(){
  if(!d){loadError(problem||'No hay datos válidos.');return;}
  delete d._csSync;
  mergeNistRevision(d,published);
+ mergeDocumentRevision(d,published);
  correctPublishedEvidenceMetadata(d,published);
  await hydrateEvidence(d,published);sync(true);seedCloudComparison();
  q('#infra-status').textContent='Infraestructura: '+String(d.infraestructura.estado??'pendiente');show('home');
