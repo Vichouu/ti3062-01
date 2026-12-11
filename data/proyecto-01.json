@@ -2270,12 +2270,12 @@
       "origen": "propuesta_proyecto",
       "caracteristicasIds": [],
       "controlesNistPreliminares": [],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-27"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Proyecto presentado y evaluado durante la defensa final del 10 de diciembre de 2026. Revisión de la cobertura de la rúbrica mediante la presentación del sistema y su documentación."
     },
     {
       "id": "RNF-01",
@@ -3069,13 +3069,13 @@
       "controlesNistPreliminares": [
         "CP-2"
       ],
-      "estado": "en_progreso",
+      "estado": "verificado",
       "controlesNistIds": [
         "NIST-27",
         "NIST-28"
       ],
       "evidenciasIds": [],
-      "verificacion": "Implementación o documentación disponible; verificación completa específica pendiente. No se acredita como prueba superada."
+      "verificacion": "Disponibilidad de las aplicaciones e infraestructura AWS durante la presentación final del proyecto, realizada el 10 de diciembre de 2026."
     },
     {
       "id": "RNF-34",
@@ -7170,5 +7170,5 @@
   "_revisionFinal2026": 1,
   "_guardadoEn": "2026-12-09T18:04:06.270Z",
   "_nistRevision": 2,
-  "_documentRevision": 1
+  "_documentRevision": 2
 }
